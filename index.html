@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عطاءك — تجهيز مناقصاتك بذكاء</title>
+<style>
+  body{margin:0}
+  @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&family=Inter:wght@400;500;600;800&display=swap');
+  a{color:inherit;text-decoration:none}
+  .wa-btn:hover{background:#0b2f30}
+  .step:hover{transform:translateY(-3px); box-shadow:0 10px 28px -10px rgba(15,61,62,0.25)}
+  .pcard:hover{transform:translateY(-3px); box-shadow:0 10px 28px -10px rgba(15,61,62,0.18)}
+  .lang-btn:hover{background:#0F3D3E; color:#fff}
+</style>
+</head>
+<body>
+
+<div id="ataak-root" dir="rtl" lang="ar" style="width:100%; max-width:100%; box-sizing:border-box; background:#FBF8F0; color:#1B1B18; font-family:'Tajawal',sans-serif; line-height:1.7; overflow-x:hidden; position:relative">
+
+  <!-- Flag-stripe accent -->
+  <div style="display:flex; height:5px; width:100%">
+    <div style="flex:1; background:#C8102E"></div>
+    <div style="flex:1; background:#FFFFFF; border-top:1px solid #ECE5D4; border-bottom:1px solid #ECE5D4"></div>
+    <div style="flex:1; background:#00732F"></div>
+  </div>
+
+  <!-- Header -->
+  <div style="display:flex; justify-content:space-between; align-items:center; padding:20px 48px; max-width:1100px; margin:0 auto; gap:16px; flex-wrap:wrap">
+    <div style="display:flex; align-items:center; gap:12px">
+      <div style="font-family:'Tajawal',sans-serif; font-weight:900; font-size:24px; color:#0F3D3E; letter-spacing:0.5px">عطاءك</div>
+      <div id="header-tagline" style="font-size:13px; color:#8a8375; border-right:1px solid #ECE5D4; padding-right:12px">من أفق المعرفة للتجارة</div>
+    </div>
+    <button id="lang-toggle" data-target="en" style="cursor:pointer; background:#fff; border:1.5px solid #0F3D3E; color:#0F3D3E; font-weight:700; font-size:13px; padding:9px 18px; border-radius:999px; transition:background .15s,color .15s; font-family:inherit">English</button>
+  </div>
+
+  <!-- Hero -->
+  <div style="max-width:820px; margin:0 auto; padding:28px 32px 40px; text-align:center; position:relative">
+
+    <!-- Khanjar emblem -->
+    <div style="display:flex; justify-content:center; margin-bottom:18px">
+      <svg width="86" height="86" viewBox="0 0 120 120" aria-hidden="true">
+        <circle cx="60" cy="60" r="58" fill="#0F3D3E0D"/>
+        <circle cx="60" cy="60" r="44" fill="none" stroke="#C9A227" stroke-width="1.2" opacity="0.55"/>
+        <g transform="translate(60,62) rotate(-18)">
+          <!-- sheath -->
+          <path d="M -3,-34 C 10,-30 16,-14 13,2 C 10,18 -2,30 -3,40 C -4,30 -15,18 -18,2 C -21,-14 -15,-30 -3,-34 Z" fill="#8a5a1f"/>
+          <path d="M -3,-30 C 7,-27 12,-13 10,1 C 7,16 -2,27 -3,35 C -4,27 -12,16 -15,1 C -17,-13 -12,-27 -3,-30 Z" fill="none" stroke="#C9A227" stroke-width="1" opacity="0.6"/>
+          <!-- hilt -->
+          <path d="M -3,-34 C -8,-40 -2,-48 -3,-54 C -4,-48 2,-40 -3,-34 Z" fill="#C9A227"/>
+          <circle cx="-3" cy="-54" r="4.5" fill="#C9A227"/>
+          <rect x="-12" y="-38" width="18" height="5" rx="2.5" fill="#C9A227" transform="rotate(-18 -3 -35)"/>
+        </g>
+      </svg>
+    </div>
+
+    <div id="hero-badge" style="display:inline-block; background:#0F3D3E1A; color:#0F3D3E; font-size:13px; font-weight:700; padding:7px 18px; border-radius:999px; margin-bottom:22px">لمقاولي ومورّدي المناقصات الحكومية في عُمان</div>
+    <h1 id="hero-title" style="margin:0 0 18px; font-size:46px; font-weight:900; color:#13211F; line-height:1.3">عطاءك جاهز… بلا إرهاق النماذج</h1>
+    <p id="hero-sub" style="margin:0 0 32px; font-size:19px; color:#4a443a; font-weight:500">نساعدكم على تجهيز وتنظيم مستندات العطاء التالي — بدقة، بسرعة، وبأقل جهد منكم.</p>
+    <a id="hero-cta" href="https://wa.me/96895806141?text=مرحباً%2C%20أرغب%20بمعرفة%20المزيد%20عن%20عطاءك" class="wa-btn" style="display:inline-flex; align-items:center; gap:10px; background:#0F3D3E; color:#fff; font-weight:700; font-size:17px; padding:16px 34px; border-radius:12px; transition:background .15s; box-shadow:0 12px 30px -12px rgba(15,61,62,0.5)">
+      <span id="hero-cta-label">تواصلوا معنا عبر واتساب</span>
+      <span id="hero-cta-arrow" style="font-size:20px">←</span>
+    </a>
+    <div id="hero-note" style="margin-top:14px; font-size:13px; color:#8a8375">الرد خلال ساعات العمل</div>
+  </div>
+
+  <!-- Problem -->
+  <div style="max-width:900px; margin:0 auto; padding:28px 32px 16px">
+    <h2 id="problems-h2" style="text-align:center; font-size:26px; font-weight:800; color:#13211F; margin:0 0 8px">مشاكل نعرفها جيدًا</h2>
+    <p id="problems-sub" style="text-align:center; font-size:15px; color:#8a8375; margin:0 0 30px">نفس الصعوبات التي تواجهها كل شركة مقاولات أو توريد عند كل مناقصة جديدة</p>
+    <div style="display:flex; flex-wrap:wrap; gap:16px; justify-content:center">
+
+      <div class="pcard" style="flex:1 1 220px; min-width:0; background:#fff; border:1px solid #ECE5D4; border-radius:14px; padding:24px; transition:transform .15s,box-shadow .15s">
+        <div style="font-size:22px; margin-bottom:10px">⏱️</div>
+        <h3 id="p1-h" style="margin:0 0 6px; font-size:16px; font-weight:700; color:#13211F">نفس النماذج، في كل مرة</h3>
+        <p id="p1-p" style="margin:0; font-size:14px; color:#5a5346">ساعات طويلة تُصرف على تعبئة حقول ومرفقات متكررة — بدل أن تُصرف على تنفيذ العمل نفسه.</p>
+      </div>
+
+      <div class="pcard" style="flex:1 1 220px; min-width:0; background:#fff; border:1px solid #ECE5D4; border-radius:14px; padding:24px; transition:transform .15s,box-shadow .15s">
+        <div style="font-size:22px; margin-bottom:10px">⚠️</div>
+        <h3 id="p2-h" style="margin:0 0 6px; font-size:16px; font-weight:700; color:#13211F">خطر الاستبعاد الشكلي</h3>
+        <p id="p2-p" style="margin:0; font-size:14px; color:#5a5346">نقص مستند واحد أو خطأ بسيط في التصنيف قد يكفي لاستبعاد عطاء كامل — بعد كل ذلك الجهد.</p>
+      </div>
+
+      <div class="pcard" style="flex:1 1 220px; min-width:0; background:#fff; border:1px solid #ECE5D4; border-radius:14px; padding:24px; transition:transform .15s,box-shadow .15s">
+        <div style="font-size:22px; margin-bottom:10px">🖥️</div>
+        <h3 id="p3-h" style="margin:0 0 6px; font-size:16px; font-weight:700; color:#13211F">تعقيد منصة إسناد</h3>
+        <p id="p3-p" style="margin:0; font-size:14px; color:#5a5346">خطوات التسجيل والتصنيف وتحديث البيانات تحتاج متابعة دقيقة ومستمرة قلّ من يملك وقتًا لها.</p>
+      </div>
+
+      <div class="pcard" style="flex:1 1 220px; min-width:0; background:#fff; border:1px solid #ECE5D4; border-radius:14px; padding:24px; transition:transform .15s,box-shadow .15s">
+        <div style="font-size:22px; margin-bottom:10px">📉</div>
+        <h3 id="p4-h" style="margin:0 0 6px; font-size:16px; font-weight:700; color:#13211F">وقت يُقتطع من العمل الفعلي</h3>
+        <p id="p4-p" style="margin:0; font-size:14px; color:#5a5346">كل ساعة في الأوراق هي ساعة أقل في متابعة المشاريع القائمة أو كسب عملاء جدد.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- What we offer -->
+  <div style="max-width:900px; margin:0 auto; padding:56px 32px 16px">
+    <h2 id="offer-h2" style="text-align:center; font-size:28px; font-weight:800; color:#13211F; margin:0 0 36px">ماذا نقدّم؟</h2>
+    <div style="display:flex; flex-wrap:wrap; gap:20px; justify-content:center">
+
+      <div class="step" style="flex:1 1 240px; min-width:0; background:#fff; border:1px solid #ECE5D4; border-radius:14px; padding:26px; transition:transform .15s,box-shadow .15s">
+        <div style="width:44px; height:44px; border-radius:10px; background:#0F3D3E; color:#fff; display:flex; align-items:center; justify-content:center; font-weight:800; font-size:18px; margin-bottom:16px">١</div>
+        <h3 id="s1-h" style="margin:0 0 8px; font-size:17px; font-weight:700; color:#13211F">تجميع المستندات</h3>
+        <p id="s1-p" style="margin:0; font-size:15px; color:#5a5346">نجهّز نماذج التسجيل والعطاء وفق متطلبات دائرة المناقصات، منظّمة وجاهزة للتقديم.</p>
+      </div>
+
+      <div class="step" style="flex:1 1 240px; min-width:0; background:#fff; border:1px solid #ECE5D4; border-radius:14px; padding:26px; transition:transform .15s,box-shadow .15s">
+        <div style="width:44px; height:44px; border-radius:10px; background:#0F3D3E; color:#fff; display:flex; align-items:center; justify-content:center; font-weight:800; font-size:18px; margin-bottom:16px">٢</div>
+        <h3 id="s2-h" style="margin:0 0 8px; font-size:17px; font-weight:700; color:#13211F">مراجعة الاكتمال</h3>
+        <p id="s2-p" style="margin:0; font-size:15px; color:#5a5346">نتحقق من اكتمال كل حقل ومرفق قبل التقديم، لتقليل احتمال الاستبعاد الشكلي.</p>
+      </div>
+
+      <div class="step" style="flex:1 1 240px; min-width:0; background:#fff; border:1px solid #ECE5D4; border-radius:14px; padding:26px; transition:transform .15s,box-shadow .15s">
+        <div style="width:44px; height:44px; border-radius:10px; background:#0F3D3E; color:#fff; display:flex; align-items:center; justify-content:center; font-weight:800; font-size:18px; margin-bottom:16px">٣</div>
+        <h3 id="s3-h" style="margin:0 0 8px; font-size:17px; font-weight:700; color:#13211F">توفير الوقت</h3>
+        <p id="s3-p" style="margin:0; font-size:15px; color:#5a5346">نختصر ساعات العمل المتكرر إلى تنسيق واحد سريع، تراجعونه وتوافقون عليه قبل الإرسال.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- What we need -->
+  <div style="max-width:780px; margin:0 auto; padding:48px 32px 16px">
+    <div style="background:linear-gradient(135deg,#0F3D3E,#14504f); border-radius:16px; padding:34px 36px; color:#fff; box-shadow:0 16px 36px -16px rgba(15,61,62,0.5)">
+      <h3 id="need-h" style="margin:0 0 10px; font-size:19px; font-weight:800">كل ما نحتاجه منكم</h3>
+      <p id="need-p" style="margin:0; font-size:16px; color:#d9e6e5">أرسلوا لنا نسخة من آخر مناقصة تقدّمتم لها (أو إعلان المناقصة القادمة)، ونتولى الباقي.</p>
+    </div>
+  </div>
+
+  <!-- Free pilot -->
+  <div style="max-width:780px; margin:0 auto; padding:28px 32px 56px; text-align:center">
+    <div style="border:2px dashed #C9A227; border-radius:16px; padding:30px 28px; background:#FDF8EC">
+      <div id="pilot-tag" style="font-size:14px; font-weight:800; color:#9c7b0f; letter-spacing:0.5px; margin-bottom:8px">عرض خاص</div>
+      <h3 id="pilot-h" style="margin:0 0 10px; font-size:22px; font-weight:900; color:#13211F">التجربة الأولى مجانية بالكامل</h3>
+      <p id="pilot-p" style="margin:0 0 24px; font-size:16px; color:#5a5346">بدون أي التزام — جرّبونا على مناقصتكم القادمة وشاهدوا الفرق بأنفسكم.</p>
+      <a id="pilot-cta" href="https://wa.me/96895806141?text=مرحباً%2C%20أرغب%20بالتجربة%20المجانية%20الأولى" class="wa-btn" style="display:inline-flex; align-items:center; gap:10px; background:#0F3D3E; color:#fff; font-weight:700; font-size:16px; padding:14px 30px; border-radius:12px; transition:background .15s">
+        <span id="pilot-cta-label">احجزوا تجربتكم المجانية</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div style="border-top:1px solid #ECE5D4; padding:28px 32px; text-align:center">
+    <p id="footer-p" style="margin:0; font-size:13px; color:#9c9484">عطاءك — خدمة من أفق المعرفة للتجارة (Knowledge Horizon for Trading) · سلطنة عُمان</p>
+  </div>
+
+</div>
+
+<script>
+(function(){
+  var STR = {
+    ar: {
+      tagline: "من أفق المعرفة للتجارة",
+      toggleLabel: "English",
+      heroBadge: "لمقاولي ومورّدي المناقصات الحكومية في عُمان",
+      heroTitle: "عطاءك جاهز… بلا إرهاق النماذج",
+      heroSub: "نساعدكم على تجهيز وتنظيم مستندات العطاء التالي — بدقة، بسرعة، وبأقل جهد منكم.",
+      heroCta: "تواصلوا معنا عبر واتساب",
+      heroArrow: "←",
+      heroNote: "الرد خلال ساعات العمل",
+      problemsH2: "مشاكل نعرفها جيدًا",
+      problemsSub: "نفس الصعوبات التي تواجهها كل شركة مقاولات أو توريد عند كل مناقصة جديدة",
+      p1h: "نفس النماذج، في كل مرة",
+      p1p: "ساعات طويلة تُصرف على تعبئة حقول ومرفقات متكررة — بدل أن تُصرف على تنفيذ العمل نفسه.",
+      p2h: "خطر الاستبعاد الشكلي",
+      p2p: "نقص مستند واحد أو خطأ بسيط في التصنيف قد يكفي لاستبعاد عطاء كامل — بعد كل ذلك الجهد.",
+      p3h: "تعقيد منصة إسناد",
+      p3p: "خطوات التسجيل والتصنيف وتحديث البيانات تحتاج متابعة دقيقة ومستمرة قلّ من يملك وقتًا لها.",
+      p4h: "وقت يُقتطع من العمل الفعلي",
+      p4p: "كل ساعة في الأوراق هي ساعة أقل في متابعة المشاريع القائمة أو كسب عملاء جدد.",
+      offerH2: "ماذا نقدّم؟",
+      s1h: "تجميع المستندات",
+      s1p: "نجهّز نماذج التسجيل والعطاء وفق متطلبات دائرة المناقصات، منظّمة وجاهزة للتقديم.",
+      s2h: "مراجعة الاكتمال",
+      s2p: "نتحقق من اكتمال كل حقل ومرفق قبل التقديم، لتقليل احتمال الاستبعاد الشكلي.",
+      s3h: "توفير الوقت",
+      s3p: "نختصر ساعات العمل المتكرر إلى تنسيق واحد سريع، تراجعونه وتوافقون عليه قبل الإرسال.",
+      needH: "كل ما نحتاجه منكم",
+      needP: "أرسلوا لنا نسخة من آخر مناقصة تقدّمتم لها (أو إعلان المناقصة القادمة)، ونتولى الباقي.",
+      pilotTag: "عرض خاص",
+      pilotH: "التجربة الأولى مجانية بالكامل",
+      pilotP: "بدون أي التزام — جرّبونا على مناقصتكم القادمة وشاهدوا الفرق بأنفسكم.",
+      pilotCta: "احجزوا تجربتكم المجانية",
+      footer: "عطاءك — خدمة من أفق المعرفة للتجارة (Knowledge Horizon for Trading) · سلطنة عُمان"
+    },
+    en: {
+      tagline: "by Knowledge Horizon for Trading",
+      toggleLabel: "العربية",
+      heroBadge: "For government tender contractors & suppliers in Oman",
+      heroTitle: "Ataak — your tender, ready. No paperwork fatigue.",
+      heroSub: "We help you prepare and organize your next tender's documents — accurately, quickly, and with minimal effort on your part.",
+      heroCta: "Message us on WhatsApp",
+      heroArrow: "→",
+      heroNote: "We reply during business hours",
+      problemsH2: "Problems we know well",
+      problemsSub: "The same difficulties every contracting or supply company faces with each new tender",
+      p1h: "Same forms, every time",
+      p1p: "Long hours spent filling out repetitive fields and attachments — instead of being spent on the actual work.",
+      p2h: "Risk of formal disqualification",
+      p2p: "One missing document, or a small classification mistake, can be enough to disqualify an entire bid — after all that effort.",
+      p3h: "Esnad platform complexity",
+      p3p: "Registration, classification and data-update steps need careful, ongoing follow-up that few have time for.",
+      p4h: "Time taken from real work",
+      p4p: "Every hour spent on paperwork is an hour less spent running current projects or winning new clients.",
+      offerH2: "What do we offer?",
+      s1h: "Document assembly",
+      s1p: "We prepare registration and bid forms per the Tender Board's requirements — organized and submission-ready.",
+      s2h: "Completeness review",
+      s2p: "We check every field and attachment before submission, to reduce the risk of formal disqualification.",
+      s3h: "Time saved",
+      s3p: "We turn repetitive paperwork hours into one quick package you review and approve before sending.",
+      needH: "All we need from you",
+      needP: "Send us a copy of your latest tender submission (or the announcement for your next one) — we handle the rest.",
+      pilotTag: "Special offer",
+      pilotH: "Your first pilot is completely free",
+      pilotP: "No commitment — try us on your next tender and see the difference for yourself.",
+      pilotCta: "Book your free pilot",
+      footer: "Ataak — a service by Knowledge Horizon for Trading · Sultanate of Oman"
+    }
+  };
+
+  var ids = ["tagline:header-tagline","heroBadge:hero-badge","heroTitle:hero-title","heroSub:hero-sub",
+    "heroCta:hero-cta-label","heroArrow:hero-cta-arrow","heroNote:hero-note",
+    "problemsH2:problems-h2","problemsSub:problems-sub",
+    "p1h:p1-h","p1p:p1-p","p2h:p2-h","p2p:p2-p","p3h:p3-h","p3p:p3-p","p4h:p4-h","p4p:p4-p",
+    "offerH2:offer-h2","s1h:s1-h","s1p:s1-p","s2h:s2-h","s2p:s2-p","s3h:s3-h","s3p:s3-p",
+    "needH:need-h","needP:need-p",
+    "pilotTag:pilot-tag","pilotH:pilot-h","pilotP:pilot-p","pilotCta:pilot-cta-label",
+    "footer:footer-p"];
+
+  function applyLang(lang){
+    var dict = STR[lang];
+    var root = document.getElementById('ataak-root');
+    root.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+    root.setAttribute('lang', lang);
+    root.style.fontFamily = lang === 'ar' ? "'Tajawal',sans-serif" : "'Inter',sans-serif";
+    ids.forEach(function(pair){
+      var parts = pair.split(':');
+      var el = document.getElementById(parts[1]);
+      if(el) el.textContent = dict[parts[0]];
+    });
+    var btn = document.getElementById('lang-toggle');
+    btn.textContent = dict.toggleLabel;
+    btn.setAttribute('data-target', lang === 'ar' ? 'en' : 'ar');
+  }
+
+  document.getElementById('lang-toggle').addEventListener('click', function(){
+    applyLang(this.getAttribute('data-target'));
+  });
+
+  applyLang('ar');
+})();
+</script>
+</body>
+</html>
