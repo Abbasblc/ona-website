@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بانك المناقصات — عطاءك</title>
+<style>
+  body{margin:0}
+  @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&family=Inter:wght@400;500;600;800&display=swap');
+  a{color:inherit;text-decoration:none}
+  .wa-btn:hover{background:#0b2f30}
+  .tcard:hover{transform:translateY(-3px); box-shadow:0 10px 28px -10px rgba(15,61,62,0.18)}
+  .scard:hover{transform:translateY(-3px); box-shadow:0 10px 28px -10px rgba(15,61,62,0.12)}
+  .lang-btn:hover{background:#0F3D3E; color:#fff}
+  .navlink:hover{opacity:0.75}
+</style>
+</head>
+<body>
+
+<div id="ataak-root" dir="rtl" lang="ar" style="width:100%; max-width:100%; box-sizing:border-box; background:#FBF8F0; color:#1B1B18; font-family:'Tajawal',sans-serif; line-height:1.7; overflow-x:hidden; position:relative">
+
+  <!-- Flag-stripe accent -->
+  <div style="display:flex; height:5px; width:100%">
+    <div style="flex:1; background:#C8102E"></div>
+    <div style="flex:1; background:#FFFFFF; border-top:1px solid #ECE5D4; border-bottom:1px solid #ECE5D4"></div>
+    <div style="flex:1; background:#00732F"></div>
+  </div>
+
+  <!-- Header -->
+  <div style="display:flex; justify-content:space-between; align-items:center; padding:20px 48px; max-width:1100px; margin:0 auto; gap:16px; flex-wrap:wrap">
+    <div style="display:flex; align-items:center; gap:12px">
+      <a href="./index.html" style="font-family:'Tajawal',sans-serif; font-weight:900; font-size:24px; color:#0F3D3E; letter-spacing:0.5px">عطاءك</a>
+      <a href="./index.html" id="nav-home" class="navlink" style="font-size:13px; color:#5a5346; border-right:1px solid #ECE5D4; padding-right:12px; font-weight:700; transition:opacity .15s">الرئيسية</a>
+    </div>
+    <button id="lang-toggle" data-target="en" style="cursor:pointer; background:#fff; border:1.5px solid #0F3D3E; color:#0F3D3E; font-weight:700; font-size:13px; padding:9px 18px; border-radius:999px; transition:background .15s,color .15s; font-family:inherit">English</button>
+  </div>
+
+  <!-- Hero -->
+  <div style="max-width:860px; margin:0 auto; padding:16px 32px 32px; text-align:center">
+    <div id="hero-badge" style="display:inline-block; background:#0F3D3E1A; color:#0F3D3E; font-size:13px; font-weight:700; padding:7px 18px; border-radius:999px; margin-bottom:20px">مصدر واحد لمتابعة مناقصات عُمان</div>
+    <h1 id="hero-title" style="margin:0 0 16px; font-size:36px; font-weight:900; color:#13211F; line-height:1.35">بانك المناقصات العُمانية</h1>
+    <p id="hero-sub" style="margin:0; font-size:17px; color:#4a443a; font-weight:500; max-width:680px; margin-left:auto; margin-right:auto">نجمع لكم المناقصات الحكومية المفتوحة من المصادر الرسمية العُمانية في مكان واحد، بنفس الحقول التي نرتّب بها مستنداتكم — حتى توفّروا وقت البحث أيضًا.</p>
+    <div id="hero-updated" style="margin-top:16px; font-size:13px; color:#8a8375"></div>
+  </div>
+
+  <!-- Live tenders -->
+  <div style="max-width:1000px; margin:0 auto; padding:8px 32px 16px">
+    <h2 id="live-h2" style="font-size:22px; font-weight:800; color:#13211F; margin:0 0 6px">مناقصات مفتوحة الآن</h2>
+    <p id="live-sub" style="font-size:14px; color:#8a8375; margin:0 0 22px">مُحدّثة يدويًا من بوابة الموردين الرسمية — تحقّقوا دائمًا من الرابط الرسمي قبل التقديم.</p>
+    <div id="tender-list" style="display:flex; flex-direction:column; gap:16px"></div>
+  </div>
+
+  <!-- Other sources we monitor -->
+  <div style="max-width:1000px; margin:0 auto; padding:40px 32px 16px">
+    <h2 id="sources-h2" style="font-size:22px; font-weight:800; color:#13211F; margin:0 0 6px">مصادر أخرى نراقبها</h2>
+    <p id="sources-sub" style="font-size:14px; color:#8a8375; margin:0 0 22px">هذه الجهات تنشر مناقصاتها عبر بوّابات تتطلّب تسجيلًا مسبقًا أو لا تُظهر قائمة عامة مباشرة — لذلك لا نعرضها كبطاقات هنا، لكننا نتابعها يدويًا لعملائنا حسب القطاع المطلوب.</p>
+    <div id="source-list" style="display:flex; flex-wrap:wrap; gap:16px"></div>
+  </div>
+
+  <!-- CTA -->
+  <div style="max-width:780px; margin:0 auto; padding:40px 32px 56px; text-align:center">
+    <div style="background:linear-gradient(135deg,#0F3D3E,#14504f); border-radius:16px; padding:34px 36px; color:#fff; box-shadow:0 16px 36px -16px rgba(15,61,62,0.5)">
+      <h3 id="cta-h" style="margin:0 0 10px; font-size:19px; font-weight:800">تبحثون عن مناقصة في قطاعكم تحديدًا؟</h3>
+      <p id="cta-p" style="margin:0 0 22px; font-size:15px; color:#d9e6e5">أخبرونا بمجال نشاطكم ودرجة تصنيفكم، ونرسل لكم المناقصات المناسبة فور نشرها — ونساعدكم على تجهيز الملف كاملًا.</p>
+      <a id="cta-btn" href="https://api.whatsapp.com/send?phone=96895806141&text=مرحباً%2C%20أرغب%20بمتابعة%20مناقصات%20قطاعي" class="wa-btn" style="display:inline-flex; align-items:center; gap:10px; background:#fff; color:#0F3D3E; font-weight:700; font-size:16px; padding:14px 30px; border-radius:12px; transition:background .15s">
+        <span id="cta-label">تواصلوا معنا عبر واتساب</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div style="border-top:1px solid #ECE5D4; padding:28px 32px; text-align:center">
+    <p id="footer-p" style="margin:0; font-size:13px; color:#9c9484">عطاءك — خدمة من أفق المعرفة للتجارة (Knowledge Horizon for Trading) · سلطنة عُمان</p>
+  </div>
+
+</div>
+
+<script>
+(function(){
+
+  // ---- Data: verified live tenders (manually checked against official source) ----
+  var TENDERS = [
+    {
+      number: "46/2026",
+      titleAr: "أعمال التهيئة لمشروع كلوب ميد مسندم",
+      titleEn: "Enabling Works for Club Med Musandam",
+      authority: "OMRAN Group",
+      sectorAr: "إنشاءات / سياحة",
+      sectorEn: "Construction / Tourism",
+      published: "2026-12-01",
+      closing: "2026-12-24",
+      link: "https://omran.om/tenders/enabling-works-for-club-med-musandam",
+      source: "OMRAN Suppliers Gateway"
+    },
+    {
+      number: "30/2026",
+      titleAr: "خدمات اللوحات الإعلانية ليافطات مشاريع مجموعة عُمران (عقد إطاري)",
+      titleEn: "Billboards and Hoardings Services for OMRAN Group Projects (Call-off Contract)",
+      authority: "OMRAN Group",
+      sectorAr: "إعلان / خدمات تسويقية",
+      sectorEn: "Advertising / Marketing services",
+      published: "2026-11-18",
+      closing: "2026-12-09",
+      link: "https://omran.om/tenders/billboards-and-hoardings-services-for-omran-group-projects-call-off-contract",
+      source: "OMRAN Suppliers Gateway"
+    }
+  ];
+
+  var SOURCES = [
+    {
+      nameAr: "بوابة الموردين — مجموعة عُمران",
+      nameEn: "OMRAN Suppliers Gateway",
+      descAr: "قائمة عامة بالمناقصات المفتوحة، بدون تسجيل مسبق — المصدر الحالي لبطاقاتنا أعلاه.",
+      descEn: "Public list of open tenders, no login required — the current source for the cards above.",
+      link: "https://omran.om/suppliers-gateway"
+    },
+    {
+      nameAr: "منصة فرص (OIA)",
+      nameEn: "Furas Platform (OIA)",
+      descAr: "رؤية مبكرة (٣–٦ أشهر) لمناقصات مخطّطة من هيئة الاستثمار العُماني وشركاتها التابعة — تتطلّب تسجيل كمورّد.",
+      descEn: "Early visibility (3–6 months) of planned tenders from Oman Investment Authority and its companies — supplier registration required.",
+      link: "https://www.oia.gov.om"
+    },
+    {
+      nameAr: "مجموعة نماء (نماء للمياه والكهرباء)",
+      nameEn: "Nama Group (Power & Water)",
+      descAr: "مناقصات الطاقة والمياه تُنشر عبر مواقع الشركات التابعة كلٌّ على حدة، غالبًا بدون قائمة مجمّعة عامة.",
+      descEn: "Power and water tenders are published per subsidiary company site, usually without one combined public list.",
+      link: "https://omanpwp.om"
+    },
+    {
+      nameAr: "منصة تُورِّد — OQ",
+      nameEn: "Tawreed Portal — OQ",
+      descAr: "مناقصات النفط والغاز لمجموعة OQ — تُعرض بعد تسجيل الدخول كمورّد معتمد.",
+      descEn: "Oil & gas tenders for the OQ Group — visible after signing in as a registered vendor.",
+      link: "https://tawreed.oq.com"
+    },
+    {
+      nameAr: "الهيئة التنظيمية للاتصالات (TRA)",
+      nameEn: "Telecommunications Regulatory Authority (TRA)",
+      descAr: "مناقصات تقنية واتصالات — تُنشر على صفحة مناقصات الهيئة دون تحديث منتظم دائمًا.",
+      descEn: "Tech and telecom tenders — published on the authority's tenders page, not always updated regularly.",
+      link: "https://www.tra.gov.om/En/Tenders.jsp"
+    }
+  ];
+
+  var STR = {
+    ar: {
+      navHome: "الرئيسية",
+      toggleLabel: "English",
+      heroBadge: "مصدر واحد لمتابعة مناقصات عُمان",
+      heroTitle: "بانك المناقصات العُمانية",
+      heroSub: "نجمع لكم المناقصات الحكومية المفتوحة من المصادر الرسمية العُمانية في مكان واحد، بنفس الحقول التي نرتّب بها مستنداتكم — حتى توفّروا وقت البحث أيضًا.",
+      heroUpdated: "آخر مراجعة يدوية: ",
+      liveH2: "مناقصات مفتوحة الآن",
+      liveSub: "مُحدّثة يدويًا من بوابة الموردين الرسمية — تحقّقوا دائمًا من الرابط الرسمي قبل التقديم.",
+      sourcesH2: "مصادر أخرى نراقبها",
+      sourcesSub: "هذه الجهات تنشر مناقصاتها عبر بوّابات تتطلّب تسجيلًا مسبقًا أو لا تُظهر قائمة عامة مباشرة — لذلك لا نعرضها كبطاقات هنا، لكننا نتابعها يدويًا لعملائنا حسب القطاع المطلوب.",
+      ctaH: "تبحثون عن مناقصة في قطاعكم تحديدًا؟",
+      ctaP: "أخبرونا بمجال نشاطكم ودرجة تصنيفكم، ونرسل لكم المناقصات المناسبة فور نشرها — ونساعدكم على تجهيز الملف كاملًا.",
+      ctaLabel: "تواصلوا معنا عبر واتساب",
+      footer: "عطاءك — خدمة من أفق المعرفة للتجارة (Knowledge Horizon for Trading) · سلطنة عُمان",
+      fieldAuthority: "الجهة المالكة",
+      fieldSector: "القطاع",
+      fieldPublished: "تاريخ النشر",
+      fieldClosing: "الموعد النهائي",
+      fieldSource: "المصدر",
+      viewOfficial: "عرض الإعلان الرسمي",
+      askHelp: "نريد مساعدتكم على هذا العطاء",
+      daysLeftSuffix: " يوم متبقٍ",
+      dayLeftSuffix: " يوم واحد متبقٍ",
+      closesTodayLabel: "ينتهي اليوم",
+      closedLabel: "انتهى الموعد",
+      urgentLabel: "عاجل"
+    },
+    en: {
+      navHome: "Home",
+      toggleLabel: "العربية",
+      heroBadge: "One place to track Oman's tenders",
+      heroTitle: "Oman Tender Bank",
+      heroSub: "We gather open government tenders from Oman's official sources in one place, using the same fields we use to organize your own submissions — so you save research time too.",
+      heroUpdated: "Last manually reviewed: ",
+      liveH2: "Currently open tenders",
+      liveSub: "Manually updated from the official suppliers gateway — always verify against the official link before submitting.",
+      sourcesH2: "Other sources we monitor",
+      sourcesSub: "These organizations publish tenders through portals that require prior registration, or don't show a direct public list — so we don't list them as cards here, but we track them manually for clients by sector.",
+      ctaH: "Looking for a tender in your specific sector?",
+      ctaP: "Tell us your field of activity and grade/classification, and we'll send you matching tenders as soon as they're published — and help you prepare the full submission.",
+      ctaLabel: "Message us on WhatsApp",
+      footer: "Ataak — a service by Knowledge Horizon for Trading · Sultanate of Oman",
+      fieldAuthority: "Issuing authority",
+      fieldSector: "Sector",
+      fieldPublished: "Published",
+      fieldClosing: "Deadline",
+      fieldSource: "Source",
+      viewOfficial: "View official notice",
+      askHelp: "We want help with this tender",
+      daysLeftSuffix: " days left",
+      dayLeftSuffix: " day left",
+      closesTodayLabel: "Closes today",
+      closedLabel: "Closed",
+      urgentLabel: "Urgent"
+    }
+  };
+
+  var ids = ["navHome:nav-home","heroBadge:hero-badge","heroTitle:hero-title","heroSub:hero-sub",
+    "liveH2:live-h2","liveSub:live-sub","sourcesH2:sources-h2","sourcesSub:sources-sub",
+    "ctaH:cta-h","ctaP:cta-p","ctaLabel:cta-label","footer:footer-p"];
+
+  var currentLang = 'ar';
+
+  function fmtDate(iso, lang){
+    var d = new Date(iso + "T00:00:00Z");
+    var monthsAr = ["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"];
+    var monthsEn = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+    var months = lang === 'ar' ? monthsAr : monthsEn;
+    return d.getUTCDate() + " " + months[d.getUTCMonth()] + " " + d.getUTCFullYear();
+  }
+
+  function daysRemaining(iso){
+    var today = new Date();
+    var todayUTC = Date.UTC(today.getUTCFullYear(), today.getUTCMonth(), today.getUTCDate());
+    var close = new Date(iso + "T00:00:00Z").getTime();
+    return Math.round((close - todayUTC) / 86400000);
+  }
+
+  function renderTenders(lang){
+    var dict = STR[lang];
+    var list = document.getElementById('tender-list');
+    list.innerHTML = '';
+    TENDERS.forEach(function(t){
+      var dleft = daysRemaining(t.closing);
+      var urgent = dleft <= 3;
+      var countdownText;
+      if (dleft < 0) countdownText = dict.closedLabel;
+      else if (dleft === 0) countdownText = dict.closesTodayLabel;
+      else if (dleft === 1) countdownText = "1" + dict.dayLeftSuffix;
+      else countdownText = dleft + dict.daysLeftSuffix;
+
+      var card = document.createElement('div');
+      card.className = 'tcard';
+      card.style.cssText = "background:#fff; border:1px solid #ECE5D4; border-radius:14px; padding:24px 26px; transition:transform .15s,box-shadow .15s;";
+
+      var title = lang === 'ar' ? t.titleAr : t.titleEn;
+      var sector = lang === 'ar' ? t.sectorAr : t.sectorEn;
+
+      card.innerHTML =
+        '<div style="display:flex; justify-content:space-between; align-items:flex-start; gap:14px; flex-wrap:wrap; margin-bottom:12px">' +
+          '<div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap">' +
+            '<span style="font-family:\'Inter\',sans-serif; font-weight:800; font-size:13px; color:#0F3D3E; background:#0F3D3E14; padding:5px 12px; border-radius:999px">' + t.number + '</span>' +
+            (urgent && dleft >= 0 ? '<span style="font-weight:800; font-size:12px; color:#fff; background:#C8102E; padding:5px 12px; border-radius:999px">' + dict.urgentLabel + '</span>' : '') +
+          '</div>' +
+          '<span style="font-weight:800; font-size:13px; color:' + (dleft < 0 ? '#9c9484' : (urgent ? '#C8102E' : '#1a7a3d')) + '">' + countdownText + '</span>' +
+        '</div>' +
+        '<h3 style="margin:0 0 14px; font-size:17px; font-weight:700; color:#13211F; line-height:1.5">' + title + '</h3>' +
+        '<div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px 18px; margin-bottom:18px">' +
+          '<div><div style="font-size:12px; color:#8a8375; margin-bottom:3px">' + dict.fieldAuthority + '</div><div style="font-size:14px; font-weight:600; color:#13211F">' + t.authority + '</div></div>' +
+          '<div><div style="font-size:12px; color:#8a8375; margin-bottom:3px">' + dict.fieldSector + '</div><div style="font-size:14px; font-weight:600; color:#13211F">' + sector + '</div></div>' +
+          '<div><div style="font-size:12px; color:#8a8375; margin-bottom:3px">' + dict.fieldPublished + '</div><div style="font-size:14px; font-weight:600; color:#13211F">' + fmtDate(t.published, lang) + '</div></div>' +
+          '<div><div style="font-size:12px; color:#8a8375; margin-bottom:3px">' + dict.fieldClosing + '</div><div style="font-size:14px; font-weight:600; color:#13211F">' + fmtDate(t.closing, lang) + '</div></div>' +
+          '<div><div style="font-size:12px; color:#8a8375; margin-bottom:3px">' + dict.fieldSource + '</div><div style="font-size:14px; font-weight:600; color:#13211F">' + t.source + '</div></div>' +
+        '</div>' +
+        '<div style="display:flex; gap:10px; flex-wrap:wrap">' +
+          '<a href="' + t.link + '" target="_blank" rel="noopener" style="font-weight:700; font-size:13px; color:#0F3D3E; border:1.5px solid #0F3D3E; padding:9px 16px; border-radius:10px">' + dict.viewOfficial + ' ↗</a>' +
+          '<a href="https://api.whatsapp.com/send?phone=96895806141&text=' + encodeURIComponent((lang==='ar' ? 'مرحباً، أريد مساعدتكم على مناقصة رقم ' : 'Hello, I need help with tender No. ') + t.number) + '" target="_blank" rel="noopener" class="wa-btn" style="font-weight:700; font-size:13px; color:#fff; background:#0F3D3E; padding:9px 16px; border-radius:10px; transition:background .15s">' + dict.askHelp + '</a>' +
+        '</div>';
+
+      list.appendChild(card);
+    });
+  }
+
+  function renderSources(lang){
+    var list = document.getElementById('source-list');
+    list.innerHTML = '';
+    SOURCES.forEach(function(s){
+      var card = document.createElement('a');
+      card.className = 'scard';
+      card.href = s.link;
+      card.target = '_blank';
+      card.rel = 'noopener';
+      card.style.cssText = "display:block; flex:1 1 280px; min-width:0; background:#fff; border:1px solid #ECE5D4; border-radius:14px; padding:20px 22px; transition:transform .15s,box-shadow .15s;";
+      var name = lang === 'ar' ? s.nameAr : s.nameEn;
+      var desc = lang === 'ar' ? s.descAr : s.descEn;
+      card.innerHTML =
+        '<h4 style="margin:0 0 8px; font-size:15px; font-weight:700; color:#13211F">' + name + ' ↗</h4>' +
+        '<p style="margin:0; font-size:13px; color:#5a5346">' + desc + '</p>';
+      list.appendChild(card);
+    });
+  }
+
+  function applyLang(lang){
+    currentLang = lang;
+    var dict = STR[lang];
+    var root = document.getElementById('ataak-root');
+    root.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+    root.setAttribute('lang', lang);
+    root.style.fontFamily = lang === 'ar' ? "'Tajawal',sans-serif" : "'Inter',sans-serif";
+    ids.forEach(function(pair){
+      var parts = pair.split(':');
+      var el = document.getElementById(parts[1]);
+      if(el) el.textContent = dict[parts[0]];
+    });
+    var btn = document.getElementById('lang-toggle');
+    btn.textContent = dict.toggleLabel;
+    btn.setAttribute('data-target', lang === 'ar' ? 'en' : 'ar');
+
+    var updatedEl = document.getElementById('hero-updated');
+    updatedEl.textContent = dict.heroUpdated + fmtDate("2026-12-08", lang);
+
+    renderTenders(lang);
+    renderSources(lang);
+  }
+
+  document.getElementById('lang-toggle').addEventListener('click', function(){
+    applyLang(this.getAttribute('data-target'));
+  });
+
+  applyLang('ar');
+})();
+</script>
+</body>
+</html>

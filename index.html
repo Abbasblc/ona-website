@@ -31,7 +31,10 @@
       <div style="font-family:'Tajawal',sans-serif; font-weight:900; font-size:24px; color:#0F3D3E; letter-spacing:0.5px">عطاءك</div>
       <div id="header-tagline" style="font-size:13px; color:#8a8375; border-right:1px solid #ECE5D4; padding-right:12px">من أفق المعرفة للتجارة</div>
     </div>
-    <button id="lang-toggle" data-target="en" style="cursor:pointer; background:#fff; border:1.5px solid #0F3D3E; color:#0F3D3E; font-weight:700; font-size:13px; padding:9px 18px; border-radius:999px; transition:background .15s,color .15s; font-family:inherit">English</button>
+    <div style="display:flex; align-items:center; gap:16px; flex-wrap:wrap">
+      <a id="nav-tenders" href="./tenders.html" style="font-size:13px; font-weight:700; color:#0F3D3E">بانك المناقصات</a>
+      <button id="lang-toggle" data-target="en" style="cursor:pointer; background:#fff; border:1.5px solid #0F3D3E; color:#0F3D3E; font-weight:700; font-size:13px; padding:9px 18px; border-radius:999px; transition:background .15s,color .15s; font-family:inherit">English</button>
+    </div>
   </div>
 
   <!-- Hero -->
@@ -203,6 +206,7 @@
   var STR = {
     ar: {
       tagline: "من أفق المعرفة للتجارة",
+      navTenders: "بانك المناقصات",
       toggleLabel: "English",
       heroBadge: "لمقاولي ومورّدي المناقصات الحكومية في عُمان",
       heroTitle: "عطاءك جاهز… بلا إرهاق النماذج",
@@ -249,6 +253,7 @@
     },
     en: {
       tagline: "by Knowledge Horizon for Trading",
+      navTenders: "Tender Bank",
       toggleLabel: "العربية",
       heroBadge: "For government tender contractors & suppliers in Oman",
       heroTitle: "Ataak — your tender, ready. No paperwork fatigue.",
@@ -295,7 +300,7 @@
     }
   };
 
-  var ids = ["tagline:header-tagline","heroBadge:hero-badge","heroTitle:hero-title","heroSub:hero-sub",
+  var ids = ["tagline:header-tagline","navTenders:nav-tenders","heroBadge:hero-badge","heroTitle:hero-title","heroSub:hero-sub",
     "heroCta:hero-cta-label","heroArrow:hero-cta-arrow","heroNote:hero-note",
     "problemsH2:problems-h2","problemsSub:problems-sub",
     "p1h:p1-h","p1p:p1-p","p2h:p2-h","p2p:p2-p","p3h:p3-h","p3p:p3-p","p4h:p4-h","p4p:p4-p",
