@@ -131,6 +131,50 @@
     </div>
   </div>
 
+  <!-- Submission form -->
+  <div style="max-width:780px; margin:0 auto; padding:16px 32px 16px">
+    <div style="background:#fff; border:1px solid #ECE5D4; border-radius:16px; padding:32px 30px; box-shadow:0 10px 30px -18px rgba(15,61,62,0.18)">
+      <h3 id="form-h" style="margin:0 0 20px; font-size:19px; font-weight:800; color:#13211F; text-align:center">أرسلوا طلبكم الآن</h3>
+
+      <form id="submit-form" novalidate>
+        <input type="text" name="website" id="hp-field" autocomplete="off" tabindex="-1" style="position:absolute; left:-9999px; width:1px; height:1px; opacity:0">
+
+        <div style="margin-bottom:16px">
+          <label id="form-company-label" for="company_name" style="display:block; font-size:14px; font-weight:700; color:#13211F; margin-bottom:6px">اسم الشركة</label>
+          <input type="text" id="company_name" name="company_name" required style="width:100%; box-sizing:border-box; padding:12px 14px; border:1.5px solid #ECE5D4; border-radius:10px; font-family:inherit; font-size:15px; background:#FBF8F0">
+        </div>
+
+        <div style="margin-bottom:16px">
+          <label id="form-details-label" for="details" style="display:block; font-size:14px; font-weight:700; color:#13211F; margin-bottom:6px">ماذا تحتاجون بالضبط؟</label>
+          <textarea id="details" name="details" required rows="4" style="width:100%; box-sizing:border-box; padding:12px 14px; border:1.5px solid #ECE5D4; border-radius:10px; font-family:inherit; font-size:15px; background:#FBF8F0; resize:vertical"></textarea>
+        </div>
+
+        <div style="margin-bottom:22px">
+          <label id="form-file-label" for="documents" style="display:block; font-size:14px; font-weight:700; color:#13211F; margin-bottom:6px">رفع إعلان المناقصة أو المستندات</label>
+          <input type="file" id="documents" name="documents[]" multiple required accept=".pdf,.doc,.docx,.jpg,.jpeg,.png,.zip,.xls,.xlsx" style="width:100%; box-sizing:border-box; padding:10px 12px; border:1.5px dashed #C9A227; border-radius:10px; font-family:inherit; font-size:14px; background:#FDF8EC">
+          <div id="form-file-hint" style="margin-top:6px; font-size:12px; color:#8a8375">PDF, Word, Excel, صور أو ملف مضغوط — حتى 15 ميجابايت لكل ملف</div>
+        </div>
+
+        <button id="form-submit-btn" type="submit" style="width:100%; cursor:pointer; background:#0F3D3E; color:#fff; font-weight:700; font-size:16px; padding:14px; border:none; border-radius:12px; font-family:inherit; transition:background .15s">إرسال الطلب</button>
+
+        <div id="form-status" style="margin-top:14px; font-size:14px; text-align:center"></div>
+      </form>
+
+      <div style="display:flex; align-items:center; gap:12px; margin:26px 0">
+        <div style="flex:1; height:1px; background:#ECE5D4"></div>
+        <span id="form-or" style="font-size:13px; color:#8a8375">أو</span>
+        <div style="flex:1; height:1px; background:#ECE5D4"></div>
+      </div>
+
+      <div style="text-align:center">
+        <p id="form-wa-text" style="margin:0 0 10px; font-size:14px; color:#5a5346">راسلونا مباشرة عبر واتساب على</p>
+        <a href="https://wa.me/96895806141" style="font-weight:800; font-size:17px; color:#0F3D3E; display:inline-flex; align-items:center; gap:8px">
+          <span style="font-size:18px">📱</span> +968 9580 6141
+        </a>
+      </div>
+    </div>
+  </div>
+
   <!-- Free pilot -->
   <div style="max-width:780px; margin:0 auto; padding:28px 32px 56px; text-align:center">
     <div style="border:2px dashed #C9A227; border-radius:16px; padding:30px 28px; background:#FDF8EC">
@@ -181,6 +225,17 @@
       s3p: "نختصر ساعات العمل المتكرر إلى تنسيق واحد سريع، تراجعونه وتوافقون عليه قبل الإرسال.",
       needH: "كل ما نحتاجه منكم",
       needP: "أرسلوا لنا نسخة من آخر مناقصة تقدّمتم لها (أو إعلان المناقصة القادمة)، ونتولى الباقي.",
+      formH: "أرسلوا طلبكم الآن",
+      formCompanyLabel: "اسم الشركة",
+      formDetailsLabel: "ماذا تحتاجون بالضبط؟",
+      formFileLabel: "رفع إعلان المناقصة أو المستندات",
+      formFileHint: "PDF, Word, Excel, صور أو ملف مضغوط — حتى 15 ميجابايت لكل ملف",
+      formSubmitLabel: "إرسال الطلب",
+      formSubmittingLabel: "جارٍ الإرسال…",
+      formOr: "أو",
+      formWaText: "راسلونا مباشرة عبر واتساب على",
+      formSuccess: "تم استلام طلبكم بنجاح! سنتواصل معكم خلال ساعات العمل.",
+      formErrGeneric: "حدث خطأ غير متوقع. يرجى المحاولة لاحقًا أو التواصل عبر واتساب.",
       pilotTag: "عرض خاص",
       pilotH: "التجربة الأولى مجانية بالكامل",
       pilotP: "بدون أي التزام — جرّبونا على مناقصتكم القادمة وشاهدوا الفرق بأنفسكم.",
@@ -215,6 +270,17 @@
       s3p: "We turn repetitive paperwork hours into one quick package you review and approve before sending.",
       needH: "All we need from you",
       needP: "Send us a copy of your latest tender submission (or the announcement for your next one) — we handle the rest.",
+      formH: "Submit your request now",
+      formCompanyLabel: "Company name",
+      formDetailsLabel: "What exactly do you need?",
+      formFileLabel: "Upload the tender announcement or documents",
+      formFileHint: "PDF, Word, Excel, images or a zip file — up to 15MB per file",
+      formSubmitLabel: "Submit request",
+      formSubmittingLabel: "Sending…",
+      formOr: "or",
+      formWaText: "Message us directly on WhatsApp at",
+      formSuccess: "Your request was received! We'll be in touch during business hours.",
+      formErrGeneric: "Something went wrong. Please try again later or reach us on WhatsApp.",
       pilotTag: "Special offer",
       pilotH: "Your first pilot is completely free",
       pilotP: "No commitment — try us on your next tender and see the difference for yourself.",
@@ -229,10 +295,16 @@
     "p1h:p1-h","p1p:p1-p","p2h:p2-h","p2p:p2-p","p3h:p3-h","p3p:p3-p","p4h:p4-h","p4p:p4-p",
     "offerH2:offer-h2","s1h:s1-h","s1p:s1-p","s2h:s2-h","s2p:s2-p","s3h:s3-h","s3p:s3-p",
     "needH:need-h","needP:need-p",
+    "formH:form-h","formCompanyLabel:form-company-label","formDetailsLabel:form-details-label",
+    "formFileLabel:form-file-label","formFileHint:form-file-hint","formOr:form-or","formWaText:form-wa-text",
+    "formSubmitLabel:form-submit-btn",
     "pilotTag:pilot-tag","pilotH:pilot-h","pilotP:pilot-p","pilotCta:pilot-cta-label",
     "footer:footer-p"];
 
+  var currentLang = 'ar';
+
   function applyLang(lang){
+    currentLang = lang;
     var dict = STR[lang];
     var root = document.getElementById('ataak-root');
     root.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
@@ -253,6 +325,52 @@
   });
 
   applyLang('ar');
+
+  // Submission form
+  var form = document.getElementById('submit-form');
+  if (form) {
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var dict = STR[currentLang];
+      var statusEl = document.getElementById('form-status');
+      var btn = document.getElementById('form-submit-btn');
+      var fileInput = document.getElementById('documents');
+
+      if (!fileInput.files || fileInput.files.length === 0) {
+        statusEl.style.color = '#b3261e';
+        statusEl.textContent = currentLang === 'ar' ? 'يرجى إرفاق ملف واحد على الأقل' : 'Please attach at least one file';
+        return;
+      }
+
+      var fd = new FormData(form);
+      btn.disabled = true;
+      btn.textContent = dict.formSubmittingLabel;
+      statusEl.style.color = '#5a5346';
+      statusEl.textContent = '';
+
+      fetch('./backend/submit.php', { method: 'POST', body: fd })
+        .then(function(res){ return res.json().catch(function(){ return {success:false}; }); })
+        .then(function(data){
+          if (data && data.success) {
+            statusEl.style.color = '#1a7a3d';
+            statusEl.textContent = dict.formSuccess;
+            form.reset();
+          } else {
+            statusEl.style.color = '#b3261e';
+            var msg = currentLang === 'ar' ? (data && data.error_ar) : (data && data.error_en);
+            statusEl.textContent = msg || dict.formErrGeneric;
+          }
+        })
+        .catch(function(){
+          statusEl.style.color = '#b3261e';
+          statusEl.textContent = dict.formErrGeneric;
+        })
+        .finally(function(){
+          btn.disabled = false;
+          btn.textContent = dict.formSubmitLabel;
+        });
+    });
+  }
 })();
 </script>
 </body>
