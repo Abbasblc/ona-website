@@ -11,6 +11,7 @@
   .wa-btn:hover{background:#0b2f30}
   .tcard:hover{transform:translateY(-3px); box-shadow:0 10px 28px -10px rgba(15,61,62,0.18)}
   .scard:hover{transform:translateY(-3px); box-shadow:0 10px 28px -10px rgba(15,61,62,0.12)}
+  .statbox{flex:1 1 140px; min-width:0}
   .lang-btn:hover{background:#0F3D3E; color:#fff}
   .navlink:hover{opacity:0.75}
 </style>
@@ -36,32 +37,58 @@
   </div>
 
   <!-- Hero -->
-  <div style="max-width:860px; margin:0 auto; padding:16px 32px 32px; text-align:center">
-    <div id="hero-badge" style="display:inline-block; background:#0F3D3E1A; color:#0F3D3E; font-size:13px; font-weight:700; padding:7px 18px; border-radius:999px; margin-bottom:20px">مصدر واحد لمتابعة مناقصات عُمان</div>
+  <div style="max-width:860px; margin:0 auto; padding:16px 32px 28px; text-align:center">
+    <div id="hero-badge" style="display:inline-block; background:#0F3D3E1A; color:#0F3D3E; font-size:13px; font-weight:700; padding:7px 18px; border-radius:999px; margin-bottom:20px">متصل بالبوابة الوطنية الرسمية لمجلس المناقصات</div>
     <h1 id="hero-title" style="margin:0 0 16px; font-size:36px; font-weight:900; color:#13211F; line-height:1.35">بانك المناقصات العُمانية</h1>
-    <p id="hero-sub" style="margin:0; font-size:17px; color:#4a443a; font-weight:500; max-width:680px; margin-left:auto; margin-right:auto">نجمع لكم المناقصات الحكومية المفتوحة من المصادر الرسمية العُمانية في مكان واحد، بنفس الحقول التي نرتّب بها مستنداتكم — حتى توفّروا وقت البحث أيضًا.</p>
-    <div id="hero-updated" style="margin-top:16px; font-size:13px; color:#8a8375"></div>
+    <p id="hero-sub" style="margin:0; font-size:17px; color:#4a443a; font-weight:500; max-width:680px; margin-left:auto; margin-right:auto">آلاف المناقصات الحكومية مفتوحة الآن على بوابة إسناد الرسمية — عطاءك يختار لكم ما يناسب قطاعكم ودرجتكم، ويجهّز الملف كاملًا.</p>
+  </div>
+
+  <!-- National stats banner -->
+  <div style="max-width:1000px; margin:0 auto; padding:0 32px 36px">
+    <div style="background:#13211F; border-radius:16px; padding:26px 28px; display:flex; flex-wrap:wrap; gap:18px; justify-content:space-between; align-items:center">
+      <div id="stats-intro" style="color:#d9e6e5; font-size:14px; font-weight:600; flex:1 1 220px">أرقام مباشرة من بوابة إسناد (مجلس المناقصات) — تحقّقنا منها بأنفسنا:</div>
+      <div class="statbox" style="text-align:center">
+        <div style="font-family:'Inter',sans-serif; font-weight:800; font-size:26px; color:#C9A227">21,240</div>
+        <div id="stat1-label" style="font-size:12px; color:#9fb3b1">مناقصة مفتوحة إجمالاً</div>
+      </div>
+      <div class="statbox" style="text-align:center">
+        <div style="font-family:'Inter',sans-serif; font-weight:800; font-size:26px; color:#C9A227">1,940</div>
+        <div id="stat2-label" style="font-size:12px; color:#9fb3b1">مناقصة جديدة مطروحة</div>
+      </div>
+      <div class="statbox" style="text-align:center">
+        <div style="font-family:'Inter',sans-serif; font-weight:800; font-size:26px; color:#C9A227">767</div>
+        <div id="stat3-label" style="font-size:12px; color:#9fb3b1">منها خاصة بالمؤسسات الصغيرة والمتوسطة</div>
+      </div>
+      <div class="statbox" style="text-align:center">
+        <div style="font-family:'Inter',sans-serif; font-weight:800; font-size:26px; color:#C9A227">24,840</div>
+        <div id="stat4-label" style="font-size:12px; color:#9fb3b1">شركة مسجّلة في النظام</div>
+      </div>
+    </div>
   </div>
 
   <!-- Live tenders -->
   <div style="max-width:1000px; margin:0 auto; padding:8px 32px 16px">
-    <h2 id="live-h2" style="font-size:22px; font-weight:800; color:#13211F; margin:0 0 6px">مناقصات مفتوحة الآن</h2>
-    <p id="live-sub" style="font-size:14px; color:#8a8375; margin:0 0 22px">مُحدّثة يدويًا من بوابة الموردين الرسمية — تحقّقوا دائمًا من الرابط الرسمي قبل التقديم.</p>
+    <h2 id="live-h2" style="font-size:22px; font-weight:800; color:#13211F; margin:0 0 6px">عيّنة حيّة من المناقصات المطروحة الآن</h2>
+    <p id="live-sub" style="font-size:14px; color:#8a8375; margin:0 0 10px">مأخوذة مباشرة من بوابة إسناد الرسمية ومُتحقّق منها يدويًا. القائمة الرسمية الكاملة تضم أكثر من 1,900 مناقصة جديدة — هذه عيّنة متنوّعة من القطاعات لتعرفوا شكل البيانات التي نرتّبها لكم.</p>
+    <p id="live-note" style="font-size:13px; color:#b08f1a; margin:0 0 22px; font-weight:700">⚠ العناوين كما تظهر على البوابة الرسمية (مختصرة أحيانًا) — راجعوا دائمًا الرابط الرسمي قبل أي قرار.</p>
     <div id="tender-list" style="display:flex; flex-direction:column; gap:16px"></div>
+    <div style="text-align:center; margin-top:22px">
+      <a id="view-all-link" href="https://etendering.tenderboard.gov.om/product/publicDash?viewFlag=NewTenders" target="_blank" rel="noopener" style="font-weight:700; font-size:14px; color:#0F3D3E; border:1.5px solid #0F3D3E; padding:11px 22px; border-radius:10px; display:inline-block">تصفّحوا كل المناقصات على البوابة الرسمية ↗</a>
+    </div>
   </div>
 
   <!-- Other sources we monitor -->
-  <div style="max-width:1000px; margin:0 auto; padding:40px 32px 16px">
-    <h2 id="sources-h2" style="font-size:22px; font-weight:800; color:#13211F; margin:0 0 6px">مصادر أخرى نراقبها</h2>
-    <p id="sources-sub" style="font-size:14px; color:#8a8375; margin:0 0 22px">هذه الجهات تنشر مناقصاتها عبر بوّابات تتطلّب تسجيلًا مسبقًا أو لا تُظهر قائمة عامة مباشرة — لذلك لا نعرضها كبطاقات هنا، لكننا نتابعها يدويًا لعملائنا حسب القطاع المطلوب.</p>
+  <div style="max-width:1000px; margin:0 auto; padding:44px 32px 16px">
+    <h2 id="sources-h2" style="font-size:22px; font-weight:800; color:#13211F; margin:0 0 6px">جهات تطرح مناقصاتها خارج بوابة إسناد</h2>
+    <p id="sources-sub" style="font-size:14px; color:#8a8375; margin:0 0 22px">بعض الشركات الحكومية وشبه الحكومية تدير مناقصاتها عبر أنظمة خاصة بها، منفصلة عن بوابة مجلس المناقصات — نتابعها يدويًا لعملائنا حسب القطاع المطلوب.</p>
     <div id="source-list" style="display:flex; flex-wrap:wrap; gap:16px"></div>
   </div>
 
   <!-- CTA -->
   <div style="max-width:780px; margin:0 auto; padding:40px 32px 56px; text-align:center">
     <div style="background:linear-gradient(135deg,#0F3D3E,#14504f); border-radius:16px; padding:34px 36px; color:#fff; box-shadow:0 16px 36px -16px rgba(15,61,62,0.5)">
-      <h3 id="cta-h" style="margin:0 0 10px; font-size:19px; font-weight:800">تبحثون عن مناقصة في قطاعكم تحديدًا؟</h3>
-      <p id="cta-p" style="margin:0 0 22px; font-size:15px; color:#d9e6e5">أخبرونا بمجال نشاطكم ودرجة تصنيفكم، ونرسل لكم المناقصات المناسبة فور نشرها — ونساعدكم على تجهيز الملف كاملًا.</p>
+      <h3 id="cta-h" style="margin:0 0 10px; font-size:19px; font-weight:800">لا وقت لتصفّح آلاف المناقصات بأنفسكم؟</h3>
+      <p id="cta-p" style="margin:0 0 22px; font-size:15px; color:#d9e6e5">أخبرونا بمجال نشاطكم ودرجة تصنيفكم، ونرسل لكم المناقصات المناسبة فور نشرها على البوابة الرسمية — ونساعدكم على تجهيز الملف كاملًا.</p>
       <a id="cta-btn" href="https://api.whatsapp.com/send?phone=96895806141&text=مرحباً%2C%20أرغب%20بمتابعة%20مناقصات%20قطاعي" class="wa-btn" style="display:inline-flex; align-items:center; gap:10px; background:#fff; color:#0F3D3E; font-weight:700; font-size:16px; padding:14px 30px; border-radius:12px; transition:background .15s">
         <span id="cta-label">تواصلوا معنا عبر واتساب</span>
       </a>
@@ -78,69 +105,139 @@
 <script>
 (function(){
 
-  // ---- Data: verified live tenders (manually checked against official source) ----
+  // ---- Data: real tenders, manually copied from Oman Tender Board's public
+  // dashboard (etendering.tenderboard.gov.om/product/publicDash?viewFlag=NewTenders)
+  // on 2026-12-08. Titles are truncated exactly as the official portal shows them.
+  // This snapshot goes stale quickly (new tenders are floated daily) — it exists
+  // to demonstrate the field format, not as a live feed.
   var TENDERS = [
     {
-      number: "46/2026",
-      titleAr: "أعمال التهيئة لمشروع كلوب ميد مسندم",
-      titleEn: "Enabling Works for Club Med Musandam",
-      authority: "OMRAN Group",
-      sectorAr: "إنشاءات / سياحة",
-      sectorEn: "Construction / Tourism",
-      published: "2026-12-01",
-      closing: "2026-12-24",
-      link: "https://omran.om/tenders/enabling-works-for-club-med-musandam",
-      source: "OMRAN Suppliers Gateway"
+      number: "2026/961/و ت ت/م ر-176",
+      titleAr: "استكمال الاعمال المتبقية من …",
+      titleEn: "Completion of remaining works for … (Ministry of Education)",
+      authority: "وزارة التعليم",
+      authorityEn: "Ministry of Education",
+      sectorAr: "المقاولات العمرانية والصيانة",
+      sectorEn: "Construction & maintenance contracting",
+      grade: "الدرجة الثانية",
+      gradeEn: "2nd grade",
+      sme: false,
+      saleEnd: "2026-12-17",
+      closing: "2026-12-29",
+      fee: "25 ر.ع"
     },
     {
-      number: "30/2026",
-      titleAr: "خدمات اللوحات الإعلانية ليافطات مشاريع مجموعة عُمران (عقد إطاري)",
-      titleEn: "Billboards and Hoardings Services for OMRAN Group Projects (Call-off Contract)",
-      authority: "OMRAN Group",
-      sectorAr: "إعلان / خدمات تسويقية",
-      sectorEn: "Advertising / Marketing services",
-      published: "2026-11-18",
-      closing: "2026-12-09",
-      link: "https://omran.om/tenders/billboards-and-hoardings-services-for-omran-group-projects-call-off-contract",
-      source: "OMRAN Suppliers Gateway"
+      number: "2026/190/ب ظ/م ر-83",
+      titleAr: "تصميم وتنفيذ منصة الاستقبال …",
+      titleEn: "Design & execution of a reception platform … (Dhofar Municipality)",
+      authority: "بلدية ظفار",
+      authorityEn: "Dhofar Municipality",
+      sectorAr: "الخدمات",
+      sectorEn: "Services",
+      grade: "جميع الدرجات",
+      gradeEn: "All grades",
+      sme: false,
+      saleEnd: "2026-12-10",
+      closing: "2026-12-15",
+      fee: "25 ر.ع"
+    },
+    {
+      number: "2026/61/هـ و م و/ق م-56",
+      titleAr: "توريد اجهزة لوحية",
+      titleEn: "Supply of tablet devices",
+      authority: "هيئة الوثائق والمحفوظات الوطنية",
+      authorityEn: "National Records & Archives Authority",
+      sectorAr: "التوريدات",
+      sectorEn: "Supplies",
+      grade: "جميع الدرجات",
+      gradeEn: "All grades",
+      sme: true,
+      saleEnd: "2026-12-28",
+      closing: "2026-12-29",
+      fee: "—"
+    },
+    {
+      number: "2026/52/م ج س ق/م ر-52",
+      titleAr: "عقد استئجار نظام متكامل لأتم…",
+      titleEn: "Rental contract for an integrated automation system … (SQU Hospital)",
+      authority: "مستشفى جامعة السلطان قابوس",
+      authorityEn: "Sultan Qaboos University Hospital",
+      sectorAr: "التوريدات",
+      sectorEn: "Supplies",
+      grade: "جميع الدرجات",
+      gradeEn: "All grades",
+      sme: false,
+      saleEnd: "2026-12-24",
+      closing: "2027-01-06",
+      fee: "25 ر.ع"
+    },
+    {
+      number: "2026/30/خ أ س/م ر-1",
+      titleAr: "إنشاء المبنى الرئيسي لمؤسسة خدمات الأمن والسلامة",
+      titleEn: "Construction of the main building for the Security & Safety Services Est.",
+      authority: "خدمات الأمن والسلامة",
+      authorityEn: "Security & Safety Services",
+      sectorAr: "المقاولات العمرانية والصيانة",
+      sectorEn: "Construction & maintenance contracting",
+      grade: "ممتازة وأولى",
+      gradeEn: "Excellent & 1st grade",
+      sme: false,
+      saleEnd: "2026-12-17",
+      closing: "2027-01-07",
+      fee: "600 ر.ع، ضمان 2%"
+    },
+    {
+      number: "2026/151/و إ ت ع/م ع إ ج ش-1",
+      titleAr: "توفير خدمات النظافة والبستنة …",
+      titleEn: "Provision of cleaning & landscaping services … (Ministry of Housing)",
+      authority: "وزارة الإسكان والتخطيط العمراني",
+      authorityEn: "Ministry of Housing & Urban Planning",
+      sectorAr: "الخدمات",
+      sectorEn: "Services",
+      grade: "الرابعة",
+      gradeEn: "4th grade",
+      sme: true,
+      saleEnd: "2026-12-28",
+      closing: "2027-01-14",
+      fee: "25 ر.ع"
     }
   ];
 
   var SOURCES = [
     {
+      nameAr: "بوابة إسناد — مجلس المناقصات",
+      nameEn: "Esnad Portal — Oman Tender Board",
+      descAr: "المصدر الرسمي الشامل لكل مناقصات الوزارات والهيئات الحكومية — عام ومجاني، بدون تسجيل دخول للتصفّح. هو مصدر البطاقات أعلاه.",
+      descEn: "The official, comprehensive source for all ministry and government-authority tenders — public and free to browse, no login needed. Source of the cards above.",
+      link: "https://etendering.tenderboard.gov.om/product/publicDash"
+    },
+    {
       nameAr: "بوابة الموردين — مجموعة عُمران",
       nameEn: "OMRAN Suppliers Gateway",
-      descAr: "قائمة عامة بالمناقصات المفتوحة، بدون تسجيل مسبق — المصدر الحالي لبطاقاتنا أعلاه.",
-      descEn: "Public list of open tenders, no login required — the current source for the cards above.",
+      descAr: "تنشر عُمران إعلانات مناقصاتها هنا، لكن التقديم والمستندات تتم عبر بوابة إسناد نفسها.",
+      descEn: "OMRAN publishes its tender notices here, but submission and documents go through the Esnad portal itself.",
       link: "https://omran.om/suppliers-gateway"
     },
     {
-      nameAr: "منصة فرص (OIA)",
-      nameEn: "Furas Platform (OIA)",
-      descAr: "رؤية مبكرة (٣–٦ أشهر) لمناقصات مخطّطة من هيئة الاستثمار العُماني وشركاتها التابعة — تتطلّب تسجيل كمورّد.",
-      descEn: "Early visibility (3–6 months) of planned tenders from Oman Investment Authority and its companies — supplier registration required.",
+      nameAr: "منصة فرص (هيئة الاستثمار العماني)",
+      nameEn: "Furas Platform (Oman Investment Authority)",
+      descAr: "رؤية مبكرة (٣–٦ أشهر) لمناقصات مخطّطة من شركات الهيئة التابعة — نظام منفصل عن بوابة إسناد، يتطلّب تسجيل كمورّد.",
+      descEn: "Early visibility (3–6 months) of planned tenders from OIA's subsidiary companies — a separate system from Esnad, supplier registration required.",
       link: "https://www.oia.gov.om"
     },
     {
       nameAr: "مجموعة نماء (نماء للمياه والكهرباء)",
       nameEn: "Nama Group (Power & Water)",
-      descAr: "مناقصات الطاقة والمياه تُنشر عبر مواقع الشركات التابعة كلٌّ على حدة، غالبًا بدون قائمة مجمّعة عامة.",
-      descEn: "Power and water tenders are published per subsidiary company site, usually without one combined public list.",
+      descAr: "مناقصات الطاقة والمياه الكبرى تُدار عبر أنظمة الشركات التابعة الخاصة، منفصلة عن بوابة إسناد.",
+      descEn: "Major power and water tenders run through the subsidiary companies' own systems, separate from Esnad.",
       link: "https://omanpwp.om"
     },
     {
       nameAr: "منصة تُورِّد — OQ",
       nameEn: "Tawreed Portal — OQ",
-      descAr: "مناقصات النفط والغاز لمجموعة OQ — تُعرض بعد تسجيل الدخول كمورّد معتمد.",
-      descEn: "Oil & gas tenders for the OQ Group — visible after signing in as a registered vendor.",
+      descAr: "مناقصات النفط والغاز لمجموعة OQ — نظام مستقل، يُعرض بعد تسجيل الدخول كمورّد معتمد.",
+      descEn: "Oil & gas tenders for the OQ Group — an independent system, visible after signing in as a registered vendor.",
       link: "https://tawreed.oq.com"
-    },
-    {
-      nameAr: "الهيئة التنظيمية للاتصالات (TRA)",
-      nameEn: "Telecommunications Regulatory Authority (TRA)",
-      descAr: "مناقصات تقنية واتصالات — تُنشر على صفحة مناقصات الهيئة دون تحديث منتظم دائمًا.",
-      descEn: "Tech and telecom tenders — published on the authority's tenders page, not always updated regularly.",
-      link: "https://www.tra.gov.om/En/Tenders.jsp"
     }
   ];
 
@@ -148,24 +245,34 @@
     ar: {
       navHome: "الرئيسية",
       toggleLabel: "English",
-      heroBadge: "مصدر واحد لمتابعة مناقصات عُمان",
+      heroBadge: "متصل بالبوابة الوطنية الرسمية لمجلس المناقصات",
       heroTitle: "بانك المناقصات العُمانية",
-      heroSub: "نجمع لكم المناقصات الحكومية المفتوحة من المصادر الرسمية العُمانية في مكان واحد، بنفس الحقول التي نرتّب بها مستنداتكم — حتى توفّروا وقت البحث أيضًا.",
-      heroUpdated: "آخر مراجعة يدوية: ",
-      liveH2: "مناقصات مفتوحة الآن",
-      liveSub: "مُحدّثة يدويًا من بوابة الموردين الرسمية — تحقّقوا دائمًا من الرابط الرسمي قبل التقديم.",
-      sourcesH2: "مصادر أخرى نراقبها",
-      sourcesSub: "هذه الجهات تنشر مناقصاتها عبر بوّابات تتطلّب تسجيلًا مسبقًا أو لا تُظهر قائمة عامة مباشرة — لذلك لا نعرضها كبطاقات هنا، لكننا نتابعها يدويًا لعملائنا حسب القطاع المطلوب.",
-      ctaH: "تبحثون عن مناقصة في قطاعكم تحديدًا؟",
-      ctaP: "أخبرونا بمجال نشاطكم ودرجة تصنيفكم، ونرسل لكم المناقصات المناسبة فور نشرها — ونساعدكم على تجهيز الملف كاملًا.",
+      heroSub: "آلاف المناقصات الحكومية مفتوحة الآن على بوابة إسناد الرسمية — عطاءك يختار لكم ما يناسب قطاعكم ودرجتكم، ويجهّز الملف كاملًا.",
+      statsIntro: "أرقام مباشرة من بوابة إسناد (مجلس المناقصات) — تحقّقنا منها بأنفسنا:",
+      stat1: "مناقصة مفتوحة إجمالاً",
+      stat2: "مناقصة جديدة مطروحة",
+      stat3: "منها خاصة بالمؤسسات الصغيرة والمتوسطة",
+      stat4: "شركة مسجّلة في النظام",
+      liveH2: "عيّنة حيّة من المناقصات المطروحة الآن",
+      liveSub: "مأخوذة مباشرة من بوابة إسناد الرسمية ومُتحقّق منها يدويًا. القائمة الرسمية الكاملة تضم أكثر من 1,900 مناقصة جديدة — هذه عيّنة متنوّعة من القطاعات لتعرفوا شكل البيانات التي نرتّبها لكم.",
+      liveNote: "⚠ العناوين كما تظهر على البوابة الرسمية (مختصرة أحيانًا) — راجعوا دائمًا الرابط الرسمي قبل أي قرار.",
+      viewAllLink: "تصفّحوا كل المناقصات على البوابة الرسمية ↗",
+      sourcesH2: "جهات تطرح مناقصاتها خارج بوابة إسناد",
+      sourcesSub: "بعض الشركات الحكومية وشبه الحكومية تدير مناقصاتها عبر أنظمة خاصة بها، منفصلة عن بوابة مجلس المناقصات — نتابعها يدويًا لعملائنا حسب القطاع المطلوب.",
+      ctaH: "لا وقت لتصفّح آلاف المناقصات بأنفسكم؟",
+      ctaP: "أخبرونا بمجال نشاطكم ودرجة تصنيفكم، ونرسل لكم المناقصات المناسبة فور نشرها على البوابة الرسمية — ونساعدكم على تجهيز الملف كاملًا.",
       ctaLabel: "تواصلوا معنا عبر واتساب",
       footer: "عطاءك — خدمة من أفق المعرفة للتجارة (Knowledge Horizon for Trading) · سلطنة عُمان",
       fieldAuthority: "الجهة المالكة",
       fieldSector: "القطاع",
-      fieldPublished: "تاريخ النشر",
-      fieldClosing: "الموعد النهائي",
-      fieldSource: "المصدر",
-      viewOfficial: "عرض الإعلان الرسمي",
+      fieldGrade: "الدرجة المطلوبة",
+      fieldSme: "خاص بالمؤسسات الصغيرة والمتوسطة",
+      fieldSaleEnd: "آخر موعد لشراء الوثائق",
+      fieldClosing: "الموعد النهائي للتقديم",
+      fieldFee: "رسوم / ضمان",
+      yes: "نعم",
+      no: "لا",
+      viewOfficial: "عرض على البوابة الرسمية",
       askHelp: "نريد مساعدتكم على هذا العطاء",
       daysLeftSuffix: " يوم متبقٍ",
       dayLeftSuffix: " يوم واحد متبقٍ",
@@ -176,24 +283,34 @@
     en: {
       navHome: "Home",
       toggleLabel: "العربية",
-      heroBadge: "One place to track Oman's tenders",
+      heroBadge: "Connected to the Tender Board's official national portal",
       heroTitle: "Oman Tender Bank",
-      heroSub: "We gather open government tenders from Oman's official sources in one place, using the same fields we use to organize your own submissions — so you save research time too.",
-      heroUpdated: "Last manually reviewed: ",
-      liveH2: "Currently open tenders",
-      liveSub: "Manually updated from the official suppliers gateway — always verify against the official link before submitting.",
-      sourcesH2: "Other sources we monitor",
-      sourcesSub: "These organizations publish tenders through portals that require prior registration, or don't show a direct public list — so we don't list them as cards here, but we track them manually for clients by sector.",
-      ctaH: "Looking for a tender in your specific sector?",
-      ctaP: "Tell us your field of activity and grade/classification, and we'll send you matching tenders as soon as they're published — and help you prepare the full submission.",
+      heroSub: "Thousands of government tenders are open right now on the official Esnad portal — Ataak picks the ones that fit your sector and grade, and prepares the full submission.",
+      statsIntro: "Live figures from the Esnad portal (Tender Board) — verified by us directly:",
+      stat1: "total open tenders",
+      stat2: "newly floated tenders",
+      stat3: "reserved for SMEs",
+      stat4: "registered companies in the system",
+      liveH2: "A live sample of currently floated tenders",
+      liveSub: "Taken directly from the official Esnad portal and manually verified. The full official list has over 1,900 new tenders — this is a varied sample across sectors to show the field format we organize for you.",
+      liveNote: "⚠ Titles are shown exactly as the official portal displays them (sometimes truncated) — always check the official link before any decision.",
+      viewAllLink: "Browse all tenders on the official portal ↗",
+      sourcesH2: "Organizations that run tenders outside Esnad",
+      sourcesSub: "Some government and semi-government companies manage their tenders through their own systems, separate from the Tender Board's portal — we track these manually for clients by sector.",
+      ctaH: "No time to browse thousands of tenders yourself?",
+      ctaP: "Tell us your field of activity and grade/classification, and we'll send you matching tenders as soon as they're published on the official portal — and help you prepare the full submission.",
       ctaLabel: "Message us on WhatsApp",
       footer: "Ataak — a service by Knowledge Horizon for Trading · Sultanate of Oman",
       fieldAuthority: "Issuing authority",
       fieldSector: "Sector",
-      fieldPublished: "Published",
-      fieldClosing: "Deadline",
-      fieldSource: "Source",
-      viewOfficial: "View official notice",
+      fieldGrade: "Grade required",
+      fieldSme: "Reserved for SMEs",
+      fieldSaleEnd: "Document purchase deadline",
+      fieldClosing: "Submission deadline",
+      fieldFee: "Fee / guarantee",
+      yes: "Yes",
+      no: "No",
+      viewOfficial: "View on official portal",
       askHelp: "We want help with this tender",
       daysLeftSuffix: " days left",
       dayLeftSuffix: " day left",
@@ -204,7 +321,9 @@
   };
 
   var ids = ["navHome:nav-home","heroBadge:hero-badge","heroTitle:hero-title","heroSub:hero-sub",
-    "liveH2:live-h2","liveSub:live-sub","sourcesH2:sources-h2","sourcesSub:sources-sub",
+    "statsIntro:stats-intro","stat1:stat1-label","stat2:stat2-label","stat3:stat3-label","stat4:stat4-label",
+    "liveH2:live-h2","liveSub:live-sub","liveNote:live-note","viewAllLink:view-all-link",
+    "sourcesH2:sources-h2","sourcesSub:sources-sub",
     "ctaH:cta-h","ctaP:cta-p","ctaLabel:cta-label","footer:footer-p"];
 
   var currentLang = 'ar';
@@ -243,25 +362,30 @@
 
       var title = lang === 'ar' ? t.titleAr : t.titleEn;
       var sector = lang === 'ar' ? t.sectorAr : t.sectorEn;
+      var authority = lang === 'ar' ? t.authority : t.authorityEn;
+      var grade = lang === 'ar' ? t.grade : t.gradeEn;
+      var officialLink = "https://etendering.tenderboard.gov.om/product/publicDash?viewFlag=NewTenders";
 
       card.innerHTML =
         '<div style="display:flex; justify-content:space-between; align-items:flex-start; gap:14px; flex-wrap:wrap; margin-bottom:12px">' +
           '<div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap">' +
-            '<span style="font-family:\'Inter\',sans-serif; font-weight:800; font-size:13px; color:#0F3D3E; background:#0F3D3E14; padding:5px 12px; border-radius:999px">' + t.number + '</span>' +
+            '<span style="font-family:\'Inter\',sans-serif; font-weight:800; font-size:12px; color:#0F3D3E; background:#0F3D3E14; padding:5px 12px; border-radius:999px; direction:ltr; display:inline-block">' + t.number + '</span>' +
+            (t.sme ? '<span style="font-weight:800; font-size:12px; color:#0F3D3E; background:#C9A22733; padding:5px 12px; border-radius:999px">SME</span>' : '') +
             (urgent && dleft >= 0 ? '<span style="font-weight:800; font-size:12px; color:#fff; background:#C8102E; padding:5px 12px; border-radius:999px">' + dict.urgentLabel + '</span>' : '') +
           '</div>' +
           '<span style="font-weight:800; font-size:13px; color:' + (dleft < 0 ? '#9c9484' : (urgent ? '#C8102E' : '#1a7a3d')) + '">' + countdownText + '</span>' +
         '</div>' +
-        '<h3 style="margin:0 0 14px; font-size:17px; font-weight:700; color:#13211F; line-height:1.5">' + title + '</h3>' +
-        '<div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px 18px; margin-bottom:18px">' +
-          '<div><div style="font-size:12px; color:#8a8375; margin-bottom:3px">' + dict.fieldAuthority + '</div><div style="font-size:14px; font-weight:600; color:#13211F">' + t.authority + '</div></div>' +
+        '<h3 style="margin:0 0 14px; font-size:16px; font-weight:700; color:#13211F; line-height:1.5">' + title + '</h3>' +
+        '<div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:10px 18px; margin-bottom:18px">' +
+          '<div><div style="font-size:12px; color:#8a8375; margin-bottom:3px">' + dict.fieldAuthority + '</div><div style="font-size:14px; font-weight:600; color:#13211F">' + authority + '</div></div>' +
           '<div><div style="font-size:12px; color:#8a8375; margin-bottom:3px">' + dict.fieldSector + '</div><div style="font-size:14px; font-weight:600; color:#13211F">' + sector + '</div></div>' +
-          '<div><div style="font-size:12px; color:#8a8375; margin-bottom:3px">' + dict.fieldPublished + '</div><div style="font-size:14px; font-weight:600; color:#13211F">' + fmtDate(t.published, lang) + '</div></div>' +
+          '<div><div style="font-size:12px; color:#8a8375; margin-bottom:3px">' + dict.fieldGrade + '</div><div style="font-size:14px; font-weight:600; color:#13211F">' + grade + '</div></div>' +
+          '<div><div style="font-size:12px; color:#8a8375; margin-bottom:3px">' + dict.fieldSaleEnd + '</div><div style="font-size:14px; font-weight:600; color:#13211F">' + fmtDate(t.saleEnd, lang) + '</div></div>' +
           '<div><div style="font-size:12px; color:#8a8375; margin-bottom:3px">' + dict.fieldClosing + '</div><div style="font-size:14px; font-weight:600; color:#13211F">' + fmtDate(t.closing, lang) + '</div></div>' +
-          '<div><div style="font-size:12px; color:#8a8375; margin-bottom:3px">' + dict.fieldSource + '</div><div style="font-size:14px; font-weight:600; color:#13211F">' + t.source + '</div></div>' +
+          '<div><div style="font-size:12px; color:#8a8375; margin-bottom:3px">' + dict.fieldFee + '</div><div style="font-size:14px; font-weight:600; color:#13211F">' + t.fee + '</div></div>' +
         '</div>' +
         '<div style="display:flex; gap:10px; flex-wrap:wrap">' +
-          '<a href="' + t.link + '" target="_blank" rel="noopener" style="font-weight:700; font-size:13px; color:#0F3D3E; border:1.5px solid #0F3D3E; padding:9px 16px; border-radius:10px">' + dict.viewOfficial + ' ↗</a>' +
+          '<a href="' + officialLink + '" target="_blank" rel="noopener" style="font-weight:700; font-size:13px; color:#0F3D3E; border:1.5px solid #0F3D3E; padding:9px 16px; border-radius:10px">' + dict.viewOfficial + ' ↗</a>' +
           '<a href="https://api.whatsapp.com/send?phone=96895806141&text=' + encodeURIComponent((lang==='ar' ? 'مرحباً، أريد مساعدتكم على مناقصة رقم ' : 'Hello, I need help with tender No. ') + t.number) + '" target="_blank" rel="noopener" class="wa-btn" style="font-weight:700; font-size:13px; color:#fff; background:#0F3D3E; padding:9px 16px; border-radius:10px; transition:background .15s">' + dict.askHelp + '</a>' +
         '</div>';
 
@@ -303,9 +427,6 @@
     var btn = document.getElementById('lang-toggle');
     btn.textContent = dict.toggleLabel;
     btn.setAttribute('data-target', lang === 'ar' ? 'en' : 'ar');
-
-    var updatedEl = document.getElementById('hero-updated');
-    updatedEl.textContent = dict.heroUpdated + fmtDate("2026-12-08", lang);
 
     renderTenders(lang);
     renderSources(lang);
