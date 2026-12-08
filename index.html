@@ -57,7 +57,7 @@
     <div id="hero-badge" style="display:inline-block; background:#0F3D3E1A; color:#0F3D3E; font-size:13px; font-weight:700; padding:7px 18px; border-radius:999px; margin-bottom:22px">لمقاولي ومورّدي المناقصات الحكومية في عُمان</div>
     <h1 id="hero-title" style="margin:0 0 18px; font-size:46px; font-weight:900; color:#13211F; line-height:1.3">عطاءك جاهز… بلا إرهاق النماذج</h1>
     <p id="hero-sub" style="margin:0 0 32px; font-size:19px; color:#4a443a; font-weight:500">نساعدكم على تجهيز وتنظيم مستندات العطاء التالي — بدقة، بسرعة، وبأقل جهد منكم.</p>
-    <a id="hero-cta" href="https://wa.me/96895806141?text=مرحباً%2C%20أرغب%20بمعرفة%20المزيد%20عن%20عطاءك" class="wa-btn" style="display:inline-flex; align-items:center; gap:10px; background:#0F3D3E; color:#fff; font-weight:700; font-size:17px; padding:16px 34px; border-radius:12px; transition:background .15s; box-shadow:0 12px 30px -12px rgba(15,61,62,0.5)">
+    <a id="hero-cta" href="https://api.whatsapp.com/send?phone=96895806141&text=مرحباً%2C%20أرغب%20بمعرفة%20المزيد%20عن%20عطاءك" class="wa-btn" style="display:inline-flex; align-items:center; gap:10px; background:#0F3D3E; color:#fff; font-weight:700; font-size:17px; padding:16px 34px; border-radius:12px; transition:background .15s; box-shadow:0 12px 30px -12px rgba(15,61,62,0.5)">
       <span id="hero-cta-label">تواصلوا معنا عبر واتساب</span>
       <span id="hero-cta-arrow" style="font-size:20px">←</span>
     </a>
@@ -168,8 +168,12 @@
 
       <div style="text-align:center">
         <p id="form-wa-text" style="margin:0 0 10px; font-size:14px; color:#5a5346">راسلونا مباشرة عبر واتساب على</p>
-        <a href="https://wa.me/96895806141" style="font-weight:800; font-size:17px; color:#0F3D3E; display:inline-flex; align-items:center; gap:8px">
+        <a href="https://api.whatsapp.com/send?phone=96895806141" style="font-weight:800; font-size:17px; color:#0F3D3E; display:inline-flex; align-items:center; gap:8px">
           <span style="font-size:18px">📱</span> +968 9580 6141
+        </a>
+        <p id="form-email-text" style="margin:16px 0 6px; font-size:14px; color:#5a5346">أو راسلونا عبر البريد الإلكتروني</p>
+        <a href="mailto:ataak@mrresearcher.com" style="font-weight:800; font-size:16px; color:#0F3D3E; display:inline-flex; align-items:center; gap:8px">
+          <span style="font-size:18px">✉️</span> ataak@mrresearcher.com
         </a>
       </div>
     </div>
@@ -181,7 +185,7 @@
       <div id="pilot-tag" style="font-size:14px; font-weight:800; color:#9c7b0f; letter-spacing:0.5px; margin-bottom:8px">عرض خاص</div>
       <h3 id="pilot-h" style="margin:0 0 10px; font-size:22px; font-weight:900; color:#13211F">التجربة الأولى مجانية بالكامل</h3>
       <p id="pilot-p" style="margin:0 0 24px; font-size:16px; color:#5a5346">بدون أي التزام — جرّبونا على مناقصتكم القادمة وشاهدوا الفرق بأنفسكم.</p>
-      <a id="pilot-cta" href="https://wa.me/96895806141?text=مرحباً%2C%20أرغب%20بالتجربة%20المجانية%20الأولى" class="wa-btn" style="display:inline-flex; align-items:center; gap:10px; background:#0F3D3E; color:#fff; font-weight:700; font-size:16px; padding:14px 30px; border-radius:12px; transition:background .15s">
+      <a id="pilot-cta" href="https://api.whatsapp.com/send?phone=96895806141&text=مرحباً%2C%20أرغب%20بالتجربة%20المجانية%20الأولى" class="wa-btn" style="display:inline-flex; align-items:center; gap:10px; background:#0F3D3E; color:#fff; font-weight:700; font-size:16px; padding:14px 30px; border-radius:12px; transition:background .15s">
         <span id="pilot-cta-label">احجزوا تجربتكم المجانية</span>
       </a>
     </div>
@@ -234,6 +238,7 @@
       formSubmittingLabel: "جارٍ الإرسال…",
       formOr: "أو",
       formWaText: "راسلونا مباشرة عبر واتساب على",
+      formEmailText: "أو راسلونا عبر البريد الإلكتروني",
       formSuccess: "تم استلام طلبكم بنجاح! سنتواصل معكم خلال ساعات العمل.",
       formErrGeneric: "حدث خطأ غير متوقع. يرجى المحاولة لاحقًا أو التواصل عبر واتساب.",
       pilotTag: "عرض خاص",
@@ -279,6 +284,7 @@
       formSubmittingLabel: "Sending…",
       formOr: "or",
       formWaText: "Message us directly on WhatsApp at",
+      formEmailText: "Or reach us by email",
       formSuccess: "Your request was received! We'll be in touch during business hours.",
       formErrGeneric: "Something went wrong. Please try again later or reach us on WhatsApp.",
       pilotTag: "Special offer",
@@ -296,7 +302,7 @@
     "offerH2:offer-h2","s1h:s1-h","s1p:s1-p","s2h:s2-h","s2p:s2-p","s3h:s3-h","s3p:s3-p",
     "needH:need-h","needP:need-p",
     "formH:form-h","formCompanyLabel:form-company-label","formDetailsLabel:form-details-label",
-    "formFileLabel:form-file-label","formFileHint:form-file-hint","formOr:form-or","formWaText:form-wa-text",
+    "formFileLabel:form-file-label","formFileHint:form-file-hint","formOr:form-or","formWaText:form-wa-text","formEmailText:form-email-text",
     "formSubmitLabel:form-submit-btn",
     "pilotTag:pilot-tag","pilotH:pilot-h","pilotP:pilot-p","pilotCta:pilot-cta-label",
     "footer:footer-p"];

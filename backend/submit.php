@@ -97,7 +97,7 @@ if ($fh) {
 }
 
 // Best-effort email notification (failure here does not fail the request).
-$to = 'info@mrresearcher.com';
+$to = 'ataak@mrresearcher.com';
 $subject = '=?UTF-8?B?' . base64_encode('طلب جديد على عطاءك') . '?=';
 $body = "شركة: $company\n\nالتفاصيل:\n$details\n\nالملفات:\n" . implode("\n", $savedFiles);
 $headers = "Content-Type: text/plain; charset=UTF-8\r\nFrom: no-reply@mrresearcher.com\r\n";
