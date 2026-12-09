@@ -14,6 +14,8 @@
   .statbox{flex:1 1 140px; min-width:0}
   .lang-btn:hover{background:#0F3D3E; color:#fff}
   .navlink:hover{opacity:0.75}
+  .more-btn:hover{background:#0F3D3E; color:#fff}
+  #tender-search::placeholder{color:#b3ac9c}
 </style>
 </head>
 <body>
@@ -40,24 +42,24 @@
   <div style="max-width:860px; margin:0 auto; padding:16px 32px 28px; text-align:center">
     <div id="hero-badge" style="display:inline-block; background:#0F3D3E1A; color:#0F3D3E; font-size:13px; font-weight:700; padding:7px 18px; border-radius:999px; margin-bottom:20px">متصل بالبوابة الوطنية الرسمية لمجلس المناقصات</div>
     <h1 id="hero-title" style="margin:0 0 16px; font-size:36px; font-weight:900; color:#13211F; line-height:1.35">بانك المناقصات العُمانية</h1>
-    <p id="hero-sub" style="margin:0; font-size:17px; color:#4a443a; font-weight:500; max-width:680px; margin-left:auto; margin-right:auto">آلاف المناقصات الحكومية مفتوحة الآن على بوابة إسناد الرسمية — عطاءك يختار لكم ما يناسب قطاعكم ودرجتكم، ويجهّز الملف كاملًا.</p>
+    <p id="hero-sub" style="margin:0; font-size:17px; color:#4a443a; font-weight:500; max-width:680px; margin-left:auto; margin-right:auto">مناقصات حكومية مفتوحة الآن فعليًا (لم ينتهِ موعدها بعد) — عطاءك يفلترها حسب قطاعكم ودرجتكم، ويجهّز الملف كاملًا.</p>
   </div>
 
   <!-- National stats banner -->
   <div style="max-width:1000px; margin:0 auto; padding:0 32px 36px">
     <div style="background:#13211F; border-radius:16px; padding:26px 28px; display:flex; flex-wrap:wrap; gap:18px; justify-content:space-between; align-items:center">
-      <div id="stats-intro" style="color:#d9e6e5; font-size:14px; font-weight:600; flex:1 1 220px">أرقام مباشرة من بوابة إسناد (مجلس المناقصات) — تحقّقنا منها بأنفسنا:</div>
+      <div id="stats-intro" style="color:#d9e6e5; font-size:14px; font-weight:600; flex:1 1 220px">أرقام من بوابة إسناد (مجلس المناقصات) — مُجمّعة وفُلترت آليًا من طرفنا:</div>
       <div class="statbox" style="text-align:center">
-        <div style="font-family:'Inter',sans-serif; font-weight:800; font-size:26px; color:#C9A227">21,240</div>
-        <div id="stat1-label" style="font-size:12px; color:#9fb3b1">مناقصة مفتوحة إجمالاً</div>
+        <div style="font-family:'Inter',sans-serif; font-weight:800; font-size:26px; color:#C9A227">486</div>
+        <div id="stat1-label" style="font-size:12px; color:#9fb3b1">مناقصة مفتوحة فعليًا الآن</div>
       </div>
       <div class="statbox" style="text-align:center">
-        <div style="font-family:'Inter',sans-serif; font-weight:800; font-size:26px; color:#C9A227">1,940</div>
-        <div id="stat2-label" style="font-size:12px; color:#9fb3b1">مناقصة جديدة مطروحة</div>
+        <div style="font-family:'Inter',sans-serif; font-weight:800; font-size:26px; color:#C9A227">182</div>
+        <div id="stat2-label" style="font-size:12px; color:#9fb3b1">منها خاصة بالمؤسسات الصغيرة والمتوسطة</div>
       </div>
       <div class="statbox" style="text-align:center">
-        <div style="font-family:'Inter',sans-serif; font-weight:800; font-size:26px; color:#C9A227">767</div>
-        <div id="stat3-label" style="font-size:12px; color:#9fb3b1">منها خاصة بالمؤسسات الصغيرة والمتوسطة</div>
+        <div style="font-family:'Inter',sans-serif; font-weight:800; font-size:26px; color:#C9A227">58</div>
+        <div id="stat3-label" style="font-size:12px; color:#9fb3b1">جهة حكومية مختلفة تطرحها</div>
       </div>
       <div class="statbox" style="text-align:center">
         <div style="font-family:'Inter',sans-serif; font-weight:800; font-size:26px; color:#C9A227">24,840</div>
@@ -68,11 +70,25 @@
 
   <!-- Live tenders -->
   <div style="max-width:1000px; margin:0 auto; padding:8px 32px 16px">
-    <h2 id="live-h2" style="font-size:22px; font-weight:800; color:#13211F; margin:0 0 6px">عيّنة حيّة من المناقصات المطروحة الآن</h2>
-    <p id="live-sub" style="font-size:14px; color:#8a8375; margin:0 0 10px">مأخوذة مباشرة من بوابة إسناد الرسمية ومُتحقّق منها يدويًا. القائمة الرسمية الكاملة تضم أكثر من 1,900 مناقصة جديدة — هذه عيّنة متنوّعة من القطاعات لتعرفوا شكل البيانات التي نرتّبها لكم.</p>
-    <p id="live-note" style="font-size:13px; color:#b08f1a; margin:0 0 22px; font-weight:700">⚠ العناوين كما تظهر على البوابة الرسمية (مختصرة أحيانًا) — راجعوا دائمًا الرابط الرسمي قبل أي قرار.</p>
+    <h2 id="live-h2" style="font-size:22px; font-weight:800; color:#13211F; margin:0 0 6px">المناقصات المفتوحة الآن</h2>
+    <p id="live-sub" style="font-size:14px; color:#8a8375; margin:0 0 4px">مأخوذة من بوابة إسناد الرسمية، ومُصفّاة آليًا لإظهار المناقصات التي لم ينتهِ موعد تقديمها بعد فقط.</p>
+    <p id="live-updated" style="font-size:13px; color:#6b6457; margin:0 0 10px; font-weight:600">آخر تحديث للقائمة: 9 ديسمبر 2026</p>
+    <p id="live-note" style="font-size:13px; color:#b08f1a; margin:0 0 20px; font-weight:700">⚠ العناوين كما تظهر على البوابة الرسمية (مختصرة أحيانًا) — راجعوا دائمًا الرابط الرسمي قبل أي قرار.</p>
+
+    <!-- Filters -->
+    <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:20px; align-items:center">
+      <input id="tender-search" type="text" style="flex:1 1 220px; min-width:0; border:1.5px solid #ECE5D4; border-radius:10px; padding:11px 16px; font-family:inherit; font-size:14px; background:#fff; color:#1B1B18" />
+      <select id="sector-filter" style="border:1.5px solid #ECE5D4; border-radius:10px; padding:11px 14px; font-family:inherit; font-size:14px; background:#fff; color:#1B1B18; cursor:pointer"></select>
+      <label style="display:flex; align-items:center; gap:7px; font-size:14px; font-weight:600; color:#13211F; cursor:pointer; white-space:nowrap">
+        <input id="sme-filter" type="checkbox" style="width:16px; height:16px; cursor:pointer" />
+        <span id="sme-filter-label">المؤسسات الصغيرة والمتوسطة فقط</span>
+      </label>
+    </div>
+
+    <p id="result-count" style="font-size:13px; color:#8a8375; margin:0 0 14px; font-weight:600"></p>
     <div id="tender-list" style="display:flex; flex-direction:column; gap:16px"></div>
-    <div style="text-align:center; margin-top:22px">
+    <div style="text-align:center; margin-top:22px; display:flex; flex-direction:column; gap:14px; align-items:center">
+      <button id="load-more" class="more-btn" style="cursor:pointer; font-weight:700; font-size:14px; color:#0F3D3E; background:#fff; border:1.5px solid #0F3D3E; padding:11px 26px; border-radius:10px; font-family:inherit; transition:background .15s,color .15s"></button>
       <a id="view-all-link" href="https://etendering.tenderboard.gov.om/product/publicDash?viewFlag=NewTenders" target="_blank" rel="noopener" style="font-weight:700; font-size:14px; color:#0F3D3E; border:1.5px solid #0F3D3E; padding:11px 22px; border-radius:10px; display:inline-block">تصفّحوا كل المناقصات على البوابة الرسمية ↗</a>
     </div>
   </div>
@@ -105,117 +121,30 @@
 <script>
 (function(){
 
-  // ---- Data: real tenders, manually copied from Oman Tender Board's public
-  // dashboard (etendering.tenderboard.gov.om/product/publicDash?viewFlag=NewTenders)
-  // on 2026-12-08. Titles are truncated exactly as the official portal shows them.
-  // This snapshot goes stale quickly (new tenders are floated daily) — it exists
-  // to demonstrate the field format, not as a live feed.
-  var TENDERS = [
-    {
-      number: "2026/961/و ت ت/م ر-176",
-      titleAr: "استكمال الاعمال المتبقية من …",
-      titleEn: "Completion of remaining works for … (Ministry of Education)",
-      authority: "وزارة التعليم",
-      authorityEn: "Ministry of Education",
-      sectorAr: "المقاولات العمرانية والصيانة",
-      sectorEn: "Construction & maintenance contracting",
-      grade: "الدرجة الثانية",
-      gradeEn: "2nd grade",
-      sme: false,
-      saleEnd: "2026-12-17",
-      closing: "2026-12-29",
-      fee: "25 ر.ع"
-    },
-    {
-      number: "2026/190/ب ظ/م ر-83",
-      titleAr: "تصميم وتنفيذ منصة الاستقبال …",
-      titleEn: "Design & execution of a reception platform … (Dhofar Municipality)",
-      authority: "بلدية ظفار",
-      authorityEn: "Dhofar Municipality",
-      sectorAr: "الخدمات",
-      sectorEn: "Services",
-      grade: "جميع الدرجات",
-      gradeEn: "All grades",
-      sme: false,
-      saleEnd: "2026-12-10",
-      closing: "2026-12-15",
-      fee: "25 ر.ع"
-    },
-    {
-      number: "2026/61/هـ و م و/ق م-56",
-      titleAr: "توريد اجهزة لوحية",
-      titleEn: "Supply of tablet devices",
-      authority: "هيئة الوثائق والمحفوظات الوطنية",
-      authorityEn: "National Records & Archives Authority",
-      sectorAr: "التوريدات",
-      sectorEn: "Supplies",
-      grade: "جميع الدرجات",
-      gradeEn: "All grades",
-      sme: true,
-      saleEnd: "2026-12-28",
-      closing: "2026-12-29",
-      fee: "—"
-    },
-    {
-      number: "2026/52/م ج س ق/م ر-52",
-      titleAr: "عقد استئجار نظام متكامل لأتم…",
-      titleEn: "Rental contract for an integrated automation system … (SQU Hospital)",
-      authority: "مستشفى جامعة السلطان قابوس",
-      authorityEn: "Sultan Qaboos University Hospital",
-      sectorAr: "التوريدات",
-      sectorEn: "Supplies",
-      grade: "جميع الدرجات",
-      gradeEn: "All grades",
-      sme: false,
-      saleEnd: "2026-12-24",
-      closing: "2027-01-06",
-      fee: "25 ر.ع"
-    },
-    {
-      number: "2026/30/خ أ س/م ر-1",
-      titleAr: "إنشاء المبنى الرئيسي لمؤسسة خدمات الأمن والسلامة",
-      titleEn: "Construction of the main building for the Security & Safety Services Est.",
-      authority: "خدمات الأمن والسلامة",
-      authorityEn: "Security & Safety Services",
-      sectorAr: "المقاولات العمرانية والصيانة",
-      sectorEn: "Construction & maintenance contracting",
-      grade: "ممتازة وأولى",
-      gradeEn: "Excellent & 1st grade",
-      sme: false,
-      saleEnd: "2026-12-17",
-      closing: "2027-01-07",
-      fee: "600 ر.ع، ضمان 2%"
-    },
-    {
-      number: "2026/151/و إ ت ع/م ع إ ج ش-1",
-      titleAr: "توفير خدمات النظافة والبستنة …",
-      titleEn: "Provision of cleaning & landscaping services … (Ministry of Housing)",
-      authority: "وزارة الإسكان والتخطيط العمراني",
-      authorityEn: "Ministry of Housing & Urban Planning",
-      sectorAr: "الخدمات",
-      sectorEn: "Services",
-      grade: "الرابعة",
-      gradeEn: "4th grade",
-      sme: true,
-      saleEnd: "2026-12-28",
-      closing: "2027-01-14",
-      fee: "25 ر.ع"
-    }
-  ];
+  // ---- Data: machine-collected from the Oman Tender Board's public portal
+  // (etendering.tenderboard.gov.om/product/publicDash?viewFlag=NewTenders) via
+  // our own tender-tracking pipeline, then filtered to rows whose bid-closing
+  // date had not yet passed at generation time. See tenders-data.json.
+  // This file is a point-in-time snapshot — regenerate it and redeploy to
+  // refresh (tenders close and new ones are floated daily).
+  var TENDERS = [];
+  var GENERATED_ON = "2026-12-09";
+
+  var ALL_GRADES = ["الممتازة","الأولى","الثانية","الثالثة","الرابعة"];
 
   var SOURCES = [
     {
       nameAr: "بوابة إسناد — مجلس المناقصات",
       nameEn: "Esnad Portal — Oman Tender Board",
-      descAr: "المصدر الرسمي الشامل لكل مناقصات الوزارات والهيئات الحكومية — عام ومجاني، بدون تسجيل دخول للتصفّح. هو مصدر البطاقات أعلاه.",
-      descEn: "The official, comprehensive source for all ministry and government-authority tenders — public and free to browse, no login needed. Source of the cards above.",
+      descAr: "المصدر الرسمي الشامل لكل مناقصات الوزارات والهيئات الحكومية — عام ومجاني، بدون تسجيل دخول للتصفّح. هو مصدر القائمة أعلاه.",
+      descEn: "The official, comprehensive source for all ministry and government-authority tenders — public and free to browse, no login needed. Source of the list above.",
       link: "https://etendering.tenderboard.gov.om/product/publicDash"
     },
     {
       nameAr: "بوابة الموردين — مجموعة عُمران",
       nameEn: "OMRAN Suppliers Gateway",
-      descAr: "تنشر عُمران إعلانات مناقصاتها هنا، لكن التقديم والمستندات تتم عبر بوابة إسناد نفسها.",
-      descEn: "OMRAN publishes its tender notices here, but submission and documents go through the Esnad portal itself.",
+      descAr: "تنشر عُمران إعلانات مناقصاتها هنا، وبعضها يُحال أيضًا عبر بوابة إسناد نفسها.",
+      descEn: "OMRAN publishes its tender notices here, and some are also routed through the Esnad portal itself.",
       link: "https://omran.om/suppliers-gateway"
     },
     {
@@ -228,15 +157,15 @@
     {
       nameAr: "مجموعة نماء (نماء للمياه والكهرباء)",
       nameEn: "Nama Group (Power & Water)",
-      descAr: "مناقصات الطاقة والمياه الكبرى تُدار عبر أنظمة الشركات التابعة الخاصة، منفصلة عن بوابة إسناد.",
-      descEn: "Major power and water tenders run through the subsidiary companies' own systems, separate from Esnad.",
+      descAr: "مناقصات الطاقة والمياه الكبرى تُعلن عبر الأخبار على مواقع الشركات التابعة، منفصلة عن بوابة إسناد.",
+      descEn: "Major power and water tenders are announced via news posts on the subsidiary companies' own sites, separate from Esnad.",
       link: "https://omanpwp.om"
     },
     {
       nameAr: "منصة تُورِّد — OQ",
       nameEn: "Tawreed Portal — OQ",
-      descAr: "مناقصات النفط والغاز لمجموعة OQ — نظام مستقل، يُعرض بعد تسجيل الدخول كمورّد معتمد.",
-      descEn: "Oil & gas tenders for the OQ Group — an independent system, visible after signing in as a registered vendor.",
+      descAr: "مناقصات النفط والغاز لمجموعة OQ — نظام مستقل، يتطلّب تسجيل دخول كمورّد معتمد.",
+      descEn: "Oil & gas tenders for the OQ Group — an independent system requiring sign-in as a registered vendor.",
       link: "https://tawreed.oq.com"
     }
   ];
@@ -247,15 +176,22 @@
       toggleLabel: "English",
       heroBadge: "متصل بالبوابة الوطنية الرسمية لمجلس المناقصات",
       heroTitle: "بانك المناقصات العُمانية",
-      heroSub: "آلاف المناقصات الحكومية مفتوحة الآن على بوابة إسناد الرسمية — عطاءك يختار لكم ما يناسب قطاعكم ودرجتكم، ويجهّز الملف كاملًا.",
-      statsIntro: "أرقام مباشرة من بوابة إسناد (مجلس المناقصات) — تحقّقنا منها بأنفسنا:",
-      stat1: "مناقصة مفتوحة إجمالاً",
-      stat2: "مناقصة جديدة مطروحة",
-      stat3: "منها خاصة بالمؤسسات الصغيرة والمتوسطة",
+      heroSub: "مناقصات حكومية مفتوحة الآن فعليًا (لم ينتهِ موعدها بعد) — عطاءك يفلترها حسب قطاعكم ودرجتكم، ويجهّز الملف كاملًا.",
+      statsIntro: "أرقام من بوابة إسناد (مجلس المناقصات) — مُجمّعة وفُلترت آليًا من طرفنا:",
+      stat1: "مناقصة مفتوحة فعليًا الآن",
+      stat2: "منها خاصة بالمؤسسات الصغيرة والمتوسطة",
+      stat3: "جهة حكومية مختلفة تطرحها",
       stat4: "شركة مسجّلة في النظام",
-      liveH2: "عيّنة حيّة من المناقصات المطروحة الآن",
-      liveSub: "مأخوذة مباشرة من بوابة إسناد الرسمية ومُتحقّق منها يدويًا. القائمة الرسمية الكاملة تضم أكثر من 1,900 مناقصة جديدة — هذه عيّنة متنوّعة من القطاعات لتعرفوا شكل البيانات التي نرتّبها لكم.",
+      liveH2: "المناقصات المفتوحة الآن",
+      liveSub: "مأخوذة من بوابة إسناد الرسمية، ومُصفّاة آليًا لإظهار المناقصات التي لم ينتهِ موعد تقديمها بعد فقط.",
+      liveUpdated: "آخر تحديث للقائمة: 9 ديسمبر 2026",
       liveNote: "⚠ العناوين كما تظهر على البوابة الرسمية (مختصرة أحيانًا) — راجعوا دائمًا الرابط الرسمي قبل أي قرار.",
+      searchPlaceholder: "ابحثوا بالعنوان، الجهة، أو رقم المناقصة...",
+      sectorAll: "كل القطاعات",
+      smeFilterLabel: "المؤسسات الصغيرة والمتوسطة فقط",
+      resultCount: "عرض {shown} من {total} مناقصة",
+      loadMore: "تحميل المزيد",
+      noResults: "لا توجد مناقصات مطابقة لبحثكم.",
       viewAllLink: "تصفّحوا كل المناقصات على البوابة الرسمية ↗",
       sourcesH2: "جهات تطرح مناقصاتها خارج بوابة إسناد",
       sourcesSub: "بعض الشركات الحكومية وشبه الحكومية تدير مناقصاتها عبر أنظمة خاصة بها، منفصلة عن بوابة مجلس المناقصات — نتابعها يدويًا لعملائنا حسب القطاع المطلوب.",
@@ -266,10 +202,12 @@
       fieldAuthority: "الجهة المالكة",
       fieldSector: "القطاع",
       fieldGrade: "الدرجة المطلوبة",
+      allGrades: "جميع الدرجات",
       fieldSme: "خاص بالمؤسسات الصغيرة والمتوسطة",
       fieldSaleEnd: "آخر موعد لشراء الوثائق",
       fieldClosing: "الموعد النهائي للتقديم",
-      fieldFee: "رسوم / ضمان",
+      fieldFee: "رسوم الوثائق",
+      fieldGuarantee: "الضمان",
       yes: "نعم",
       no: "لا",
       viewOfficial: "عرض على البوابة الرسمية",
@@ -278,22 +216,30 @@
       dayLeftSuffix: " يوم واحد متبقٍ",
       closesTodayLabel: "ينتهي اليوم",
       closedLabel: "انتهى الموعد",
-      urgentLabel: "عاجل"
+      urgentLabel: "عاجل",
+      smeBadge: "SME"
     },
     en: {
       navHome: "Home",
       toggleLabel: "العربية",
       heroBadge: "Connected to the Tender Board's official national portal",
       heroTitle: "Oman Tender Bank",
-      heroSub: "Thousands of government tenders are open right now on the official Esnad portal — Ataak picks the ones that fit your sector and grade, and prepares the full submission.",
-      statsIntro: "Live figures from the Esnad portal (Tender Board) — verified by us directly:",
-      stat1: "total open tenders",
-      stat2: "newly floated tenders",
-      stat3: "reserved for SMEs",
+      heroSub: "Government tenders that are genuinely still open (submission deadline not yet passed) — Ataak filters them by your sector and grade, and prepares the full submission.",
+      statsIntro: "Figures from the Esnad portal (Tender Board) — compiled and filtered by us:",
+      stat1: "tenders genuinely open now",
+      stat2: "reserved for SMEs",
+      stat3: "different government authorities",
       stat4: "registered companies in the system",
-      liveH2: "A live sample of currently floated tenders",
-      liveSub: "Taken directly from the official Esnad portal and manually verified. The full official list has over 1,900 new tenders — this is a varied sample across sectors to show the field format we organize for you.",
-      liveNote: "⚠ Titles are shown exactly as the official portal displays them (sometimes truncated) — always check the official link before any decision.",
+      liveH2: "Tenders open now",
+      liveSub: "Taken from the official Esnad portal and automatically filtered to show only tenders whose submission deadline hasn't passed yet.",
+      liveUpdated: "List last updated: 9 December 2026",
+      liveNote: "⚠ Titles are shown exactly as the official portal displays them (sometimes truncated) — always check the official link before any decision. Titles, authorities and sectors are shown in Arabic as published.",
+      searchPlaceholder: "Search by title, authority, or tender number...",
+      sectorAll: "All sectors",
+      smeFilterLabel: "SME-reserved only",
+      resultCount: "Showing {shown} of {total} tenders",
+      loadMore: "Load more",
+      noResults: "No tenders match your search.",
       viewAllLink: "Browse all tenders on the official portal ↗",
       sourcesH2: "Organizations that run tenders outside Esnad",
       sourcesSub: "Some government and semi-government companies manage their tenders through their own systems, separate from the Tender Board's portal — we track these manually for clients by sector.",
@@ -304,10 +250,12 @@
       fieldAuthority: "Issuing authority",
       fieldSector: "Sector",
       fieldGrade: "Grade required",
+      allGrades: "All grades",
       fieldSme: "Reserved for SMEs",
       fieldSaleEnd: "Document purchase deadline",
       fieldClosing: "Submission deadline",
-      fieldFee: "Fee / guarantee",
+      fieldFee: "Document fee",
+      fieldGuarantee: "Guarantee",
       yes: "Yes",
       no: "No",
       viewOfficial: "View on official portal",
@@ -316,17 +264,20 @@
       dayLeftSuffix: " day left",
       closesTodayLabel: "Closes today",
       closedLabel: "Closed",
-      urgentLabel: "Urgent"
+      urgentLabel: "Urgent",
+      smeBadge: "SME"
     }
   };
 
   var ids = ["navHome:nav-home","heroBadge:hero-badge","heroTitle:hero-title","heroSub:hero-sub",
     "statsIntro:stats-intro","stat1:stat1-label","stat2:stat2-label","stat3:stat3-label","stat4:stat4-label",
-    "liveH2:live-h2","liveSub:live-sub","liveNote:live-note","viewAllLink:view-all-link",
-    "sourcesH2:sources-h2","sourcesSub:sources-sub",
-    "ctaH:cta-h","ctaP:cta-p","ctaLabel:cta-label","footer:footer-p"];
+    "liveH2:live-h2","liveSub:live-sub","liveUpdated:live-updated","liveNote:live-note",
+    "viewAllLink:view-all-link","sourcesH2:sources-h2","sourcesSub:sources-sub",
+    "ctaH:cta-h","ctaP:cta-p","ctaLabel:cta-label","footer:footer-p","smeFilterLabel:sme-filter-label"];
 
   var currentLang = 'ar';
+  var visibleCount = 24;
+  var PAGE_SIZE = 24;
 
   function fmtDate(iso, lang){
     var d = new Date(iso + "T00:00:00Z");
@@ -343,54 +294,118 @@
     return Math.round((close - todayUTC) / 86400000);
   }
 
+  function gradeLabel(gr, dict){
+    if (!gr) return '';
+    var parts = gr.split(',').map(function(x){return x.trim();}).filter(Boolean);
+    var hasAll = ALL_GRADES.every(function(g){ return parts.indexOf(g) !== -1; });
+    if (hasAll) return dict.allGrades;
+    return parts.join('، ');
+  }
+
+  function populateSectorFilter(lang){
+    var sel = document.getElementById('sector-filter');
+    var dict = STR[lang];
+    var current = sel.value;
+    var sectors = [];
+    TENDERS.forEach(function(t){ if (sectors.indexOf(t.s) === -1) sectors.push(t.s); });
+    sel.innerHTML = '';
+    var optAll = document.createElement('option');
+    optAll.value = '';
+    optAll.textContent = dict.sectorAll;
+    sel.appendChild(optAll);
+    sectors.forEach(function(s){
+      var opt = document.createElement('option');
+      opt.value = s;
+      opt.textContent = s;
+      sel.appendChild(opt);
+    });
+    if (current && sectors.indexOf(current) !== -1) sel.value = current;
+  }
+
+  function filteredTenders(){
+    var q = (document.getElementById('tender-search').value || '').trim().toLowerCase();
+    var sector = document.getElementById('sector-filter').value;
+    var smeOnly = document.getElementById('sme-filter').checked;
+    return TENDERS.filter(function(t){
+      if (smeOnly && !t.sme) return false;
+      if (sector && t.s !== sector) return false;
+      if (q){
+        var hay = (t.t + ' ' + t.a + ' ' + t.n + ' ' + t.s).toLowerCase();
+        if (hay.indexOf(q) === -1) return false;
+      }
+      return true;
+    });
+  }
+
+  function renderTenderCard(t, lang, dict){
+    var dleft = daysRemaining(t.bc);
+    var urgent = dleft <= 3;
+    var countdownText;
+    if (dleft < 0) countdownText = dict.closedLabel;
+    else if (dleft === 0) countdownText = dict.closesTodayLabel;
+    else if (dleft === 1) countdownText = "1" + dict.dayLeftSuffix;
+    else countdownText = dleft + dict.daysLeftSuffix;
+
+    var card = document.createElement('div');
+    card.className = 'tcard';
+    card.style.cssText = "background:#fff; border:1px solid #ECE5D4; border-radius:14px; padding:24px 26px; transition:transform .15s,box-shadow .15s;";
+
+    var officialLink = "https://etendering.tenderboard.gov.om/product/publicDash?viewFlag=NewTenders";
+    var grade = gradeLabel(t.gr, dict);
+
+    card.innerHTML =
+      '<div style="display:flex; justify-content:space-between; align-items:flex-start; gap:14px; flex-wrap:wrap; margin-bottom:12px">' +
+        '<div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap">' +
+          '<span style="font-family:\'Inter\',sans-serif; font-weight:800; font-size:12px; color:#0F3D3E; background:#0F3D3E14; padding:5px 12px; border-radius:999px; direction:ltr; display:inline-block">' + t.n + '</span>' +
+          (t.sme ? '<span style="font-weight:800; font-size:12px; color:#0F3D3E; background:#C9A22733; padding:5px 12px; border-radius:999px">' + dict.smeBadge + '</span>' : '') +
+          (urgent && dleft >= 0 ? '<span style="font-weight:800; font-size:12px; color:#fff; background:#C8102E; padding:5px 12px; border-radius:999px">' + dict.urgentLabel + '</span>' : '') +
+        '</div>' +
+        '<span style="font-weight:800; font-size:13px; color:' + (dleft < 0 ? '#9c9484' : (urgent ? '#C8102E' : '#1a7a3d')) + '">' + countdownText + '</span>' +
+      '</div>' +
+      '<h3 dir="rtl" style="margin:0 0 14px; font-size:16px; font-weight:700; color:#13211F; line-height:1.5">' + t.t + '</h3>' +
+      '<div dir="rtl" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:10px 18px; margin-bottom:18px">' +
+        '<div><div style="font-size:12px; color:#8a8375; margin-bottom:3px">' + dict.fieldAuthority + '</div><div style="font-size:14px; font-weight:600; color:#13211F">' + t.a + '</div></div>' +
+        '<div><div style="font-size:12px; color:#8a8375; margin-bottom:3px">' + dict.fieldSector + '</div><div style="font-size:14px; font-weight:600; color:#13211F">' + t.s + '</div></div>' +
+        '<div><div style="font-size:12px; color:#8a8375; margin-bottom:3px">' + dict.fieldGrade + '</div><div style="font-size:14px; font-weight:600; color:#13211F">' + grade + '</div></div>' +
+        '<div><div style="font-size:12px; color:#8a8375; margin-bottom:3px">' + dict.fieldSaleEnd + '</div><div style="font-size:14px; font-weight:600; color:#13211F">' + fmtDate(t.se, lang) + '</div></div>' +
+        '<div><div style="font-size:12px; color:#8a8375; margin-bottom:3px">' + dict.fieldClosing + '</div><div style="font-size:14px; font-weight:600; color:#13211F">' + fmtDate(t.bc, lang) + '</div></div>' +
+        '<div><div style="font-size:12px; color:#8a8375; margin-bottom:3px">' + dict.fieldFee + '</div><div style="font-size:14px; font-weight:600; color:#13211F">' + t.f + '</div></div>' +
+        '<div><div style="font-size:12px; color:#8a8375; margin-bottom:3px">' + dict.fieldGuarantee + '</div><div style="font-size:14px; font-weight:600; color:#13211F">' + t.gu + '</div></div>' +
+      '</div>' +
+      '<div style="display:flex; gap:10px; flex-wrap:wrap">' +
+        '<a href="' + officialLink + '" target="_blank" rel="noopener" style="font-weight:700; font-size:13px; color:#0F3D3E; border:1.5px solid #0F3D3E; padding:9px 16px; border-radius:10px">' + dict.viewOfficial + ' ↗</a>' +
+        '<a href="https://api.whatsapp.com/send?phone=96895806141&text=' + encodeURIComponent((lang==='ar' ? 'مرحباً، أريد مساعدتكم على مناقصة رقم ' : 'Hello, I need help with tender No. ') + t.n) + '" target="_blank" rel="noopener" class="wa-btn" style="font-weight:700; font-size:13px; color:#fff; background:#0F3D3E; padding:9px 16px; border-radius:10px; transition:background .15s">' + dict.askHelp + '</a>' +
+      '</div>';
+
+    return card;
+  }
+
   function renderTenders(lang){
     var dict = STR[lang];
     var list = document.getElementById('tender-list');
+    var matches = filteredTenders();
+    var shown = matches.slice(0, visibleCount);
+
     list.innerHTML = '';
-    TENDERS.forEach(function(t){
-      var dleft = daysRemaining(t.closing);
-      var urgent = dleft <= 3;
-      var countdownText;
-      if (dleft < 0) countdownText = dict.closedLabel;
-      else if (dleft === 0) countdownText = dict.closesTodayLabel;
-      else if (dleft === 1) countdownText = "1" + dict.dayLeftSuffix;
-      else countdownText = dleft + dict.daysLeftSuffix;
+    if (shown.length === 0){
+      var empty = document.createElement('p');
+      empty.style.cssText = "font-size:14px; color:#8a8375; text-align:center; padding:30px 0";
+      empty.textContent = dict.noResults;
+      list.appendChild(empty);
+    } else {
+      shown.forEach(function(t){ list.appendChild(renderTenderCard(t, lang, dict)); });
+    }
 
-      var card = document.createElement('div');
-      card.className = 'tcard';
-      card.style.cssText = "background:#fff; border:1px solid #ECE5D4; border-radius:14px; padding:24px 26px; transition:transform .15s,box-shadow .15s;";
+    document.getElementById('result-count').textContent =
+      dict.resultCount.replace('{shown}', shown.length).replace('{total}', matches.length);
 
-      var title = lang === 'ar' ? t.titleAr : t.titleEn;
-      var sector = lang === 'ar' ? t.sectorAr : t.sectorEn;
-      var authority = lang === 'ar' ? t.authority : t.authorityEn;
-      var grade = lang === 'ar' ? t.grade : t.gradeEn;
-      var officialLink = "https://etendering.tenderboard.gov.om/product/publicDash?viewFlag=NewTenders";
-
-      card.innerHTML =
-        '<div style="display:flex; justify-content:space-between; align-items:flex-start; gap:14px; flex-wrap:wrap; margin-bottom:12px">' +
-          '<div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap">' +
-            '<span style="font-family:\'Inter\',sans-serif; font-weight:800; font-size:12px; color:#0F3D3E; background:#0F3D3E14; padding:5px 12px; border-radius:999px; direction:ltr; display:inline-block">' + t.number + '</span>' +
-            (t.sme ? '<span style="font-weight:800; font-size:12px; color:#0F3D3E; background:#C9A22733; padding:5px 12px; border-radius:999px">SME</span>' : '') +
-            (urgent && dleft >= 0 ? '<span style="font-weight:800; font-size:12px; color:#fff; background:#C8102E; padding:5px 12px; border-radius:999px">' + dict.urgentLabel + '</span>' : '') +
-          '</div>' +
-          '<span style="font-weight:800; font-size:13px; color:' + (dleft < 0 ? '#9c9484' : (urgent ? '#C8102E' : '#1a7a3d')) + '">' + countdownText + '</span>' +
-        '</div>' +
-        '<h3 style="margin:0 0 14px; font-size:16px; font-weight:700; color:#13211F; line-height:1.5">' + title + '</h3>' +
-        '<div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:10px 18px; margin-bottom:18px">' +
-          '<div><div style="font-size:12px; color:#8a8375; margin-bottom:3px">' + dict.fieldAuthority + '</div><div style="font-size:14px; font-weight:600; color:#13211F">' + authority + '</div></div>' +
-          '<div><div style="font-size:12px; color:#8a8375; margin-bottom:3px">' + dict.fieldSector + '</div><div style="font-size:14px; font-weight:600; color:#13211F">' + sector + '</div></div>' +
-          '<div><div style="font-size:12px; color:#8a8375; margin-bottom:3px">' + dict.fieldGrade + '</div><div style="font-size:14px; font-weight:600; color:#13211F">' + grade + '</div></div>' +
-          '<div><div style="font-size:12px; color:#8a8375; margin-bottom:3px">' + dict.fieldSaleEnd + '</div><div style="font-size:14px; font-weight:600; color:#13211F">' + fmtDate(t.saleEnd, lang) + '</div></div>' +
-          '<div><div style="font-size:12px; color:#8a8375; margin-bottom:3px">' + dict.fieldClosing + '</div><div style="font-size:14px; font-weight:600; color:#13211F">' + fmtDate(t.closing, lang) + '</div></div>' +
-          '<div><div style="font-size:12px; color:#8a8375; margin-bottom:3px">' + dict.fieldFee + '</div><div style="font-size:14px; font-weight:600; color:#13211F">' + t.fee + '</div></div>' +
-        '</div>' +
-        '<div style="display:flex; gap:10px; flex-wrap:wrap">' +
-          '<a href="' + officialLink + '" target="_blank" rel="noopener" style="font-weight:700; font-size:13px; color:#0F3D3E; border:1.5px solid #0F3D3E; padding:9px 16px; border-radius:10px">' + dict.viewOfficial + ' ↗</a>' +
-          '<a href="https://api.whatsapp.com/send?phone=96895806141&text=' + encodeURIComponent((lang==='ar' ? 'مرحباً، أريد مساعدتكم على مناقصة رقم ' : 'Hello, I need help with tender No. ') + t.number) + '" target="_blank" rel="noopener" class="wa-btn" style="font-weight:700; font-size:13px; color:#fff; background:#0F3D3E; padding:9px 16px; border-radius:10px; transition:background .15s">' + dict.askHelp + '</a>' +
-        '</div>';
-
-      list.appendChild(card);
-    });
+    var moreBtn = document.getElementById('load-more');
+    if (matches.length > shown.length){
+      moreBtn.style.display = 'inline-block';
+      moreBtn.textContent = dict.loadMore;
+    } else {
+      moreBtn.style.display = 'none';
+    }
   }
 
   function renderSources(lang){
@@ -428,6 +443,9 @@
     btn.textContent = dict.toggleLabel;
     btn.setAttribute('data-target', lang === 'ar' ? 'en' : 'ar');
 
+    document.getElementById('tender-search').placeholder = dict.searchPlaceholder;
+    populateSectorFilter(lang);
+
     renderTenders(lang);
     renderSources(lang);
   }
@@ -436,7 +454,33 @@
     applyLang(this.getAttribute('data-target'));
   });
 
-  applyLang('ar');
+  document.getElementById('tender-search').addEventListener('input', function(){
+    visibleCount = PAGE_SIZE;
+    renderTenders(currentLang);
+  });
+  document.getElementById('sector-filter').addEventListener('change', function(){
+    visibleCount = PAGE_SIZE;
+    renderTenders(currentLang);
+  });
+  document.getElementById('sme-filter').addEventListener('change', function(){
+    visibleCount = PAGE_SIZE;
+    renderTenders(currentLang);
+  });
+  document.getElementById('load-more').addEventListener('click', function(){
+    visibleCount += PAGE_SIZE;
+    renderTenders(currentLang);
+  });
+
+  fetch('./tenders-data.json')
+    .then(function(r){ return r.json(); })
+    .then(function(data){
+      TENDERS = data;
+      applyLang('ar');
+    })
+    .catch(function(){
+      TENDERS = [];
+      applyLang('ar');
+    });
 })();
 </script>
 </body>
