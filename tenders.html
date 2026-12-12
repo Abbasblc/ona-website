@@ -50,20 +50,20 @@
     <div style="background:#13211F; border-radius:16px; padding:26px 28px; display:flex; flex-wrap:wrap; gap:18px; justify-content:space-between; align-items:center">
       <div id="stats-intro" style="color:#d9e6e5; font-size:14px; font-weight:600; flex:1 1 220px">أرقام من بوابة إسناد (مجلس المناقصات) — مُجمّعة وفُلترت آليًا من طرفنا:</div>
       <div class="statbox" style="text-align:center">
-        <div style="font-family:'Inter',sans-serif; font-weight:800; font-size:26px; color:#C9A227">486</div>
+        <div id="stat1-value" style="font-family:'Inter',sans-serif; font-weight:800; font-size:26px; color:#C9A227">—</div>
         <div id="stat1-label" style="font-size:12px; color:#9fb3b1">مناقصة مفتوحة فعليًا الآن</div>
       </div>
       <div class="statbox" style="text-align:center">
-        <div style="font-family:'Inter',sans-serif; font-weight:800; font-size:26px; color:#C9A227">182</div>
+        <div id="stat2-value" style="font-family:'Inter',sans-serif; font-weight:800; font-size:26px; color:#C9A227">—</div>
         <div id="stat2-label" style="font-size:12px; color:#9fb3b1">منها خاصة بالمؤسسات الصغيرة والمتوسطة</div>
       </div>
       <div class="statbox" style="text-align:center">
-        <div style="font-family:'Inter',sans-serif; font-weight:800; font-size:26px; color:#C9A227">58</div>
+        <div id="stat3-value" style="font-family:'Inter',sans-serif; font-weight:800; font-size:26px; color:#C9A227">—</div>
         <div id="stat3-label" style="font-size:12px; color:#9fb3b1">جهة حكومية مختلفة تطرحها</div>
       </div>
       <div class="statbox" style="text-align:center">
-        <div style="font-family:'Inter',sans-serif; font-weight:800; font-size:26px; color:#C9A227">24,840</div>
-        <div id="stat4-label" style="font-size:12px; color:#9fb3b1">شركة مسجّلة في النظام</div>
+        <div id="stat4-value" style="font-family:'Inter',sans-serif; font-weight:800; font-size:26px; color:#C9A227">—</div>
+        <div id="stat4-label" style="font-size:12px; color:#9fb3b1">نوع خدمة مختلف مشمول</div>
       </div>
     </div>
   </div>
@@ -78,7 +78,12 @@
     <!-- Filters -->
     <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:20px; align-items:center">
       <input id="tender-search" type="text" style="flex:1 1 220px; min-width:0; border:1.5px solid #ECE5D4; border-radius:10px; padding:11px 16px; font-family:inherit; font-size:14px; background:#fff; color:#1B1B18" />
+      <select id="authority-filter" style="border:1.5px solid #ECE5D4; border-radius:10px; padding:11px 14px; font-family:inherit; font-size:14px; background:#fff; color:#1B1B18; cursor:pointer; max-width:220px"></select>
       <select id="sector-filter" style="border:1.5px solid #ECE5D4; border-radius:10px; padding:11px 14px; font-family:inherit; font-size:14px; background:#fff; color:#1B1B18; cursor:pointer"></select>
+      <select id="sort-filter" style="border:1.5px solid #ECE5D4; border-radius:10px; padding:11px 14px; font-family:inherit; font-size:14px; background:#fff; color:#1B1B18; cursor:pointer">
+        <option value="asc" selected>الأقرب انتهاءً أولاً</option>
+        <option value="desc">الأبعد انتهاءً أولاً</option>
+      </select>
       <label style="display:flex; align-items:center; gap:7px; font-size:14px; font-weight:600; color:#13211F; cursor:pointer; white-space:nowrap">
         <input id="sme-filter" type="checkbox" style="width:16px; height:16px; cursor:pointer" />
         <span id="sme-filter-label">المؤسسات الصغيرة والمتوسطة فقط</span>
@@ -181,13 +186,16 @@
       stat1: "مناقصة مفتوحة فعليًا الآن",
       stat2: "منها خاصة بالمؤسسات الصغيرة والمتوسطة",
       stat3: "جهة حكومية مختلفة تطرحها",
-      stat4: "شركة مسجّلة في النظام",
+      stat4: "نوع خدمة مختلف مشمول",
       liveH2: "المناقصات المفتوحة الآن",
       liveSub: "مأخوذة من بوابة إسناد الرسمية، ومُصفّاة آليًا لإظهار المناقصات التي لم ينتهِ موعد تقديمها بعد فقط.",
       liveUpdated: "آخر تحديث للقائمة: 12 ديسمبر 2026",
       liveNote: "⚠ العناوين كما تظهر على البوابة الرسمية (مختصرة أحيانًا) — راجعوا دائمًا الرابط الرسمي قبل أي قرار.",
-      searchPlaceholder: "ابحثوا بالعنوان، الجهة، أو رقم المناقصة...",
-      sectorAll: "كل القطاعات",
+      searchPlaceholder: "ابحثوا بالاسم، الجهة، أو رقم المناقصة...",
+      sectorAll: "كل أنواع الخدمات",
+      authorityAll: "كل الجهات",
+      sortClosest: "الأقرب انتهاءً أولاً",
+      sortFarthest: "الأبعد انتهاءً أولاً",
       smeFilterLabel: "المؤسسات الصغيرة والمتوسطة فقط",
       resultCount: "عرض {shown} من {total} مناقصة",
       loadMore: "تحميل المزيد",
@@ -229,13 +237,16 @@
       stat1: "tenders genuinely open now",
       stat2: "reserved for SMEs",
       stat3: "different government authorities",
-      stat4: "registered companies in the system",
+      stat4: "different service types covered",
       liveH2: "Tenders open now",
       liveSub: "Taken from the official Esnad portal and automatically filtered to show only tenders whose submission deadline hasn't passed yet.",
       liveUpdated: "List last updated: 12 December 2026",
       liveNote: "⚠ Titles are shown exactly as the official portal displays them (sometimes truncated) — always check the official link before any decision. Titles, authorities and sectors are shown in Arabic as published.",
-      searchPlaceholder: "Search by title, authority, or tender number...",
-      sectorAll: "All sectors",
+      searchPlaceholder: "Search by name, authority, or tender number...",
+      sectorAll: "All service types",
+      authorityAll: "All authorities",
+      sortClosest: "Closing soonest first",
+      sortFarthest: "Closing latest first",
       smeFilterLabel: "SME-reserved only",
       resultCount: "Showing {shown} of {total} tenders",
       loadMore: "Load more",
@@ -308,6 +319,7 @@
     var current = sel.value;
     var sectors = [];
     TENDERS.forEach(function(t){ if (sectors.indexOf(t.s) === -1) sectors.push(t.s); });
+    sectors.sort(function(a,b){ return a.localeCompare(b, 'ar'); });
     sel.innerHTML = '';
     var optAll = document.createElement('option');
     optAll.value = '';
@@ -322,19 +334,73 @@
     if (current && sectors.indexOf(current) !== -1) sel.value = current;
   }
 
+  function populateAuthorityFilter(lang){
+    var sel = document.getElementById('authority-filter');
+    var dict = STR[lang];
+    var current = sel.value;
+    var authorities = [];
+    TENDERS.forEach(function(t){ if (authorities.indexOf(t.a) === -1) authorities.push(t.a); });
+    authorities.sort(function(a,b){ return a.localeCompare(b, 'ar'); });
+    sel.innerHTML = '';
+    var optAll = document.createElement('option');
+    optAll.value = '';
+    optAll.textContent = dict.authorityAll;
+    sel.appendChild(optAll);
+    authorities.forEach(function(a){
+      var opt = document.createElement('option');
+      opt.value = a;
+      opt.textContent = a;
+      sel.appendChild(opt);
+    });
+    if (current && authorities.indexOf(current) !== -1) sel.value = current;
+  }
+
+  function updateStats(){
+    var total = TENDERS.length;
+    var sme = 0, authoritySet = {}, sectorSet = {};
+    TENDERS.forEach(function(t){
+      if (t.sme) sme++;
+      authoritySet[t.a] = true;
+      sectorSet[t.s] = true;
+    });
+    var authorityCount = Object.keys(authoritySet).length;
+    var sectorCount = Object.keys(sectorSet).length;
+    document.getElementById('stat1-value').textContent = total.toLocaleString('en-US');
+    document.getElementById('stat2-value').textContent = sme.toLocaleString('en-US');
+    document.getElementById('stat3-value').textContent = authorityCount.toLocaleString('en-US');
+    document.getElementById('stat4-value').textContent = sectorCount.toLocaleString('en-US');
+  }
+
+  function updateSortOptions(lang){
+    var sel = document.getElementById('sort-filter');
+    var dict = STR[lang];
+    var current = sel.value || 'asc';
+    sel.options[0].textContent = dict.sortClosest;
+    sel.options[1].textContent = dict.sortFarthest;
+    sel.value = current;
+  }
+
   function filteredTenders(){
     var q = (document.getElementById('tender-search').value || '').trim().toLowerCase();
     var sector = document.getElementById('sector-filter').value;
+    var authority = document.getElementById('authority-filter').value;
     var smeOnly = document.getElementById('sme-filter').checked;
-    return TENDERS.filter(function(t){
+    var sortDir = document.getElementById('sort-filter').value || 'asc';
+    var results = TENDERS.filter(function(t){
       if (smeOnly && !t.sme) return false;
       if (sector && t.s !== sector) return false;
+      if (authority && t.a !== authority) return false;
       if (q){
         var hay = (t.t + ' ' + t.a + ' ' + t.n + ' ' + t.s).toLowerCase();
         if (hay.indexOf(q) === -1) return false;
       }
       return true;
     });
+    results.sort(function(x, y){
+      var dx = Date.parse(x.bc), dy = Date.parse(y.bc);
+      return sortDir === 'desc' ? (dy - dx) : (dx - dy);
+    });
+    return results;
   }
 
   function renderTenderCard(t, lang, dict){
@@ -445,6 +511,8 @@
 
     document.getElementById('tender-search').placeholder = dict.searchPlaceholder;
     populateSectorFilter(lang);
+    populateAuthorityFilter(lang);
+    updateSortOptions(lang);
 
     renderTenders(lang);
     renderSources(lang);
@@ -462,6 +530,14 @@
     visibleCount = PAGE_SIZE;
     renderTenders(currentLang);
   });
+  document.getElementById('authority-filter').addEventListener('change', function(){
+    visibleCount = PAGE_SIZE;
+    renderTenders(currentLang);
+  });
+  document.getElementById('sort-filter').addEventListener('change', function(){
+    visibleCount = PAGE_SIZE;
+    renderTenders(currentLang);
+  });
   document.getElementById('sme-filter').addEventListener('change', function(){
     visibleCount = PAGE_SIZE;
     renderTenders(currentLang);
@@ -475,10 +551,12 @@
     .then(function(r){ return r.json(); })
     .then(function(data){
       TENDERS = data;
+      updateStats();
       applyLang('ar');
     })
     .catch(function(){
       TENDERS = [];
+      updateStats();
       applyLang('ar');
     });
 })();
