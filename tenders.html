@@ -547,7 +547,7 @@
     renderTenders(currentLang);
   });
 
-  fetch('./tenders-data.json')
+  fetch('./tenders-data.json?v=' + Date.now(), { cache: 'no-store' })
     .then(function(r){ return r.json(); })
     .then(function(data){
       TENDERS = data;
