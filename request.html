@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اطلب الخدمة — عطاءك</title>
+<style>
+  body{margin:0}
+  @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&family=Inter:wght@400;500;600;800&display=swap');
+  a{color:inherit;text-decoration:none}
+  .wa-btn:hover{background:#0b2f30}
+  .navlink:hover{opacity:.7}
+</style>
+</head>
+<body>
+
+<div id="ataak-root" dir="rtl" lang="ar" style="width:100%; max-width:100%; box-sizing:border-box; background:#FBF8F0; color:#1B1B18; font-family:'Tajawal',sans-serif; line-height:1.7; overflow-x:hidden; position:relative; min-height:100vh">
+
+  <!-- Flag-stripe accent -->
+  <div style="display:flex; height:5px; width:100%">
+    <div style="flex:1; background:#C8102E"></div>
+    <div style="flex:1; background:#FFFFFF; border-top:1px solid #ECE5D4; border-bottom:1px solid #ECE5D4"></div>
+    <div style="flex:1; background:#00732F"></div>
+  </div>
+
+  <!-- Header -->
+  <div style="display:flex; justify-content:space-between; align-items:center; padding:20px 48px; max-width:1100px; margin:0 auto; gap:16px; flex-wrap:wrap">
+    <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap">
+      <a href="./index.html" style="font-family:'Tajawal',sans-serif; font-weight:900; font-size:24px; color:#0F3D3E; letter-spacing:0.5px">عطاءك</a>
+      <a href="./index.html" id="nav-home" class="navlink" style="font-size:13px; color:#5a5346; border-right:1px solid #ECE5D4; padding-right:12px; font-weight:700; transition:opacity .15s">الرئيسية</a>
+      <a href="./tenders.html" id="nav-tenders" class="navlink" style="font-size:13px; color:#5a5346; font-weight:700; transition:opacity .15s">بانك المناقصات</a>
+      <a href="./training.html" id="nav-training" class="navlink" style="font-size:13px; color:#5a5346; font-weight:700; transition:opacity .15s">التدريب على المناقصات</a>
+    </div>
+    <button id="lang-toggle" data-target="en" style="cursor:pointer; background:#fff; border:1.5px solid #0F3D3E; color:#0F3D3E; font-weight:700; font-size:13px; padding:9px 18px; border-radius:999px; transition:background .15s,color .15s; font-family:inherit">English</button>
+  </div>
+
+  <!-- Hero -->
+  <div style="max-width:780px; margin:0 auto; padding:16px 32px 8px; text-align:center">
+    <h1 id="req-h1" style="margin:0 0 12px; font-size:32px; font-weight:900; color:#13211F; line-height:1.35">أرسلوا مناقصتكم القادمة</h1>
+    <p id="req-sub" style="margin:0; font-size:16px; color:#5a5346">أرسلوا لنا إعلان المناقصة أو نسخة من آخر عطاء تقدّمتم له، ونعود إليكم بقائمة المستندات المطلوبة وخطة التجهيز.</p>
+  </div>
+
+  <!-- What happens next -->
+  <div style="max-width:780px; margin:0 auto; padding:24px 32px 8px">
+    <div style="display:flex; flex-wrap:wrap; gap:12px; justify-content:center">
+      <div style="flex:1 1 200px; min-width:0; background:#fff; border:1px solid #ECE5D4; border-radius:12px; padding:16px 18px">
+        <div style="font-weight:800; color:#0F3D3E; font-size:15px; margin-bottom:4px">١ <span id="st1-h">ترسلون المناقصة</span></div>
+        <div id="st1-p" style="font-size:13.5px; color:#5a5346">الإعلان أو وثائق المناقصة وما لديكم من مستندات.</div>
+      </div>
+      <div style="flex:1 1 200px; min-width:0; background:#fff; border:1px solid #ECE5D4; border-radius:12px; padding:16px 18px">
+        <div style="font-weight:800; color:#0F3D3E; font-size:15px; margin-bottom:4px">٢ <span id="st2-h">نجهّز ونراجع</span></div>
+        <div id="st2-p" style="font-size:13.5px; color:#5a5346">نملأ النماذج وننظّم الملف ونتحقق من اكتماله.</div>
+      </div>
+      <div style="flex:1 1 200px; min-width:0; background:#fff; border:1px solid #ECE5D4; border-radius:12px; padding:16px 18px">
+        <div style="font-weight:800; color:#0F3D3E; font-size:15px; margin-bottom:4px">٣ <span id="st3-h">تقدّمون بأنفسكم</span></div>
+        <div id="st3-p" style="font-size:13.5px; color:#5a5346">تراجعون الملف وتقدّمونه من حسابكم في إسناد.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Submission form -->
+  <div style="max-width:780px; margin:0 auto; padding:24px 32px 16px">
+    <div style="background:#fff; border:1px solid #ECE5D4; border-radius:16px; padding:32px 30px; box-shadow:0 10px 30px -18px rgba(15,61,62,0.18)">
+
+      <form id="submit-form" novalidate>
+        <input type="text" name="website" id="hp-field" autocomplete="off" tabindex="-1" style="position:absolute; left:-9999px; width:1px; height:1px; opacity:0">
+
+        <div style="margin-bottom:16px">
+          <label id="form-company-label" for="company_name" style="display:block; font-size:14px; font-weight:700; color:#13211F; margin-bottom:6px">اسم الشركة</label>
+          <input type="text" id="company_name" name="company_name" required style="width:100%; box-sizing:border-box; padding:12px 14px; border:1.5px solid #ECE5D4; border-radius:10px; font-family:inherit; font-size:15px; background:#FBF8F0">
+        </div>
+
+        <div style="margin-bottom:16px">
+          <label id="form-details-label" for="details" style="display:block; font-size:14px; font-weight:700; color:#13211F; margin-bottom:6px">ماذا تحتاجون بالضبط؟ (ورقم للتواصل)</label>
+          <textarea id="details" name="details" required rows="4" style="width:100%; box-sizing:border-box; padding:12px 14px; border:1.5px solid #ECE5D4; border-radius:10px; font-family:inherit; font-size:15px; background:#FBF8F0; resize:vertical"></textarea>
+        </div>
+
+        <div style="margin-bottom:22px">
+          <label id="form-file-label" for="documents" style="display:block; font-size:14px; font-weight:700; color:#13211F; margin-bottom:6px">رفع إعلان المناقصة أو المستندات</label>
+          <input type="file" id="documents" name="documents[]" multiple required accept=".pdf,.doc,.docx,.jpg,.jpeg,.png,.zip,.xls,.xlsx" style="width:100%; box-sizing:border-box; padding:10px 12px; border:1.5px dashed #C9A227; border-radius:10px; font-family:inherit; font-size:14px; background:#FDF8EC">
+          <div id="form-file-hint" style="margin-top:6px; font-size:12px; color:#8a8375">PDF, Word, Excel, صور أو ملف مضغوط — حتى 15 ميجابايت لكل ملف</div>
+          <div id="form-confidentiality" style="margin-top:6px; font-size:12px; color:#6b8f7a">🔒 نُعامل جميع مستنداتكم ومعلوماتكم بسرية تامة</div>
+        </div>
+
+        <button id="form-submit-btn" type="submit" style="width:100%; cursor:pointer; background:#0F3D3E; color:#fff; font-weight:700; font-size:16px; padding:14px; border:none; border-radius:12px; font-family:inherit; transition:background .15s">إرسال الطلب</button>
+
+        <div id="form-status" style="margin-top:14px; font-size:14px; text-align:center"></div>
+      </form>
+
+      <p style="margin:22px 0 0; text-align:center; font-size:14px; color:#5a5346">
+        <span id="form-wa-text">تفضّلون واتساب؟</span>
+        <a href="https://api.whatsapp.com/send?phone=96897146971&text=مرحباً%2C%20أرغب%20بالمساعدة%20في%20مناقصة" style="font-weight:800; color:#0F3D3E">+968 9714 6971</a>
+      </p>
+    </div>
+    <p id="req-note" style="text-align:center; font-size:12.5px; color:#8a8375; margin:18px auto 0; max-width:620px">نجهّز النماذج والملف فقط — الشهادات تصدرها جهاتها الرسمية، والتقديم والتوقيع يتمّان من حسابكم أنتم.</p>
+  </div>
+
+  <!-- Footer -->
+  <div style="border-top:1px solid #ECE5D4; padding:28px 32px; text-align:center; margin-top:40px">
+    <p id="footer-p" style="margin:0; font-size:13px; color:#9c9484">عطاءك — خدمة من أفق المعرفة للتجارة (Knowledge Horizon for Trading) · سلطنة عُمان</p>
+  </div>
+
+</div>
+
+<script>
+(function(){
+  var STR = {
+    ar: {
+      navHome: "الرئيسية",
+      navTenders: "بانك المناقصات",
+      navTraining: "التدريب على المناقصات",
+      toggleLabel: "English",
+      reqH1: "أرسلوا مناقصتكم القادمة",
+      reqSub: "أرسلوا لنا إعلان المناقصة أو نسخة من آخر عطاء تقدّمتم له، ونعود إليكم بقائمة المستندات المطلوبة وخطة التجهيز.",
+      st1h: "ترسلون المناقصة",
+      st1p: "الإعلان أو وثائق المناقصة وما لديكم من مستندات.",
+      st2h: "نجهّز ونراجع",
+      st2p: "نملأ النماذج وننظّم الملف ونتحقق من اكتماله.",
+      st3h: "تقدّمون بأنفسكم",
+      st3p: "تراجعون الملف وتقدّمونه من حسابكم في إسناد.",
+      formCompanyLabel: "اسم الشركة",
+      formDetailsLabel: "ماذا تحتاجون بالضبط؟ (ورقم للتواصل)",
+      formFileLabel: "رفع إعلان المناقصة أو المستندات",
+      formFileHint: "PDF, Word, Excel, صور أو ملف مضغوط — حتى 15 ميجابايت لكل ملف",
+      formConfidentiality: "🔒 نُعامل جميع مستنداتكم ومعلوماتكم بسرية تامة",
+      formSubmitLabel: "إرسال الطلب",
+      formSubmittingLabel: "جارٍ الإرسال…",
+      formWaText: "تفضّلون واتساب؟",
+      formSuccess: "تم استلام طلبكم بنجاح! سنتواصل معكم خلال ساعات العمل.",
+      formErrGeneric: "حدث خطأ غير متوقع. يرجى المحاولة لاحقًا أو التواصل عبر واتساب.",
+      formNeedFile: "يرجى إرفاق ملف واحد على الأقل",
+      reqNote: "نجهّز النماذج والملف فقط — الشهادات تصدرها جهاتها الرسمية، والتقديم والتوقيع يتمّان من حسابكم أنتم.",
+      footer: "عطاءك — خدمة من أفق المعرفة للتجارة (Knowledge Horizon for Trading) · سلطنة عُمان"
+    },
+    en: {
+      navHome: "Home",
+      navTenders: "Tender Bank",
+      navTraining: "Tender Training",
+      toggleLabel: "العربية",
+      reqH1: "Send us your next tender",
+      reqSub: "Send the tender announcement or a copy of your last bid, and we'll come back with the list of required documents and a preparation plan.",
+      st1h: "You send the tender",
+      st1p: "The announcement or tender documents, plus whatever documents you have.",
+      st2h: "We prepare & review",
+      st2p: "We fill in the forms, organise the file and check it is complete.",
+      st3h: "You submit it yourself",
+      st3p: "You review the file and submit it from your own Esnad account.",
+      formCompanyLabel: "Company name",
+      formDetailsLabel: "What exactly do you need? (and a contact number)",
+      formFileLabel: "Upload the tender announcement or documents",
+      formFileHint: "PDF, Word, Excel, images or a zip file — up to 15MB per file",
+      formConfidentiality: "🔒 Your documents and information are treated with complete confidentiality",
+      formSubmitLabel: "Submit request",
+      formSubmittingLabel: "Sending…",
+      formWaText: "Prefer WhatsApp?",
+      formSuccess: "Your request was received! We'll be in touch during business hours.",
+      formErrGeneric: "Something went wrong. Please try again later or reach us on WhatsApp.",
+      formNeedFile: "Please attach at least one file",
+      reqNote: "We prepare the forms and the file only — certificates are issued by their official authorities, and submission and signing are done from your own account.",
+      footer: "Ataak — a service by Knowledge Horizon for Trading · Sultanate of Oman"
+    }
+  };
+
+  var ids = ["navHome:nav-home","navTenders:nav-tenders","navTraining:nav-training",
+    "reqH1:req-h1","reqSub:req-sub",
+    "st1h:st1-h","st1p:st1-p","st2h:st2-h","st2p:st2-p","st3h:st3-h","st3p:st3-p",
+    "formCompanyLabel:form-company-label","formDetailsLabel:form-details-label",
+    "formFileLabel:form-file-label","formFileHint:form-file-hint","formConfidentiality:form-confidentiality",
+    "formSubmitLabel:form-submit-btn","formWaText:form-wa-text","reqNote:req-note","footer:footer-p"];
+
+  var currentLang = 'ar';
+
+  function applyLang(lang){
+    currentLang = lang;
+    var dict = STR[lang];
+    var root = document.getElementById('ataak-root');
+    root.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+    root.setAttribute('lang', lang);
+    root.style.fontFamily = lang === 'ar' ? "'Tajawal',sans-serif" : "'Inter',sans-serif";
+    ids.forEach(function(pair){
+      var parts = pair.split(':');
+      var el = document.getElementById(parts[1]);
+      if(el) el.textContent = dict[parts[0]];
+    });
+    var btn = document.getElementById('lang-toggle');
+    btn.textContent = dict.toggleLabel;
+    btn.setAttribute('data-target', lang === 'ar' ? 'en' : 'ar');
+  }
+
+  document.getElementById('lang-toggle').addEventListener('click', function(){
+    applyLang(this.getAttribute('data-target'));
+  });
+
+  var form = document.getElementById('submit-form');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var dict = STR[currentLang];
+    var statusEl = document.getElementById('form-status');
+    var btn = document.getElementById('form-submit-btn');
+    var fileInput = document.getElementById('documents');
+
+    if (!fileInput.files || fileInput.files.length === 0) {
+      statusEl.style.color = '#b3261e';
+      statusEl.textContent = dict.formNeedFile;
+      return;
+    }
+
+    var fd = new FormData(form);
+    btn.disabled = true;
+    btn.textContent = dict.formSubmittingLabel;
+    statusEl.style.color = '#5a5346';
+    statusEl.textContent = '';
+
+    fetch('./backend/submit.php', { method: 'POST', body: fd })
+      .then(function(res){ return res.json().catch(function(){ return {success:false}; }); })
+      .then(function(data){
+        if (data && data.success) {
+          statusEl.style.color = '#1a7a3d';
+          statusEl.textContent = dict.formSuccess;
+          form.reset();
+        } else {
+          statusEl.style.color = '#b3261e';
+          var msg = currentLang === 'ar' ? (data && data.error_ar) : (data && data.error_en);
+          statusEl.textContent = msg || dict.formErrGeneric;
+        }
+      })
+      .catch(function(){
+        statusEl.style.color = '#b3261e';
+        statusEl.textContent = dict.formErrGeneric;
+      })
+      .finally(function(){
+        btn.disabled = false;
+        btn.textContent = dict.formSubmitLabel;
+      });
+  });
+})();
+</script>
+</body>
+</html>

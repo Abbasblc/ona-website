@@ -34,6 +34,7 @@
     <div style="display:flex; align-items:center; gap:16px; flex-wrap:wrap">
       <a id="nav-tenders" href="./tenders.html" style="font-size:13px; font-weight:700; color:#0F3D3E">بانك المناقصات</a>
       <a id="nav-training" href="./training.html" style="font-size:13px; font-weight:700; color:#0F3D3E">التدريب على المناقصات</a>
+      <a id="nav-request" href="./request.html" style="font-size:13px; font-weight:700; color:#0F3D3E">اطلب الخدمة</a>
       <a id="nav-contact" href="#contact" style="font-size:13px; font-weight:700; color:#0F3D3E">تواصل معنا</a>
       <button id="lang-toggle" data-target="en" style="cursor:pointer; background:#fff; border:1.5px solid #0F3D3E; color:#0F3D3E; font-weight:700; font-size:13px; padding:9px 18px; border-radius:999px; transition:background .15s,color .15s; font-family:inherit">English</button>
     </div>
@@ -106,8 +107,7 @@
   <div id="why" style="max-width:760px; margin:0 auto; padding:52px 32px 16px">
     <div style="background:#fff; border:1px solid #ECE5D4; border-radius:16px; padding:34px 36px; box-shadow:0 10px 30px -18px rgba(15,61,62,0.14)">
       <h2 id="why-h2" style="text-align:center; font-size:24px; font-weight:800; color:#13211F; margin:0 0 18px">لماذا بنينا عطاءك؟</h2>
-      <p id="why-p1" style="margin:0 0 16px; font-size:15.5px; color:#4a443a">نتابع عن قرب ما تمر به شركات المقاولات والتوريد العُمانية مع منصة إسناد: شركات جادّة، قادرة تمامًا على تنفيذ المشروع، تخسر أحيانًا فرصتها بسبب نموذج ناقص أو خطأ شكلي بسيط — لا بسبب أي تقصير في عملها الحقيقي.</p>
-      <p id="why-p2" style="margin:0; font-size:15.5px; color:#4a443a">رؤية عُمان 2040 تضع وصول الشركات الصغيرة والمتوسطة إلى العقود الحكومية كأحد أهدافها لتنويع الاقتصاد وتمكين القطاع الخاص. وانسجامًا مع هذا التوجه — لا بصفتنا جزءًا رسميًا منه — أسّسنا عطاءك: خدمة خاصة مملوكة عُمانيًا بالكامل، هدفها إزالة العقبة الشكلية الوحيدة التي قد تقف أحيانًا بين شركتكم وبين العقد الذي تستحقونه.</p>
+      <p id="why-p1" style="margin:0; font-size:15.5px; color:#4a443a">شركات عُمانية جادّة، قادرة على تنفيذ المشروع، تخسر أحيانًا فرصتها بسبب نموذج ناقص أو خطأ شكلي بسيط. أسّسنا عطاءك — خدمة خاصة مملوكة عُمانيًا بالكامل — لإزالة هذه العقبة، انسجامًا مع هدف رؤية عُمان 2040 في تمكين المؤسسات الصغيرة والمتوسطة من العقود الحكومية، دون أن نكون جهة رسمية.</p>
     </div>
   </div>
 
@@ -137,61 +137,37 @@
     </div>
   </div>
 
-  <!-- What we need -->
-  <div style="max-width:780px; margin:0 auto; padding:48px 32px 16px">
-    <div style="background:linear-gradient(135deg,#0F3D3E,#14504f); border-radius:16px; padding:34px 36px; color:#fff; box-shadow:0 16px 36px -16px rgba(15,61,62,0.5)">
-      <h3 id="need-h" style="margin:0 0 10px; font-size:19px; font-weight:800">كل ما نحتاجه منكم</h3>
-      <p id="need-p" style="margin:0; font-size:16px; color:#d9e6e5">أرسلوا لنا نسخة من آخر مناقصة تقدّمتم لها (أو إعلان المناقصة القادمة)، ونتولى الباقي.</p>
-    </div>
+  <!-- Request CTA -->
+  <div style="text-align:center; padding:28px 32px 8px">
+    <a id="req-cta" href="./request.html" class="wa-btn" style="display:inline-flex; align-items:center; gap:10px; background:#0F3D3E; color:#fff; font-weight:700; font-size:16px; padding:14px 30px; border-radius:12px; transition:background .15s">
+      <span id="req-cta-label">أرسلوا مناقصتكم القادمة</span>
+    </a>
+    <div id="req-cta-note" style="margin-top:10px; font-size:13px; color:#8a8375">ترسلون الإعلان أو آخر عطاء — ونعود إليكم بقائمة المستندات وخطة التجهيز</div>
   </div>
 
-  <!-- Submission form -->
-  <div style="max-width:780px; margin:0 auto; padding:16px 32px 16px">
-    <div style="background:#fff; border:1px solid #ECE5D4; border-radius:16px; padding:32px 30px; box-shadow:0 10px 30px -18px rgba(15,61,62,0.18)">
-      <h3 id="form-h" style="margin:0 0 20px; font-size:19px; font-weight:800; color:#13211F; text-align:center">أرسلوا طلبكم الآن</h3>
-
-      <form id="submit-form" novalidate>
-        <input type="text" name="website" id="hp-field" autocomplete="off" tabindex="-1" style="position:absolute; left:-9999px; width:1px; height:1px; opacity:0">
-
-        <div style="margin-bottom:16px">
-          <label id="form-company-label" for="company_name" style="display:block; font-size:14px; font-weight:700; color:#13211F; margin-bottom:6px">اسم الشركة</label>
-          <input type="text" id="company_name" name="company_name" required style="width:100%; box-sizing:border-box; padding:12px 14px; border:1.5px solid #ECE5D4; border-radius:10px; font-family:inherit; font-size:15px; background:#FBF8F0">
-        </div>
-
-        <div style="margin-bottom:16px">
-          <label id="form-details-label" for="details" style="display:block; font-size:14px; font-weight:700; color:#13211F; margin-bottom:6px">ماذا تحتاجون بالضبط؟</label>
-          <textarea id="details" name="details" required rows="4" style="width:100%; box-sizing:border-box; padding:12px 14px; border:1.5px solid #ECE5D4; border-radius:10px; font-family:inherit; font-size:15px; background:#FBF8F0; resize:vertical"></textarea>
-        </div>
-
-        <div style="margin-bottom:22px">
-          <label id="form-file-label" for="documents" style="display:block; font-size:14px; font-weight:700; color:#13211F; margin-bottom:6px">رفع إعلان المناقصة أو المستندات</label>
-          <input type="file" id="documents" name="documents[]" multiple required accept=".pdf,.doc,.docx,.jpg,.jpeg,.png,.zip,.xls,.xlsx" style="width:100%; box-sizing:border-box; padding:10px 12px; border:1.5px dashed #C9A227; border-radius:10px; font-family:inherit; font-size:14px; background:#FDF8EC">
-          <div id="form-file-hint" style="margin-top:6px; font-size:12px; color:#8a8375">PDF, Word, Excel, صور أو ملف مضغوط — حتى 15 ميجابايت لكل ملف</div>
-          <div id="form-confidentiality" style="margin-top:6px; font-size:12px; color:#6b8f7a">🔒 نُعامل جميع مستنداتكم ومعلوماتكم بسرية تامة</div>
-        </div>
-
-        <button id="form-submit-btn" type="submit" style="width:100%; cursor:pointer; background:#0F3D3E; color:#fff; font-weight:700; font-size:16px; padding:14px; border:none; border-radius:12px; font-family:inherit; transition:background .15s">إرسال الطلب</button>
-
-        <div id="form-status" style="margin-top:14px; font-size:14px; text-align:center"></div>
-      </form>
-
-      <div style="display:flex; align-items:center; gap:12px; margin:26px 0">
-        <div style="flex:1; height:1px; background:#ECE5D4"></div>
-        <span id="form-or" style="font-size:13px; color:#8a8375">أو</span>
-        <div style="flex:1; height:1px; background:#ECE5D4"></div>
+  <!-- SME opportunities -->
+  <div style="max-width:900px; margin:0 auto; padding:56px 32px 16px">
+    <h2 id="sme-h2" style="text-align:center; font-size:26px; font-weight:800; color:#13211F; margin:0 0 8px">فرص مخصّصة للمؤسسات الصغيرة والمتوسطة</h2>
+    <p id="sme-sub" style="text-align:center; font-size:15px; color:#8a8375; margin:0 auto 30px; max-width:640px">قرارات حكومية رسمية تمنح المؤسسات الصغيرة والمتوسطة أفضلية في المناقصات — والاستفادة منها تبدأ بملف جاهز ومكتمل.</p>
+    <div style="display:flex; flex-wrap:wrap; gap:16px; justify-content:center">
+      <div class="pcard" style="flex:1 1 230px; min-width:0; background:#fff; border:1px solid #ECE5D4; border-top:4px solid #C9A227; border-radius:14px; padding:24px; transition:transform .15s,box-shadow .15s">
+        <div id="sme1-n" style="font-size:28px; font-weight:900; color:#0F3D3E; margin-bottom:6px">25,000 ر.ع</div>
+        <p id="sme1-p" style="margin:0; font-size:14px; color:#5a5346">حدّ المناقصات الحكومية التي تُسند للمؤسسات الحاصلة على بطاقة ريادة الأعمال (التعميم المالي 1/2025).</p>
       </div>
-
-      <div style="text-align:center">
-        <p id="form-wa-text" style="margin:0 0 10px; font-size:14px; color:#5a5346">راسلونا مباشرة عبر واتساب على</p>
-        <a href="https://api.whatsapp.com/send?phone=96897146971" style="font-weight:800; font-size:17px; color:#0F3D3E; display:inline-flex; align-items:center; gap:8px">
-          <span style="font-size:18px">📱</span> +968 9714 6971
-        </a>
-        <p id="form-email-text" style="margin:16px 0 6px; font-size:14px; color:#5a5346">أو راسلونا عبر البريد الإلكتروني</p>
-        <a href="mailto:contact@ataak-oman.com" style="font-weight:800; font-size:16px; color:#0F3D3E; display:inline-flex; align-items:center; gap:8px">
-          <span style="font-size:18px">✉️</span> contact@ataak-oman.com
-        </a>
+      <div class="pcard" style="flex:1 1 230px; min-width:0; background:#fff; border:1px solid #ECE5D4; border-top:4px solid #C9A227; border-radius:14px; padding:24px; transition:transform .15s,box-shadow .15s">
+        <div id="sme2-n" style="font-size:28px; font-weight:900; color:#0F3D3E; margin-bottom:6px">10%</div>
+        <p id="sme2-p" style="margin:0; font-size:14px; color:#5a5346">حصة لا تقل عنها من المشتريات والمناقصات الحكومية مخصّصة للمؤسسات الصغيرة والمتوسطة.</p>
+      </div>
+      <div class="pcard" style="flex:1 1 230px; min-width:0; background:#fff; border:1px solid #ECE5D4; border-top:4px solid #C9A227; border-radius:14px; padding:24px; transition:transform .15s,box-shadow .15s">
+        <div id="sme3-n" style="font-size:28px; font-weight:900; color:#0F3D3E; margin-bottom:6px">10–100 ر.ع</div>
+        <p id="sme3-p" style="margin:0; font-size:14px; color:#5a5346">سعر وثائق المناقصة للمؤسسات الصغيرة والمتوسطة، بدل الأسعار الكاملة (القرار 62/2025).</p>
       </div>
     </div>
+    <div style="display:flex; flex-wrap:wrap; gap:20px; justify-content:center; margin-top:22px">
+      <a id="sme-link1" href="./tenders.html" style="font-size:14px; font-weight:700; color:#0F3D3E; border-bottom:1.5px solid #C9A227">تصفّحوا المناقصات المفتوحة الآن ←</a>
+      <a id="sme-link2" href="./training.html" style="font-size:14px; font-weight:700; color:#0F3D3E; border-bottom:1.5px solid #C9A227">برامج ريادة الرسمية المجانية ←</a>
+    </div>
+    <p id="sme-note" style="text-align:center; font-size:12px; color:#9c9484; margin:16px auto 0; max-width:640px">المصدر: تعاميم وقرارات حكومية منشورة. تحقّقوا دائمًا من شروط كل مناقصة على منصة إسناد. عطاءك خدمة خاصة مستقلة وليست جهة حكومية.</p>
   </div>
 
   <!-- Free pilot -->
@@ -239,6 +215,7 @@
       tagline: "من أفق المعرفة للتجارة",
       navTenders: "بانك المناقصات",
       navTraining: "التدريب على المناقصات",
+      navRequest: "اطلب الخدمة",
       navContact: "تواصل معنا",
       toggleLabel: "English",
       heroBadge: "لمقاولي ومورّدي المناقصات الحكومية في عُمان",
@@ -258,8 +235,7 @@
       p4h: "وقت يُقتطع من العمل الفعلي",
       p4p: "كل ساعة في الأوراق هي ساعة أقل في متابعة المشاريع القائمة أو كسب عملاء جدد.",
       whyH2: "لماذا بنينا عطاءك؟",
-      whyP1: "نتابع عن قرب ما تمر به شركات المقاولات والتوريد العُمانية مع منصة إسناد: شركات جادّة، قادرة تمامًا على تنفيذ المشروع، تخسر أحيانًا فرصتها بسبب نموذج ناقص أو خطأ شكلي بسيط — لا بسبب أي تقصير في عملها الحقيقي.",
-      whyP2: "رؤية عُمان 2040 تضع وصول الشركات الصغيرة والمتوسطة إلى العقود الحكومية كأحد أهدافها لتنويع الاقتصاد وتمكين القطاع الخاص. وانسجامًا مع هذا التوجه — لا بصفتنا جزءًا رسميًا منه — أسّسنا عطاءك: خدمة خاصة مملوكة عُمانيًا بالكامل، هدفها إزالة العقبة الشكلية الوحيدة التي قد تقف أحيانًا بين شركتكم وبين العقد الذي تستحقونه.",
+      whyP1: "شركات عُمانية جادّة، قادرة على تنفيذ المشروع، تخسر أحيانًا فرصتها بسبب نموذج ناقص أو خطأ شكلي بسيط. أسّسنا عطاءك — خدمة خاصة مملوكة عُمانيًا بالكامل — لإزالة هذه العقبة، انسجامًا مع هدف رؤية عُمان 2040 في تمكين المؤسسات الصغيرة والمتوسطة من العقود الحكومية، دون أن نكون جهة رسمية.",
       offerH2: "ماذا نقدّم؟",
       s1h: "تجميع المستندات",
       s1p: "نجهّز نماذج التسجيل والعطاء وفق متطلبات دائرة المناقصات، منظّمة وجاهزة للتقديم.",
@@ -270,21 +246,19 @@
       contactH2: "تواصل معنا",
       contactSub: "لأي استفسار عن خدمة عطاءك أو برنامج التدريب — نحن هنا.",
       contactHours: "الرد خلال ساعات العمل، أيام الأحد إلى الخميس",
-      needH: "كل ما نحتاجه منكم",
-      needP: "أرسلوا لنا نسخة من آخر مناقصة تقدّمتم لها (أو إعلان المناقصة القادمة)، ونتولى الباقي.",
-      formH: "أرسلوا طلبكم الآن",
-      formCompanyLabel: "اسم الشركة",
-      formDetailsLabel: "ماذا تحتاجون بالضبط؟",
-      formFileLabel: "رفع إعلان المناقصة أو المستندات",
-      formFileHint: "PDF, Word, Excel, صور أو ملف مضغوط — حتى 15 ميجابايت لكل ملف",
-      formConfidentiality: "🔒 نُعامل جميع مستنداتكم ومعلوماتكم بسرية تامة",
-      formSubmitLabel: "إرسال الطلب",
-      formSubmittingLabel: "جارٍ الإرسال…",
-      formOr: "أو",
-      formWaText: "راسلونا مباشرة عبر واتساب على",
-      formEmailText: "أو راسلونا عبر البريد الإلكتروني",
-      formSuccess: "تم استلام طلبكم بنجاح! سنتواصل معكم خلال ساعات العمل.",
-      formErrGeneric: "حدث خطأ غير متوقع. يرجى المحاولة لاحقًا أو التواصل عبر واتساب.",
+      reqCta: "أرسلوا مناقصتكم القادمة",
+      reqCtaNote: "ترسلون الإعلان أو آخر عطاء — ونعود إليكم بقائمة المستندات وخطة التجهيز",
+      smeH2: "فرص مخصّصة للمؤسسات الصغيرة والمتوسطة",
+      smeSub: "قرارات حكومية رسمية تمنح المؤسسات الصغيرة والمتوسطة أفضلية في المناقصات — والاستفادة منها تبدأ بملف جاهز ومكتمل.",
+      sme1n: "25,000 ر.ع",
+      sme1p: "حدّ المناقصات الحكومية التي تُسند للمؤسسات الحاصلة على بطاقة ريادة الأعمال (التعميم المالي 1/2025).",
+      sme2n: "10%",
+      sme2p: "حصة لا تقل عنها من المشتريات والمناقصات الحكومية مخصّصة للمؤسسات الصغيرة والمتوسطة.",
+      sme3n: "10–100 ر.ع",
+      sme3p: "سعر وثائق المناقصة للمؤسسات الصغيرة والمتوسطة، بدل الأسعار الكاملة (القرار 62/2025).",
+      smeLink1: "تصفّحوا المناقصات المفتوحة الآن ←",
+      smeLink2: "برامج ريادة الرسمية المجانية ←",
+      smeNote: "المصدر: تعاميم وقرارات حكومية منشورة. تحقّقوا دائمًا من شروط كل مناقصة على منصة إسناد. عطاءك خدمة خاصة مستقلة وليست جهة حكومية.",
       pilotTag: "عرض خاص",
       pilotH: "التجربة الأولى مجانية بالكامل",
       pilotP: "بدون أي التزام — جرّبونا على مناقصتكم القادمة وشاهدوا الفرق بأنفسكم.",
@@ -295,6 +269,7 @@
       tagline: "by Knowledge Horizon for Trading",
       navTenders: "Tender Bank",
       navTraining: "Tender Training",
+      navRequest: "Request service",
       navContact: "Contact Us",
       toggleLabel: "العربية",
       heroBadge: "For government tender contractors & suppliers in Oman",
@@ -314,8 +289,7 @@
       p4h: "Time taken from real work",
       p4p: "Every hour spent on paperwork is an hour less spent running current projects or winning new clients.",
       whyH2: "Why we built Ataak",
-      whyP1: "We closely follow what Oman's contracting and supply companies go through with the Esnad tendering platform: serious companies, fully capable of delivering the project, sometimes lose their chance over one missing form or a small formal mistake — not because of any shortfall in their actual work.",
-      whyP2: "Oman Vision 2040 lists SME access to government contracts as one of its goals for economic diversification and private-sector empowerment. In that same spirit — though not as an official part of it — we built Ataak: a privately-owned, fully Omani-owned service, built to remove the one formal obstacle that can sometimes stand between your company and the contract it deserves.",
+      whyP1: "Serious Omani companies, fully capable of delivering the project, sometimes lose their chance over one missing form or a small formal mistake. We built Ataak — a private, fully Omani-owned service — to remove that obstacle, in line with Oman Vision 2040's goal of opening government contracts to SMEs, though not as an official body.",
       offerH2: "What do we offer?",
       s1h: "Document assembly",
       s1p: "We prepare registration and bid forms per the Tender Board's requirements — organized and submission-ready.",
@@ -326,21 +300,19 @@
       contactH2: "Contact us",
       contactSub: "For any question about Ataak or the training program — we're here.",
       contactHours: "We reply during business hours, Sunday to Thursday",
-      needH: "All we need from you",
-      needP: "Send us a copy of your latest tender submission (or the announcement for your next one) — we handle the rest.",
-      formH: "Submit your request now",
-      formCompanyLabel: "Company name",
-      formDetailsLabel: "What exactly do you need?",
-      formFileLabel: "Upload the tender announcement or documents",
-      formFileHint: "PDF, Word, Excel, images or a zip file — up to 15MB per file",
-      formConfidentiality: "🔒 Your documents and information are treated with complete confidentiality",
-      formSubmitLabel: "Submit request",
-      formSubmittingLabel: "Sending…",
-      formOr: "or",
-      formWaText: "Message us directly on WhatsApp at",
-      formEmailText: "Or reach us by email",
-      formSuccess: "Your request was received! We'll be in touch during business hours.",
-      formErrGeneric: "Something went wrong. Please try again later or reach us on WhatsApp.",
+      reqCta: "Send us your next tender",
+      reqCtaNote: "Send the announcement or your last bid — we come back with the document list and a preparation plan",
+      smeH2: "Opportunities reserved for SMEs",
+      smeSub: "Official government decisions give SMEs an advantage in tenders — and benefiting from them starts with a complete, ready file.",
+      sme1n: "RO 25,000",
+      sme1p: "Ceiling for government tenders awarded to SMEs holding a Riyada Entrepreneurship Card (Financial Circular 1/2025).",
+      sme2n: "10%",
+      sme2p: "Minimum share of government purchases and tenders reserved for SMEs.",
+      sme3n: "RO 10–100",
+      sme3p: "Price of tender documents for SMEs, instead of the full price (Decision 62/2025).",
+      smeLink1: "Browse currently open tenders →",
+      smeLink2: "Free official Riyada programs →",
+      smeNote: "Source: published government circulars and decisions. Always check each tender's conditions on Esnad. Ataak is an independent private service, not a government body.",
       pilotTag: "Special offer",
       pilotH: "Your first pilot is completely free",
       pilotP: "No commitment — try us on your next tender and see the difference for yourself.",
@@ -349,17 +321,16 @@
     }
   };
 
-  var ids = ["tagline:header-tagline","navTenders:nav-tenders","navTraining:nav-training","navContact:nav-contact","heroBadge:hero-badge","heroTitle:hero-title","heroSub:hero-sub",
+  var ids = ["tagline:header-tagline","navTenders:nav-tenders","navTraining:nav-training","navRequest:nav-request","navContact:nav-contact","heroBadge:hero-badge","heroTitle:hero-title","heroSub:hero-sub",
     "heroCta:hero-cta-label","heroArrow:hero-cta-arrow","heroNote:hero-note",
     "problemsH2:problems-h2","problemsSub:problems-sub",
     "p1h:p1-h","p1p:p1-p","p2h:p2-h","p2p:p2-p","p3h:p3-h","p3p:p3-p","p4h:p4-h","p4p:p4-p",
-    "whyH2:why-h2","whyP1:why-p1","whyP2:why-p2",
+    "whyH2:why-h2","whyP1:why-p1",
     "offerH2:offer-h2","s1h:s1-h","s1p:s1-p","s2h:s2-h","s2p:s2-p","s3h:s3-h","s3p:s3-p",
+    "reqCta:req-cta-label","reqCtaNote:req-cta-note",
+    "smeH2:sme-h2","smeSub:sme-sub","sme1n:sme1-n","sme1p:sme1-p","sme2n:sme2-n","sme2p:sme2-p","sme3n:sme3-n","sme3p:sme3-p",
+    "smeLink1:sme-link1","smeLink2:sme-link2","smeNote:sme-note",
     "contactH2:contact-h2","contactSub:contact-sub","contactHours:contact-hours",
-    "needH:need-h","needP:need-p",
-    "formH:form-h","formCompanyLabel:form-company-label","formDetailsLabel:form-details-label",
-    "formFileLabel:form-file-label","formFileHint:form-file-hint","formConfidentiality:form-confidentiality","formOr:form-or","formWaText:form-wa-text","formEmailText:form-email-text",
-    "formSubmitLabel:form-submit-btn",
     "pilotTag:pilot-tag","pilotH:pilot-h","pilotP:pilot-p","pilotCta:pilot-cta-label",
     "footer:footer-p"];
 
@@ -388,51 +359,6 @@
 
   applyLang('ar');
 
-  // Submission form
-  var form = document.getElementById('submit-form');
-  if (form) {
-    form.addEventListener('submit', function(e){
-      e.preventDefault();
-      var dict = STR[currentLang];
-      var statusEl = document.getElementById('form-status');
-      var btn = document.getElementById('form-submit-btn');
-      var fileInput = document.getElementById('documents');
-
-      if (!fileInput.files || fileInput.files.length === 0) {
-        statusEl.style.color = '#b3261e';
-        statusEl.textContent = currentLang === 'ar' ? 'يرجى إرفاق ملف واحد على الأقل' : 'Please attach at least one file';
-        return;
-      }
-
-      var fd = new FormData(form);
-      btn.disabled = true;
-      btn.textContent = dict.formSubmittingLabel;
-      statusEl.style.color = '#5a5346';
-      statusEl.textContent = '';
-
-      fetch('./backend/submit.php', { method: 'POST', body: fd })
-        .then(function(res){ return res.json().catch(function(){ return {success:false}; }); })
-        .then(function(data){
-          if (data && data.success) {
-            statusEl.style.color = '#1a7a3d';
-            statusEl.textContent = dict.formSuccess;
-            form.reset();
-          } else {
-            statusEl.style.color = '#b3261e';
-            var msg = currentLang === 'ar' ? (data && data.error_ar) : (data && data.error_en);
-            statusEl.textContent = msg || dict.formErrGeneric;
-          }
-        })
-        .catch(function(){
-          statusEl.style.color = '#b3261e';
-          statusEl.textContent = dict.formErrGeneric;
-        })
-        .finally(function(){
-          btn.disabled = false;
-          btn.textContent = dict.formSubmitLabel;
-        });
-    });
-  }
 })();
 </script>
 </body>
