@@ -137,6 +137,83 @@
 
   var ALL_GRADES = ["الممتازة","الأولى","الثانية","الثالثة","الرابعة"];
 
+  // English names for sectors/authorities that appear on the official portal only in Arabic.
+  // Used only to LABEL the filter dropdowns in English mode; the underlying value/filtering
+  // always matches the original Arabic string from the data. Anything not listed here simply
+  // falls back to showing its Arabic name even in English mode (safer than guessing a translation).
+  var SECTOR_EN = {
+    "التوريدات": "Supplies",
+    "الخدمات": "Services",
+    "المقاولات العمرانيه والصيانة": "Building Construction & Maintenance Contracting",
+    "المكاتب الإستشارية": "Consultancy Offices",
+    "خدمات تقنية المعلومات": "IT Services",
+    "مقاولات الكهروميكانيكية والإتصالات والصيانة": "Electromechanical, Telecom & Maintenance Contracting",
+    "مقاولات المواني والطرق والجسور والسكك الحديدية والسدود والصيانة": "Ports, Roads, Bridges, Railways, Dams & Maintenance Contracting",
+    "مقاولات شبكات خطوط الانابيب وحفر الأبار": "Pipeline Networks & Well-Drilling Contracting"
+  };
+  var AUTHORITY_EN = {
+    "أسياد": "Asyad",
+    "الادعاء العام": "Public Prosecution",
+    "الأكاديمية السلطانية للإدارة": "Sultan's Academy for Administration",
+    "البنك المركزي العماني": "Central Bank of Oman",
+    "الشركة العمانية لإدارة التنمية السياحية": "Oman Tourism Development Company (Omran)",
+    "المؤسسة العامة للمناطق الصناعية": "Public Establishment for Industrial Estates (Madayn)",
+    "المتحف الوطني": "National Museum",
+    "المجلس الأعلى للقضاء": "Supreme Judicial Council",
+    "المجلس العماني للإختصاصات الطبية": "Oman Medical Specialty Board",
+    "المركز الوطني للإحصاء والمعلومات": "National Centre for Statistics and Information",
+    "الهيئة العامة للمناطق الإقتصادية الخاصة والمناطق الحرة": "Public Authority for Special Economic Zones and Free Zones (OPAZ)",
+    "الهيئة العمانية للاعتماد الأكاديمي وضمان جودة التعليم": "Oman Authority for Academic Accreditation and Quality Assurance of Education",
+    "بريد عمان": "Oman Post",
+    "بلدية مسقط": "Muscat Municipality",
+    "بلديه ظفار": "Dhofar Municipality",
+    "جامعة التقنية والعلوم التطبيقية": "University of Technology and Applied Sciences",
+    "جامعة السلطان قابوس": "Sultan Qaboos University",
+    "جهاز الاستثمار العُماني": "Oman Investment Authority",
+    "خدمات الأمن والسلامة": "Security and Safety Services",
+    "شركة أسياد للنقل البحري ش م ع ع": "Asyad Shipping Company SAOG",
+    "شركة النقل الوطنية العمانية ش.م.ع.م ( مواصلات)": "Oman National Transport Company SAOC (Mwasalat)",
+    "شركة تنمية نخيل عمان": "Oman Date Palm Development Company",
+    "صندوق التنمية الزراعية والسمكية": "Agricultural and Fisheries Development Fund",
+    "صندوق الحماية الاجتماعية": "Social Protection Fund",
+    "كلية عمان للعلوم الصحية": "Oman College of Health Sciences",
+    "مجلس الشورى": "Majlis Al Shura (Council)",
+    "محافظة مسقط": "Muscat Governorate",
+    "مركز السلطان قابوس المتكامل لعلاج وبحوث أمراض السرطان": "Sultan Qaboos Comprehensive Cancer Care and Research Centre",
+    "مركز عُمان للمؤتمرات والمعارض": "Oman Convention and Exhibition Centre",
+    "مركز عمان للمعلومات الائتمانية والمالية": "Oman Credit and Financial Information Centre (Mala'a)",
+    "مستشفى جامعة السلطان قابوس": "Sultan Qaboos University Hospital",
+    "مكتب محافظ البريمي": "Office of the Governor of Al Buraimi",
+    "مكتب محافظ الداخلية": "Office of the Governor of Ad Dakhiliyah",
+    "مكتب محافظ الظاهرة": "Office of the Governor of Al Dhahirah",
+    "مكتب محافظ الوسطى": "Office of the Governor of Al Wusta",
+    "مكتب محافظ جنوب الباطنة": "Office of the Governor of South Al Batinah",
+    "مكتب محافظ شمال الباطنة": "Office of the Governor of North Al Batinah",
+    "مكتب محافظ شمال الشرقية": "Office of the Governor of North Ash Sharqiyah",
+    "هيئة البحث العلمي و الإبتكار": "Research and Innovation Authority",
+    "هيئة البيئة": "Environment Authority",
+    "هيئة الطيران المدني": "Civil Aviation Authority",
+    "هيئة المشاريع والمناقصات والمحتوى المحلي الداخلية": "Internal Projects, Tenders and Local Content Authority",
+    "هيئــة الوثائـــق والمحفوظـــات الوطنيــة": "National Records and Archives Authority",
+    "هيئة تنظيم الخدمات العامة": "Authority for Public Services Regulation",
+    "هيئة تنمية المؤسسات الصغيرة والمتوسطة": "Public Authority for SME Development (Riyada)",
+    "وزارة الإسكان والتخطيط العمراني": "Ministry of Housing and Urban Planning",
+    "وزارة الإعلام": "Ministry of Information",
+    "وزارة الاقتصاد": "Ministry of Economy",
+    "وزارة التجارة والصناعة": "Ministry of Commerce and Industry",
+    "وزارة التراث والسياحة": "Ministry of Heritage and Tourism",
+    "وزارة التعليم": "Ministry of Education",
+    "وزارة التعليم العالي و البحث العلمي و الابتكار": "Ministry of Higher Education, Research and Innovation",
+    "وزارة التنمية الاجتماعية": "Ministry of Social Development",
+    "وزارة الثروة الزراعية والسمكية وموارد المياه": "Ministry of Agriculture, Fisheries and Water Resources",
+    "وزارة الثقافة والرياضة والشباب": "Ministry of Culture, Sports and Youth",
+    "وزارة الداخلية": "Ministry of Interior",
+    "وزارة الصحة": "Ministry of Health",
+    "وزارة القوى العاملة": "Ministry of Labour",
+    "وزارة المالية": "Ministry of Finance",
+    "وزارة النقل والاتصالات وتقنية المعلومات": "Ministry of Transport, Communications and Information Technology"
+  };
+
   var SOURCES = [
     {
       nameAr: "بوابة إسناد — مجلس المناقصات",
@@ -319,7 +396,11 @@
     var current = sel.value;
     var sectors = [];
     TENDERS.forEach(function(t){ if (sectors.indexOf(t.s) === -1) sectors.push(t.s); });
-    sectors.sort(function(a,b){ return a.localeCompare(b, 'ar'); });
+    if (lang === 'en'){
+      sectors.sort(function(a,b){ return (SECTOR_EN[a]||a).localeCompare(SECTOR_EN[b]||b, 'en'); });
+    } else {
+      sectors.sort(function(a,b){ return a.localeCompare(b, 'ar'); });
+    }
     sel.innerHTML = '';
     var optAll = document.createElement('option');
     optAll.value = '';
@@ -328,7 +409,7 @@
     sectors.forEach(function(s){
       var opt = document.createElement('option');
       opt.value = s;
-      opt.textContent = s;
+      opt.textContent = (lang === 'en' && SECTOR_EN[s]) ? SECTOR_EN[s] : s;
       sel.appendChild(opt);
     });
     if (current && sectors.indexOf(current) !== -1) sel.value = current;
@@ -340,7 +421,11 @@
     var current = sel.value;
     var authorities = [];
     TENDERS.forEach(function(t){ if (authorities.indexOf(t.a) === -1) authorities.push(t.a); });
-    authorities.sort(function(a,b){ return a.localeCompare(b, 'ar'); });
+    if (lang === 'en'){
+      authorities.sort(function(a,b){ return (AUTHORITY_EN[a]||a).localeCompare(AUTHORITY_EN[b]||b, 'en'); });
+    } else {
+      authorities.sort(function(a,b){ return a.localeCompare(b, 'ar'); });
+    }
     sel.innerHTML = '';
     var optAll = document.createElement('option');
     optAll.value = '';
@@ -349,7 +434,7 @@
     authorities.forEach(function(a){
       var opt = document.createElement('option');
       opt.value = a;
-      opt.textContent = a;
+      opt.textContent = (lang === 'en' && AUTHORITY_EN[a]) ? AUTHORITY_EN[a] : a;
       sel.appendChild(opt);
     });
     if (current && authorities.indexOf(current) !== -1) sel.value = current;
