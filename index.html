@@ -35,6 +35,7 @@
       <a id="nav-tenders" href="./tenders.html" style="font-size:13px; font-weight:700; color:#0F3D3E">بانك المناقصات</a>
       <a id="nav-training" href="./training.html" style="font-size:13px; font-weight:700; color:#0F3D3E">التدريب على المناقصات</a>
       <a id="nav-request" href="./request.html" style="font-size:13px; font-weight:700; color:#0F3D3E">اطلب الخدمة</a>
+      <a id="nav-newsletter" href="#newsletter" style="font-size:13px; font-weight:700; color:#0F3D3E">النشرة اليومية</a>
       <a id="nav-contact" href="#contact" style="font-size:13px; font-weight:700; color:#0F3D3E">تواصل معنا</a>
       <button id="lang-toggle" data-target="en" style="cursor:pointer; background:#fff; border:1.5px solid #0F3D3E; color:#0F3D3E; font-weight:700; font-size:13px; padding:9px 18px; border-radius:999px; transition:background .15s,color .15s; font-family:inherit">English</button>
     </div>
@@ -170,6 +171,57 @@
     <p id="sme-note" style="text-align:center; font-size:12px; color:#9c9484; margin:16px auto 0; max-width:640px">المصدر: تعاميم وقرارات حكومية منشورة. تحقّقوا دائمًا من شروط كل مناقصة على منصة إسناد. عطاءك خدمة خاصة مستقلة وليست جهة حكومية.</p>
   </div>
 
+  <!-- Tender newsletter -->
+  <div id="newsletter" style="max-width:780px; margin:0 auto; padding:56px 32px 16px; scroll-margin-top:24px">
+    <div style="background:#fff; border:1px solid #ECE5D4; border-radius:16px; padding:32px 30px; box-shadow:0 10px 30px -18px rgba(15,61,62,0.18)">
+      <div style="text-align:center; margin-bottom:22px">
+        <div style="font-size:26px; margin-bottom:6px">📬</div>
+        <h2 id="nl-h2" style="margin:0 0 8px; font-size:24px; font-weight:800; color:#13211F">نشرة المناقصات اليومية</h2>
+        <p id="nl-sub" style="margin:0; font-size:15px; color:#5a5346">سجّلوا لتصلكم أحدث المناقصات الحكومية المفتوحة يوميًا — ويمكنكم اختيار قطاعاتكم لتصلكم مناقصاتها فقط.</p>
+      </div>
+
+      <form id="nl-form" novalidate>
+        <input type="text" name="website" autocomplete="off" tabindex="-1" style="position:absolute; left:-9999px; width:1px; height:1px; opacity:0">
+
+        <div style="display:flex; flex-wrap:wrap; gap:14px; margin-bottom:14px">
+          <div style="flex:1 1 220px; min-width:0">
+            <label id="nl-wa-label" for="nl-whatsapp" style="display:block; font-size:14px; font-weight:700; color:#13211F; margin-bottom:6px">رقم الواتساب *</label>
+            <input type="tel" id="nl-whatsapp" name="whatsapp" required inputmode="tel" dir="ltr" placeholder="+968 9XXX XXXX" style="width:100%; box-sizing:border-box; padding:12px 14px; border:1.5px solid #ECE5D4; border-radius:10px; font-family:inherit; font-size:15px; background:#FBF8F0; text-align:left">
+          </div>
+          <div style="flex:1 1 220px; min-width:0">
+            <label id="nl-email-label" for="nl-email" style="display:block; font-size:14px; font-weight:700; color:#13211F; margin-bottom:6px">البريد الإلكتروني *</label>
+            <input type="email" id="nl-email" name="email" required dir="ltr" placeholder="name@company.om" style="width:100%; box-sizing:border-box; padding:12px 14px; border:1.5px solid #ECE5D4; border-radius:10px; font-family:inherit; font-size:15px; background:#FBF8F0; text-align:left">
+          </div>
+        </div>
+
+        <div style="margin-bottom:14px">
+          <label id="nl-company-label" for="nl-company" style="display:block; font-size:14px; font-weight:700; color:#13211F; margin-bottom:6px">اسم الشركة (اختياري)</label>
+          <input type="text" id="nl-company" name="company_name" style="width:100%; box-sizing:border-box; padding:12px 14px; border:1.5px solid #ECE5D4; border-radius:10px; font-family:inherit; font-size:15px; background:#FBF8F0">
+        </div>
+
+        <div style="margin-bottom:14px">
+          <div id="nl-sectors-label" style="font-size:14px; font-weight:700; color:#13211F; margin-bottom:4px">قطاعات شركتكم (اختياري)</div>
+          <div id="nl-sectors-hint" style="font-size:12.5px; color:#8a8375; margin-bottom:8px">إن لم تختاروا قطاعًا، تصلكم مناقصات جميع القطاعات.</div>
+          <div id="nl-sectors" style="display:flex; flex-wrap:wrap; gap:8px"></div>
+        </div>
+
+        <div style="margin-bottom:16px">
+          <label id="nl-notes-label" for="nl-notes" style="display:block; font-size:14px; font-weight:700; color:#13211F; margin-bottom:6px">ملاحظات (اختياري)</label>
+          <textarea id="nl-notes" name="notes" rows="3" style="width:100%; box-sizing:border-box; padding:12px 14px; border:1.5px solid #ECE5D4; border-radius:10px; font-family:inherit; font-size:15px; background:#FBF8F0; resize:vertical"></textarea>
+        </div>
+
+        <label style="display:flex; gap:10px; align-items:flex-start; font-size:13.5px; color:#4a443a; margin-bottom:18px; cursor:pointer">
+          <input type="checkbox" id="nl-consent" name="consent" value="1" required style="margin-top:4px; width:18px; height:18px; flex:none">
+          <span id="nl-consent-text">أوافق على أن تتواصل معي عطاءك عبر الواتساب والبريد الإلكتروني بنشرة المناقصات، ويمكنني إلغاء الاشتراك في أي وقت.</span>
+        </label>
+
+        <button id="nl-submit" type="submit" style="width:100%; cursor:pointer; background:#0F3D3E; color:#fff; font-weight:700; font-size:16px; padding:14px; border:none; border-radius:12px; font-family:inherit; transition:background .15s">اشتركوا في النشرة</button>
+        <div id="nl-status" style="margin-top:14px; font-size:14px; text-align:center"></div>
+        <p id="nl-privacy" style="margin:12px 0 0; font-size:12px; color:#9c9484; text-align:center">نستخدم بياناتكم لإرسال النشرة فقط ولا نشاركها مع أي جهة. لإلغاء الاشتراك يكفي الرد بكلمة «إلغاء».</p>
+      </form>
+    </div>
+  </div>
+
   <!-- Free pilot -->
   <div style="max-width:780px; margin:0 auto; padding:28px 32px 56px; text-align:center">
     <div style="border:2px dashed #C9A227; border-radius:16px; padding:30px 28px; background:#FDF8EC">
@@ -259,6 +311,25 @@
       smeLink1: "تصفّحوا المناقصات المفتوحة الآن ←",
       smeLink2: "برامج ريادة الرسمية المجانية ←",
       smeNote: "المصدر: تعاميم وقرارات حكومية منشورة. تحقّقوا دائمًا من شروط كل مناقصة على منصة إسناد. عطاءك خدمة خاصة مستقلة وليست جهة حكومية.",
+      navNewsletter: "النشرة اليومية",
+      nlH2: "نشرة المناقصات اليومية",
+      nlSub: "سجّلوا لتصلكم أحدث المناقصات الحكومية المفتوحة يوميًا — ويمكنكم اختيار قطاعاتكم لتصلكم مناقصاتها فقط.",
+      nlWaLabel: "رقم الواتساب *",
+      nlEmailLabel: "البريد الإلكتروني *",
+      nlCompanyLabel: "اسم الشركة (اختياري)",
+      nlSectorsLabel: "قطاعات شركتكم (اختياري)",
+      nlSectorsHint: "إن لم تختاروا قطاعًا، تصلكم مناقصات جميع القطاعات.",
+      nlNotesLabel: "ملاحظات (اختياري)",
+      nlConsent: "أوافق على أن تتواصل معي عطاءك عبر الواتساب والبريد الإلكتروني بنشرة المناقصات، ويمكنني إلغاء الاشتراك في أي وقت.",
+      nlSubmit: "اشتركوا في النشرة",
+      nlSending: "جارٍ التسجيل…",
+      nlPrivacy: "نستخدم بياناتكم لإرسال النشرة فقط ولا نشاركها مع أي جهة. لإلغاء الاشتراك يكفي الرد بكلمة «إلغاء».",
+      nlOk: "تم تسجيلكم بنجاح ✅ ستصلكم نشرة المناقصات قريبًا.",
+      nlOkRepeat: "أنتم مسجّلون مسبقًا ✅ حدّثنا بياناتكم.",
+      nlErrWa: "يرجى كتابة رقم واتساب صحيح",
+      nlErrEmail: "يرجى كتابة بريد إلكتروني صحيح",
+      nlErrConsent: "يرجى الموافقة على استلام النشرة",
+      nlErr: "حدث خطأ غير متوقع. يرجى المحاولة لاحقًا أو التواصل عبر واتساب.",
       pilotTag: "عرض خاص",
       pilotH: "التجربة الأولى مجانية بالكامل",
       pilotP: "بدون أي التزام — جرّبونا على مناقصتكم القادمة وشاهدوا الفرق بأنفسكم.",
@@ -313,6 +384,25 @@
       smeLink1: "Browse currently open tenders →",
       smeLink2: "Free official Riyada programs →",
       smeNote: "Source: published government circulars and decisions. Always check each tender's conditions on Esnad. Ataak is an independent private service, not a government body.",
+      navNewsletter: "Daily newsletter",
+      nlH2: "Daily tender newsletter",
+      nlSub: "Sign up to receive the latest open government tenders every day — choose your sectors to get only their tenders.",
+      nlWaLabel: "WhatsApp number *",
+      nlEmailLabel: "Email *",
+      nlCompanyLabel: "Company name (optional)",
+      nlSectorsLabel: "Your company's sectors (optional)",
+      nlSectorsHint: "If you don't pick a sector, you'll get tenders from all sectors.",
+      nlNotesLabel: "Notes (optional)",
+      nlConsent: "I agree that Ataak may contact me by WhatsApp and email with the tender newsletter, and I can unsubscribe at any time.",
+      nlSubmit: "Subscribe to the newsletter",
+      nlSending: "Signing you up…",
+      nlPrivacy: "We use your details only to send the newsletter and never share them. To unsubscribe, just reply \"unsubscribe\".",
+      nlOk: "You're signed up ✅ The tender newsletter will reach you soon.",
+      nlOkRepeat: "You were already signed up ✅ We've updated your details.",
+      nlErrWa: "Please enter a valid WhatsApp number",
+      nlErrEmail: "Please enter a valid email address",
+      nlErrConsent: "Please agree to receive the newsletter",
+      nlErr: "Something went wrong. Please try again later or reach us on WhatsApp.",
       pilotTag: "Special offer",
       pilotH: "Your first pilot is completely free",
       pilotP: "No commitment — try us on your next tender and see the difference for yourself.",
@@ -321,7 +411,7 @@
     }
   };
 
-  var ids = ["tagline:header-tagline","navTenders:nav-tenders","navTraining:nav-training","navRequest:nav-request","navContact:nav-contact","heroBadge:hero-badge","heroTitle:hero-title","heroSub:hero-sub",
+  var ids = ["tagline:header-tagline","navTenders:nav-tenders","navTraining:nav-training","navRequest:nav-request","navNewsletter:nav-newsletter","navContact:nav-contact","heroBadge:hero-badge","heroTitle:hero-title","heroSub:hero-sub",
     "heroCta:hero-cta-label","heroArrow:hero-cta-arrow","heroNote:hero-note",
     "problemsH2:problems-h2","problemsSub:problems-sub",
     "p1h:p1-h","p1p:p1-p","p2h:p2-h","p2p:p2-p","p3h:p3-h","p3p:p3-p","p4h:p4-h","p4p:p4-p",
@@ -331,6 +421,9 @@
     "smeH2:sme-h2","smeSub:sme-sub","sme1n:sme1-n","sme1p:sme1-p","sme2n:sme2-n","sme2p:sme2-p","sme3n:sme3-n","sme3p:sme3-p",
     "smeLink1:sme-link1","smeLink2:sme-link2","smeNote:sme-note",
     "contactH2:contact-h2","contactSub:contact-sub","contactHours:contact-hours",
+    "nlH2:nl-h2","nlSub:nl-sub","nlWaLabel:nl-wa-label","nlEmailLabel:nl-email-label","nlCompanyLabel:nl-company-label",
+    "nlSectorsLabel:nl-sectors-label","nlSectorsHint:nl-sectors-hint","nlNotesLabel:nl-notes-label","nlConsent:nl-consent-text",
+    "nlSubmit:nl-submit","nlPrivacy:nl-privacy",
     "pilotTag:pilot-tag","pilotH:pilot-h","pilotP:pilot-p","pilotCta:pilot-cta-label",
     "footer:footer-p"];
 
@@ -359,6 +452,69 @@
 
   applyLang('ar');
 
+
+  // ---- Tender newsletter ----
+  var NL_SECTORS = [
+    ["التوريدات","Supplies"],
+    ["الخدمات","Services"],
+    ["المقاولات العمرانية والصيانة","Building construction & maintenance"],
+    ["المكاتب الاستشارية","Consultancy offices"],
+    ["خدمات تقنية المعلومات","IT services"],
+    ["مقاولات الكهروميكانيكية والاتصالات والصيانة","Electromechanical, telecom & maintenance"],
+    ["مقاولات الموانئ والطرق والجسور والسكك الحديدية والسدود والصيانة","Ports, roads, bridges, railways & dams"],
+    ["مقاولات شبكات خطوط الأنابيب وحفر الآبار","Pipelines & well drilling"]
+  ];
+  function renderSectors(lang){
+    var box = document.getElementById('nl-sectors');
+    if (!box) return;
+    var checked = {};
+    box.querySelectorAll('input:checked').forEach(function(i){ checked[i.value] = true; });
+    box.innerHTML = '';
+    NL_SECTORS.forEach(function(sec){
+      var lab = document.createElement('label');
+      lab.style.cssText = 'display:inline-flex; align-items:center; gap:6px; border:1.5px solid #ECE5D4; border-radius:999px; padding:6px 12px; font-size:13px; color:#13211F; background:#FBF8F0; cursor:pointer';
+      var cb = document.createElement('input');
+      cb.type = 'checkbox'; cb.name = 'sectors[]'; cb.value = sec[0];
+      if (checked[sec[0]]) cb.checked = true;
+      var sp = document.createElement('span');
+      sp.textContent = lang === 'en' ? sec[1] : sec[0];
+      lab.appendChild(cb); lab.appendChild(sp);
+      box.appendChild(lab);
+    });
+  }
+  document.getElementById('lang-toggle').addEventListener('click', function(){ renderSectors(currentLang); });
+  renderSectors('ar');
+
+  var nlForm = document.getElementById('nl-form');
+  nlForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var dict = STR[currentLang];
+    var st = document.getElementById('nl-status');
+    var btn = document.getElementById('nl-submit');
+    var wa = document.getElementById('nl-whatsapp').value.replace(/\D+/g,'');
+    var em = document.getElementById('nl-email').value.trim();
+    st.style.color = '#b3261e';
+    if (wa.length < 8 || wa.length > 15) { st.textContent = dict.nlErrWa; return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)) { st.textContent = dict.nlErrEmail; return; }
+    if (!document.getElementById('nl-consent').checked) { st.textContent = dict.nlErrConsent; return; }
+
+    btn.disabled = true; btn.textContent = dict.nlSending;
+    st.style.color = '#5a5346'; st.textContent = '';
+    fetch('./backend/subscribe.php', { method:'POST', body:new FormData(nlForm) })
+      .then(function(r){ return r.json().catch(function(){ return {success:false}; }); })
+      .then(function(d){
+        if (d && d.success) {
+          st.style.color = '#1a7a3d';
+          st.textContent = d.repeat ? dict.nlOkRepeat : dict.nlOk;
+          nlForm.reset(); renderSectors(currentLang);
+        } else {
+          st.style.color = '#b3261e';
+          st.textContent = (currentLang === 'ar' ? (d && d.error_ar) : (d && d.error_en)) || dict.nlErr;
+        }
+      })
+      .catch(function(){ st.style.color = '#b3261e'; st.textContent = dict.nlErr; })
+      .finally(function(){ btn.disabled = false; btn.textContent = STR[currentLang].nlSubmit; });
+  });
 })();
 </script>
 </body>
