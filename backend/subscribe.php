@@ -36,10 +36,21 @@ if (!empty($_POST['website'])) {
 // --- WhatsApp (required) ---
 $waRaw = trim($_POST['whatsapp'] ?? '');
 $waDigits = preg_replace('/\D+/', '', $waRaw);
+// Normalise: drop an international "00" prefix, then a local leading "0".
+if (strpos($waDigits, '00') === 0) {
+    $waDigits = substr($waDigits, 2);
+}
+if (strlen($waDigits) === 9 && $waDigits[0] === '0') {
+    $waDigits = substr($waDigits, 1);
+}
 if (strlen($waDigits) === 8) {
     $waDigits = '968' . $waDigits; // local Omani number without country code
 }
-if (strlen($waDigits) < 8 || strlen($waDigits) > 15) {
+// An Omani number must be 968 + 8 digits; other countries 10-15 digits.
+if (strpos($waDigits, '968') === 0 && strlen($waDigits) !== 11) {
+    fail(422, 'يرجى كتابة رقم واتساب عماني صحيح (8 أرقام)', 'Please enter a valid Omani WhatsApp number (8 digits)');
+}
+if ($waDigits === '' || $waDigits[0] === '0' || strlen($waDigits) < 10 || strlen($waDigits) > 15) {
     fail(422, 'يرجى كتابة رقم واتساب صحيح', 'Please enter a valid WhatsApp number');
 }
 
@@ -135,8 +146,9 @@ $body = "واتساب: +$waDigits\n"
       . "ملاحظات: " . ($notes !== '' ? $notes : '—') . "\n"
       . "الوقت: " . date('Y-m-d H:i:s') . "\n";
 $headers = "Content-Type: text/plain; charset=UTF-8\r\n"
-         . "From: no-reply@mrresearcher.com\r\n"
+         . "From: Ataak Website <no-reply@ataak-oman.com>\r\n"
          . "Reply-To: $email\r\n";
-@mail($to, $subject, $body, $headers);
+// Envelope sender on the site's own domain, so the message passes SPF and is not marked as spam.
+@mail($to, $subject, $body, $headers, '-fno-reply@ataak-oman.com');
 
 echo json_encode(['success' => true, 'repeat' => $duplicate], JSON_UNESCAPED_UNICODE);
