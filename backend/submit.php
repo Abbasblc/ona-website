@@ -120,8 +120,8 @@ $body = "شركة: $company\n"
       . "التفاصيل:\n$details\n\n"
       . "الملفات:\n" . (empty($savedFiles) ? '—' : implode("\n", $savedFiles)) . "\n";
 $headers = "Content-Type: text/plain; charset=UTF-8\r\n"
-         . "From: Ataak Website <no-reply@ataak-oman.com>\r\n";
+         . "From: Ataak Website <contact@ataak-oman.com>\r\n";
 // Envelope sender on the site's own domain, so the message passes SPF and is not marked as spam.
-@mail($to, $subject, $body, $headers, '-fno-reply@ataak-oman.com');
+@mail($to, $subject, $body, $headers, '-fcontact@ataak-oman.com');
 
 echo json_encode(['success' => true], JSON_UNESCAPED_UNICODE);
