@@ -1,7 +1,7 @@
 <?php
 /**
  * عطاءك — simple submission handler.
- * Accepts: company_name, details, file(s) via multipart/form-data POST.
+ * Accepts: company_name*, whatsapp*, details*, file(s) (optional) via multipart/form-data POST.
  * Saves uploaded files + a CSV log row under ./submissions/ (protected by .htaccess),
  * and tries to email a notification. Returns JSON.
  */
@@ -33,6 +33,24 @@ if ($company === '' || mb_strlen($company) > 200) {
 }
 if ($details === '' || mb_strlen($details) > 5000) {
     fail(422, 'يرجى وصف ما تحتاجونه', 'Please describe what you need');
+}
+
+// --- WhatsApp (required) --- same rules as subscribe.php
+$waDigits = preg_replace('/\D+/', '', trim($_POST['whatsapp'] ?? ''));
+if (strpos($waDigits, '00') === 0) {
+    $waDigits = substr($waDigits, 2);
+}
+if (strlen($waDigits) === 9 && $waDigits[0] === '0') {
+    $waDigits = substr($waDigits, 1);
+}
+if (strlen($waDigits) === 8) {
+    $waDigits = '968' . $waDigits; // local Omani number without country code
+}
+if (strpos($waDigits, '968') === 0 && strlen($waDigits) !== 11) {
+    fail(422, 'يرجى كتابة رقم واتساب عماني صحيح (8 أرقام)', 'Please enter a valid Omani WhatsApp number (8 digits)');
+}
+if ($waDigits === '' || $waDigits[0] === '0' || strlen($waDigits) < 10 || strlen($waDigits) > 15) {
+    fail(422, 'يرجى كتابة رقم واتساب صحيح', 'Please enter a valid WhatsApp number');
 }
 
 $uploadDir = __DIR__ . '/submissions';
@@ -75,23 +93,20 @@ if (!empty($_FILES['documents'])) {
     }
 }
 
-if (empty($savedFiles)) {
-    fail(422, 'يرجى إرفاق ملف واحد على الأقل', 'Please attach at least one file');
-}
-
-// Log the submission.
+// Log the submission. WhatsApp goes last so rows still line up with older log files.
 $logFile = $uploadDir . '/log.csv';
 $isNewLog = !file_exists($logFile);
 $fh = fopen($logFile, 'a');
 if ($fh) {
     if ($isNewLog) {
-        fputcsv($fh, ['timestamp', 'company_name', 'details', 'files']);
+        fputcsv($fh, ['timestamp', 'company_name', 'details', 'files', 'whatsapp']);
     }
     fputcsv($fh, [
         date('Y-m-d H:i:s'),
         $company,
         $details,
         implode(' | ', $savedFiles),
+        $waDigits,
     ]);
     fclose($fh);
 }
@@ -99,8 +114,14 @@ if ($fh) {
 // Best-effort email notification (failure here does not fail the request).
 $to = 'contact@ataak-oman.com';
 $subject = '=?UTF-8?B?' . base64_encode('طلب جديد على عطاءك') . '?=';
-$body = "شركة: $company\n\nالتفاصيل:\n$details\n\nالملفات:\n" . implode("\n", $savedFiles);
-$headers = "Content-Type: text/plain; charset=UTF-8\r\nFrom: no-reply@mrresearcher.com\r\n";
-@mail($to, $subject, $body, $headers);
+$body = "شركة: $company\n"
+      . "واتساب: +$waDigits\n"
+      . "https://wa.me/$waDigits\n\n"
+      . "التفاصيل:\n$details\n\n"
+      . "الملفات:\n" . (empty($savedFiles) ? '—' : implode("\n", $savedFiles)) . "\n";
+$headers = "Content-Type: text/plain; charset=UTF-8\r\n"
+         . "From: Ataak Website <no-reply@ataak-oman.com>\r\n";
+// Envelope sender on the site's own domain, so the message passes SPF and is not marked as spam.
+@mail($to, $subject, $body, $headers, '-fno-reply@ataak-oman.com');
 
 echo json_encode(['success' => true], JSON_UNESCAPED_UNICODE);

@@ -72,13 +72,18 @@
         </div>
 
         <div style="margin-bottom:16px">
-          <label id="form-details-label" for="details" style="display:block; font-size:14px; font-weight:700; color:#13211F; margin-bottom:6px">ماذا تحتاجون بالضبط؟ (ورقم للتواصل)</label>
+          <label id="form-wa-label" for="whatsapp" style="display:block; font-size:14px; font-weight:700; color:#13211F; margin-bottom:6px">رقم الواتساب</label>
+          <input type="tel" id="whatsapp" name="whatsapp" required dir="ltr" inputmode="tel" autocomplete="tel" placeholder="9XXX XXXX" style="width:100%; box-sizing:border-box; padding:12px 14px; border:1.5px solid #ECE5D4; border-radius:10px; font-family:inherit; font-size:15px; background:#FBF8F0; text-align:start">
+        </div>
+
+        <div style="margin-bottom:16px">
+          <label id="form-details-label" for="details" style="display:block; font-size:14px; font-weight:700; color:#13211F; margin-bottom:6px">ماذا تحتاجون بالضبط؟</label>
           <textarea id="details" name="details" required rows="4" style="width:100%; box-sizing:border-box; padding:12px 14px; border:1.5px solid #ECE5D4; border-radius:10px; font-family:inherit; font-size:15px; background:#FBF8F0; resize:vertical"></textarea>
         </div>
 
         <div style="margin-bottom:22px">
-          <label id="form-file-label" for="documents" style="display:block; font-size:14px; font-weight:700; color:#13211F; margin-bottom:6px">رفع إعلان المناقصة أو المستندات</label>
-          <input type="file" id="documents" name="documents[]" multiple required accept=".pdf,.doc,.docx,.jpg,.jpeg,.png,.zip,.xls,.xlsx" style="width:100%; box-sizing:border-box; padding:10px 12px; border:1.5px dashed #C9A227; border-radius:10px; font-family:inherit; font-size:14px; background:#FDF8EC">
+          <label id="form-file-label" for="documents" style="display:block; font-size:14px; font-weight:700; color:#13211F; margin-bottom:6px">رفع إعلان المناقصة أو المستندات (اختياري)</label>
+          <input type="file" id="documents" name="documents[]" multiple accept=".pdf,.doc,.docx,.jpg,.jpeg,.png,.zip,.xls,.xlsx" style="width:100%; box-sizing:border-box; padding:10px 12px; border:1.5px dashed #C9A227; border-radius:10px; font-family:inherit; font-size:14px; background:#FDF8EC">
           <div id="form-file-hint" style="margin-top:6px; font-size:12px; color:#8a8375">PDF, Word, Excel, صور أو ملف مضغوط — حتى 15 ميجابايت لكل ملف</div>
           <div id="form-confidentiality" style="margin-top:6px; font-size:12px; color:#6b8f7a">🔒 نُعامل جميع مستنداتكم ومعلوماتكم بسرية تامة</div>
         </div>
@@ -120,8 +125,9 @@
       st3h: "تقدّمون بأنفسكم",
       st3p: "تراجعون الملف وتقدّمونه من حسابكم في إسناد.",
       formCompanyLabel: "اسم الشركة",
-      formDetailsLabel: "ماذا تحتاجون بالضبط؟ (ورقم للتواصل)",
-      formFileLabel: "رفع إعلان المناقصة أو المستندات",
+      formWaLabel: "رقم الواتساب",
+      formDetailsLabel: "ماذا تحتاجون بالضبط؟",
+      formFileLabel: "رفع إعلان المناقصة أو المستندات (اختياري)",
       formFileHint: "PDF, Word, Excel, صور أو ملف مضغوط — حتى 15 ميجابايت لكل ملف",
       formConfidentiality: "🔒 نُعامل جميع مستنداتكم ومعلوماتكم بسرية تامة",
       formSubmitLabel: "إرسال الطلب",
@@ -129,7 +135,7 @@
       formWaText: "تفضّلون واتساب؟",
       formSuccess: "تم استلام طلبكم بنجاح! سنتواصل معكم خلال ساعات العمل.",
       formErrGeneric: "حدث خطأ غير متوقع. يرجى المحاولة لاحقًا أو التواصل عبر واتساب.",
-      formNeedFile: "يرجى إرفاق ملف واحد على الأقل",
+      formNeedWa: "يرجى كتابة رقم الواتساب لنتواصل معكم",
       reqNote: "نجهّز النماذج والملف فقط — الشهادات تصدرها جهاتها الرسمية، والتقديم والتوقيع يتمّان من حسابكم أنتم. نبذل أقصى جهدنا لاكتمال الملف، ولا نضمن الفوز بالمناقصة.",
       footer: "عطاءك — خدمة من أفق المعرفة للتجارة (Knowledge Horizon for Trading) · سلطنة عُمان"
     },
@@ -147,8 +153,9 @@
       st3h: "You submit it yourself",
       st3p: "You review the file and submit it from your own Esnad account.",
       formCompanyLabel: "Company name",
-      formDetailsLabel: "What exactly do you need? (and a contact number)",
-      formFileLabel: "Upload the tender announcement or documents",
+      formWaLabel: "WhatsApp number",
+      formDetailsLabel: "What exactly do you need?",
+      formFileLabel: "Upload the tender announcement or documents (optional)",
       formFileHint: "PDF, Word, Excel, images or a zip file — up to 15MB per file",
       formConfidentiality: "🔒 Your documents and information are treated with complete confidentiality",
       formSubmitLabel: "Submit request",
@@ -156,7 +163,7 @@
       formWaText: "Prefer WhatsApp?",
       formSuccess: "Your request was received! We'll be in touch during business hours.",
       formErrGeneric: "Something went wrong. Please try again later or reach us on WhatsApp.",
-      formNeedFile: "Please attach at least one file",
+      formNeedWa: "Please enter your WhatsApp number so we can reach you",
       reqNote: "We prepare the forms and the file only — certificates are issued by their official authorities, and submission and signing are done from your own account. We do our best to make the file complete, but we do not guarantee winning the tender.",
       footer: "Ataak — a service by Knowledge Horizon for Trading · Sultanate of Oman"
     }
@@ -165,7 +172,7 @@
   var ids = ["navHome:nav-home","navTenders:nav-tenders","navTraining:nav-training",
     "reqH1:req-h1","reqSub:req-sub",
     "st1h:st1-h","st1p:st1-p","st2h:st2-h","st2p:st2-p","st3h:st3-h","st3p:st3-p",
-    "formCompanyLabel:form-company-label","formDetailsLabel:form-details-label",
+    "formCompanyLabel:form-company-label","formWaLabel:form-wa-label","formDetailsLabel:form-details-label",
     "formFileLabel:form-file-label","formFileHint:form-file-hint","formConfidentiality:form-confidentiality",
     "formSubmitLabel:form-submit-btn","formWaText:form-wa-text","reqNote:req-note","footer:footer-p"];
 
@@ -198,11 +205,12 @@
     var dict = STR[currentLang];
     var statusEl = document.getElementById('form-status');
     var btn = document.getElementById('form-submit-btn');
-    var fileInput = document.getElementById('documents');
+    var waInput = document.getElementById('whatsapp');
 
-    if (!fileInput.files || fileInput.files.length === 0) {
+    if (!waInput.value.trim()) {
       statusEl.style.color = '#b3261e';
-      statusEl.textContent = dict.formNeedFile;
+      statusEl.textContent = dict.formNeedWa;
+      waInput.focus();
       return;
     }
 
