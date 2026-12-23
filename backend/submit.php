@@ -120,8 +120,10 @@ $body = "شركة: $company\n"
       . "التفاصيل:\n$details\n\n"
       . "الملفات:\n" . (empty($savedFiles) ? '—' : implode("\n", $savedFiles)) . "\n";
 $headers = "Content-Type: text/plain; charset=UTF-8\r\n"
-         . "From: Ataak Website <contact@ataak-oman.com>\r\n";
-// Envelope sender on the site's own domain, so the message passes SPF and is not marked as spam.
-@mail($to, $subject, $body, $headers, '-fcontact@ataak-oman.com');
+         . "From: Ataak Website <noreply@srv780.main-hosting.eu>\r\n";
+// The host ignores "-f" and always uses this server address as envelope sender. A From on
+// ataak-oman.com therefore fails DMARC and lands in Spam (tested 2026-12-23). To send from
+// our own domain, switch to authenticated SMTP. If the site moves server, update this address.
+@mail($to, $subject, $body, $headers);
 
 echo json_encode(['success' => true], JSON_UNESCAPED_UNICODE);
